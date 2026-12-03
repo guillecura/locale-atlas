@@ -1,0 +1,4 @@
+[
+  {"code": "CNH", "numeric": null, "minorUnits": 2, "kind": "offshore", "isoEquivalent": "CNY", "name": {"en": "Offshore renminbi", "es": "yuan chino extraterritorial"}, "nativeNames": [], "symbol": "CNH", "narrowSymbol": "¥", "countries": ["CN"], "notes": null},
+  {"code": "UI", "numeric": null, "minorUnits": 4, "kind": "unit-of-account", "isoEquivalent": "UYI", "name": {"en": "Unidad Indexada", "es": "Unidad Indexada"}, "nativeNames": [{"lang": "es", "name": "Unidad Indexada"}], "symbol": "UI", "narrowSymbol": "UI", "countries": ["UY"], "notes": null}
+]

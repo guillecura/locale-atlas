@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- A public domain drawing (svg/NU.svg), its square at the hoist: locale-atlas, scripts/flags.py. -->
+  <defs>
+    <clipPath id="flag-nu-c0"><path d="M0,0v128h597.3v128h-85.3zM0,256v85.3h256v-341.3h256z"/></clipPath>
+  </defs>
+  <path d="M0,0h1024v512h-1024z" fill="#002868"/>
+  <path d="M0,0l512,256M512,0l-512,256" stroke="#ffffff" stroke-width="51.2"/>
+  <g clip-path="url(#flag-nu-c0)">
+    <path d="M0,0l512,256M512,0l-512,256" stroke="#cf142b" stroke-width="34.13"/>
+  </g>
+  <path d="M256,0v341.3M0,128h597.3" stroke="#ffffff" stroke-width="85.33"/>
+  <path d="M256,0v341.3M0,128h597.3" stroke="#cf142b" stroke-width="51.2"/>
+  <path d="M512,0h512v512h-1024v-256h512z" fill="#fcd116"/>
+  <path d="M299.6,128c0,24.1-19.5,43.6-43.6,43.6c-24.1,0-43.6-19.5-43.6-43.6c0-24.1,19.5-43.6,43.6-43.6c24.1,0,43.6,19.5,43.6,43.6z" fill="#002868"/>
+  <path d="M256,84.4l25.6,78.8l-67-48.7h82.8l-67,48.7" fill="#fcd116"/>
+  <path d="M106.7,104.9l15,46.3l-39.4-28.6h48.7l-39.4,28.6" fill="#fcd116"/>
+  <path d="M405.3,104.9l15.1,46.3l-39.4-28.6h48.7l-39.4,28.6" fill="#fcd116"/>
+  <path d="M256,190.2l15,46.3l-39.3-28.6h48.6l-39.3,28.6" fill="#fcd116"/>
+  <path d="M256,19.5l15,46.4l-39.3-28.7h48.6l-39.3,28.7" fill="#fcd116"/>
+</svg>

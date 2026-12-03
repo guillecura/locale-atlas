@@ -1,0 +1,10 @@
+{
+  "fixture": true,
+  "asOf": "2026-12-01",
+  "collections": [
+    {"id": "southern-cone", "name": {"en": "Southern Cone", "es": "Cono Sur"}, "kind": "geographic", "definition": "A fixture: Argentina, Paraguay and Uruguay.", "members": ["AR", "PY", "UY"], "notes": null, "asOf": "2026-12-01", "sources": ["https://example.org/fixture"], "volatility": "stable"},
+    {"id": "mercosur", "name": {"en": "Mercosur", "es": "Mercosur"}, "kind": "bloc", "definition": "A fixture: the full members.", "members": ["AR", "BR", "PY", "UY"], "notes": null, "asOf": "2026-12-01", "sources": ["https://example.org/fixture"], "volatility": "low"},
+    {"id": "eurozone", "name": {"en": "Eurozone", "es": "Eurozona"}, "kind": "currency", "definition": "A fixture: the euro's.", "members": ["DE"], "notes": "Kosovo uses the euro without being a member.", "asOf": "2026-12-01", "sources": [], "volatility": "low"},
+    {"id": "sanctions-us-comprehensive", "name": {"en": "US comprehensive sanctions", "es": "Sanciones integrales de EE. UU."}, "kind": "sanctions", "definition": "A fixture.", "members": ["KP"], "notes": null, "asOf": "2026-12-01", "sources": [], "volatility": "high"}
+  ]
+}

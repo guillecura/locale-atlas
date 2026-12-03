@@ -1,0 +1,5 @@
+# JitPack builds the Android library (clients/android) from this repository's tags: com.github.guillecura:locale-atlas:<tag>
+jdk:
+  - openjdk17
+install:
+  - cd clients/android && ./gradlew publishToMavenLocal -Pversion=$VERSION --console=plain

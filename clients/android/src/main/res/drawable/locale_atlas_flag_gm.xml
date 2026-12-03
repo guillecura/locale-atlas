@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- locale-atlas data/flags/GM.svg, made by scripts/platforms.py: edit the scripts, not this. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <path android:fillColor="#3a7728" android:pathData="M-128,0h768v512h-768" />
+    <path android:fillColor="#0c1c8c" android:pathData="M-128,0h768v312.9h-768" />
+    <path android:fillColor="#ce1126" android:pathData="M-128,0h768v170.7h-768" />
+    <path android:fillColor="#000000" android:strokeColor="#ffffff" android:strokeWidth="28.44" android:pathData="M-128,184.9h768M640,327.1h-768" />
+</vector>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- locale-atlas data/flags/ZA.svg, made by scripts/platforms.py: edit the scripts, not this. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <group>
+        <clip-path android:pathData="M0,0h768v512h-768z" />
+        <path android:fillColor="#002395" android:pathData="M0,0v512h768v-512z" />
+        <path android:fillColor="#de3831" android:pathData="M0,0v256h768v-256z" />
+        <path android:fillColor="#000000" android:strokeColor="#ffffff" android:strokeWidth="170.67" android:pathData="M0,0l384,256l-384,256M384,256h384" />
+        <group>
+            <clip-path android:pathData="M0,0l384,256l-384,256z" />
+            <path android:fillColor="#000000" android:strokeColor="#ffb612" android:strokeWidth="170.67" android:pathData="M0,0l384,256l-384,256" />
+        </group>
+        <path android:strokeColor="#007a4d" android:strokeWidth="102.4" android:pathData="M0,0l384,256l-384,256M384,256h384" />
+    </group>
+</vector>

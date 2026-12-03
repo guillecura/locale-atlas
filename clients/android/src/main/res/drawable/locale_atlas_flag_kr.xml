@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- locale-atlas data/flags/KR.svg, made by scripts/platforms.py: edit the scripts, not this. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <path android:fillColor="#ffffff" android:pathData="M-128,0h768v512h-768z" />
+    <path android:fillColor="#000000" android:strokeColor="#000000" android:strokeWidth="21.33" android:pathData="M-1.4,161.3l71-106.5M25.2,179.1l71-106.5M51.9,196.8l71-106.5" />
+    <path android:fillColor="#000000" android:strokeColor="#000000" android:strokeWidth="21.33" android:pathData="M389.1,421.7l71-106.5M415.8,439.4l71-106.5M442.4,457.2l71-106.5" />
+    <path android:fillColor="#000000" android:strokeColor="#ffffff" android:strokeWidth="10.67" android:pathData="M406.9,356.6l88.7,59.2" />
+    <path android:fillColor="#cd2e3a" android:pathData="M327,149.5c58.8,39.2,74.7,118.7,35.5,177.5c-39.2,58.8-118.7,74.7-177.5,35.5c-58.8-39.2-74.7-118.7-35.5-177.5c39.2-58.8,118.7-74.7,177.5-35.5z" />
+    <path android:fillColor="#0047a0" android:pathData="M149.5,185c-19.6,29.4-11.7,69.1,17.7,88.8c29.5,19.6,69.2,11.6,88.8-17.8c19.6-29.4,59.3-37.4,88.8-17.8c29.4,19.7,37.3,59.4,17.7,88.8c-39.2,58.8-118.7,74.7-177.5,35.5c-58.8-39.2-74.7-118.7-35.5-177.5z" />
+    <path android:fillColor="#000000" android:strokeColor="#000000" android:strokeWidth="21.33" android:pathData="M69.6,457.2l-71-106.5M96.2,439.4l-71-106.5M122.9,421.7l-71-106.5" />
+    <path android:fillColor="#000000" android:strokeColor="#000000" android:strokeWidth="21.33" android:pathData="M460.1,196.8l-71-106.5M486.8,179.1l-71-106.5M513.4,161.3l-71-106.5" />
+    <path android:fillColor="#000000" android:strokeColor="#ffffff" android:strokeWidth="10.67" android:pathData="M47.4,395l26.7-17.7M406.9,155.4l31-20.7M464.6,117l26.6-17.8" />
+</vector>

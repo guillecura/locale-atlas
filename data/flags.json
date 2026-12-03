@@ -1,0 +1,1635 @@
+{
+  "AC": {
+    "code": "AC",
+    "source": "svg/AC.svg",
+    "crop": "fly",
+    "notes": []
+  },
+  "AD": {
+    "code": "AD",
+    "source": "svg/AD.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "AE": {
+    "code": "AE",
+    "source": "svg/AE.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "AF": {
+    "code": "AF",
+    "source": "svg/AF.svg",
+    "crop": "center",
+    "notes": [
+      "Kept as its source drawing has it: the Islamic Republic of Afghanistan's flag, the one flown at the United Nations. The de facto authorities have flown a white flag with the Shahada in black since August 2021."
+    ]
+  },
+  "AG": {
+    "code": "AG",
+    "source": "svg/AG.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "AI": {
+    "code": "AI",
+    "source": "svg/AI.svg",
+    "crop": "fly",
+    "notes": []
+  },
+  "AL": {
+    "code": "AL",
+    "source": "svg/AL.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "AM": {
+    "code": "AM",
+    "source": "svg/AM.svg",
+    "crop": "center",
+    "notes": [
+      "Exempt from copyright under national law rather than tagged public domain: https://commons.wikimedia.org/wiki/File:Flag_of_Armenia.svg"
+    ]
+  },
+  "AO": {
+    "code": "AO",
+    "source": "svg/AO.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "AQ": {
+    "code": "AQ",
+    "source": "svg/AQ.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "AR": {
+    "code": "AR",
+    "source": "svg/AR.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "AS": {
+    "code": "AS",
+    "source": "svg/AS.svg",
+    "crop": "fly",
+    "notes": []
+  },
+  "AT": {
+    "code": "AT",
+    "source": "svg/AT.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "AU": {
+    "code": "AU",
+    "source": "svg/AU.svg",
+    "crop": "hoist",
+    "notes": [
+      "Recoloured by scripts/flags.py (RECOLOUR) to the colours of the flag's law or standard (the script names each one's source): #00008b to #001b69, #ff0000 to #e50027."
+    ]
+  },
+  "AW": {
+    "code": "AW",
+    "source": "svg/AW.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "AX": {
+    "code": "AX",
+    "source": "svg/AX.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "AZ": {
+    "code": "AZ",
+    "source": "svg/AZ.svg",
+    "crop": "center",
+    "notes": [
+      "Exempt from copyright under national law rather than tagged public domain: https://commons.wikimedia.org/wiki/File:Flag_of_Azerbaijan.svg"
+    ]
+  },
+  "BA": {
+    "code": "BA",
+    "source": "svg/BA.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "BB": {
+    "code": "BB",
+    "source": "svg/BB.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "BD": {
+    "code": "BD",
+    "source": "svg/BD.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "BE": {
+    "code": "BE",
+    "source": "svg/BE.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "BF": {
+    "code": "BF",
+    "source": "svg/BF.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "BG": {
+    "code": "BG",
+    "source": "svg/BG.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "BH": {
+    "code": "BH",
+    "source": "svg/BH.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "BI": {
+    "code": "BI",
+    "source": "svg/BI.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "BJ": {
+    "code": "BJ",
+    "source": "svg/BJ.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "BL": {
+    "code": "BL",
+    "source": "svg/BL.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "BM": {
+    "code": "BM",
+    "source": "svg/BM.svg",
+    "crop": "fly",
+    "notes": []
+  },
+  "BN": {
+    "code": "BN",
+    "source": "svg/BN.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "BO": {
+    "code": "BO",
+    "source": "svg/BO.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "BQ": {
+    "code": "BQ",
+    "source": "svg/BQ.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "BR": {
+    "code": "BR",
+    "source": "svg/BR.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "BS": {
+    "code": "BS",
+    "source": "svg/BS.svg",
+    "crop": "hoist",
+    "notes": [
+      "Recoloured by scripts/flags.py (RECOLOUR) to the colours of the flag's law or standard (the script names each one's source): #00abc9 to #00778b, #fae042 to #ffc72c."
+    ]
+  },
+  "BT": {
+    "code": "BT",
+    "source": "svg/BT.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "BV": {
+    "code": "BV",
+    "source": "svg/BV.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "BW": {
+    "code": "BW",
+    "source": "svg/BW.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "BY": {
+    "code": "BY",
+    "source": "svg/BY.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "BZ": {
+    "code": "BZ",
+    "source": "svg/BZ.svg",
+    "crop": "center",
+    "notes": [
+      "Kept as its source drawing has it, with the 1981 arms and colours. The 2019 standardisation (not law) changed the colours, the arms' drawing and the ratio; its arms can't be drawn from words, and its colours on the 1981 arms would be neither flag."
+    ]
+  },
+  "CA": {
+    "code": "CA",
+    "source": "svg/CA.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "CC": {
+    "code": "CC",
+    "source": "svg/CC.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "CD": {
+    "code": "CD",
+    "source": "svg/CD.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "CF": {
+    "code": "CF",
+    "source": "svg/CF.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "CG": {
+    "code": "CG",
+    "source": "svg/CG.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "CH": {
+    "code": "CH",
+    "source": "svg/CH.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "CI": {
+    "code": "CI",
+    "source": "svg/CI.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "CK": {
+    "code": "CK",
+    "source": "svg/CK.svg",
+    "crop": "fly",
+    "notes": []
+  },
+  "CL": {
+    "code": "CL",
+    "source": "svg/CL.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "CM": {
+    "code": "CM",
+    "source": "svg/CM.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "CN": {
+    "code": "CN",
+    "source": "svg/CN.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "CO": {
+    "code": "CO",
+    "source": "svg/CO.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "CP": {
+    "code": "CP",
+    "source": "svg/CP.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "CR": {
+    "code": "CR",
+    "source": "svg/CR.svg",
+    "crop": "center",
+    "notes": [
+      "Recoloured by scripts/flags.py (RECOLOUR) to the colours of the flag's law or standard (the script names each one's source): #002b7f to #001489, #ce1126 to #da291c."
+    ]
+  },
+  "CU": {
+    "code": "CU",
+    "source": "svg/CU.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "CV": {
+    "code": "CV",
+    "source": "svg/CV.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "CW": {
+    "code": "CW",
+    "source": "svg/CW.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "CX": {
+    "code": "CX",
+    "source": "svg/CX.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "CY": {
+    "code": "CY",
+    "source": "svg/CY.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "CZ": {
+    "code": "CZ",
+    "source": "svg/CZ.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "DE": {
+    "code": "DE",
+    "source": "svg/DE.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "DG": {
+    "code": "DG",
+    "source": "svg/DG.svg",
+    "crop": "fly",
+    "notes": [
+      "Kept as its source drawing has it: the British Indian Ocean Territory's flag, the administering power's while the UK-Mauritius treaty of 2025 on the Chagos Archipelago is not in force. Since 2025 the flag carries the Tudor Crown; the source drawing has St Edward's."
+    ]
+  },
+  "DJ": {
+    "code": "DJ",
+    "source": "svg/DJ.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "DK": {
+    "code": "DK",
+    "source": "svg/DK.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "DM": {
+    "code": "DM",
+    "source": "svg/DM.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "DO": {
+    "code": "DO",
+    "source": "svg/DO.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "DZ": {
+    "code": "DZ",
+    "source": "svg/DZ.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "EA": {
+    "code": "EA",
+    "source": "svg/EA.svg",
+    "crop": "hoist",
+    "notes": [
+      "Recoloured by scripts/flags.py (RECOLOUR) to the colours of the flag's law or standard (the script names each one's source): #c60b1e to #ad1519, #ffc400 to #fabd00."
+    ]
+  },
+  "EC": {
+    "code": "EC",
+    "source": "svg/EC.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "EE": {
+    "code": "EE",
+    "source": "svg/EE.svg",
+    "crop": "center",
+    "notes": [
+      "Recoloured by scripts/flags.py (RECOLOUR) to the colours of the flag's law or standard (the script names each one's source): #4891d9 to #0072ce."
+    ]
+  },
+  "EG": {
+    "code": "EG",
+    "source": "svg/EG.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "EH": {
+    "code": "EH",
+    "source": "svg/EH.svg",
+    "crop": "center",
+    "notes": [
+      "Kept as its source drawing has it: the flag of the Sahrawi Arab Democratic Republic, which claims Western Sahara. The territory's status is disputed: Morocco controls most of it, which is why its record here has Morocco's calling code and currency."
+    ]
+  },
+  "ER": {
+    "code": "ER",
+    "source": "svg/ER.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "ES": {
+    "code": "ES",
+    "source": "svg/ES.svg",
+    "crop": "hoist",
+    "notes": [
+      "Recoloured by scripts/flags.py (RECOLOUR) to the colours of the flag's law or standard (the script names each one's source): #c60b1e to #ad1519, #ffc400 to #fabd00."
+    ]
+  },
+  "ET": {
+    "code": "ET",
+    "source": "svg/ET.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "EU": {
+    "code": "EU",
+    "source": "svg/EU.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "FI": {
+    "code": "FI",
+    "source": "svg/FI.svg",
+    "crop": "center",
+    "notes": [
+      "Recoloured by scripts/flags.py (RECOLOUR) to the colours of the flag's law or standard (the script names each one's source): #003580 to #18447e."
+    ]
+  },
+  "FJ": {
+    "code": "FJ",
+    "source": "svg/FJ.svg",
+    "crop": "fly",
+    "notes": []
+  },
+  "FK": {
+    "code": "FK",
+    "source": "svg/FK.svg",
+    "crop": "fly",
+    "notes": []
+  },
+  "FM": {
+    "code": "FM",
+    "source": "svg/FM.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "FO": {
+    "code": "FO",
+    "source": "svg/FO.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "FR": {
+    "code": "FR",
+    "source": "svg/FR.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "GA": {
+    "code": "GA",
+    "source": "svg/GA.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "GB": {
+    "code": "GB",
+    "source": "svg/GB.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "GD": {
+    "code": "GD",
+    "source": "svg/GD.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "GE": {
+    "code": "GE",
+    "source": "svg/GE.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "GF": {
+    "code": "GF",
+    "source": "svg/GF.svg",
+    "crop": "center",
+    "notes": [
+      "Kept as its source drawing has it: French Guiana's local flag, flown there though France's tricolour is its only official flag, as in Guadeloupe and Mayotte. Martinique's is the one source drawing replaced here, by the tricolour, because it is withdrawn from official use and contested (see MQ)."
+    ]
+  },
+  "GG": {
+    "code": "GG",
+    "source": "svg/GG.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "GH": {
+    "code": "GH",
+    "source": "svg/GH.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "GI": {
+    "code": "GI",
+    "source": "svg/GI.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "GL": {
+    "code": "GL",
+    "source": "svg/GL.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "GM": {
+    "code": "GM",
+    "source": "svg/GM.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "GN": {
+    "code": "GN",
+    "source": "svg/GN.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "GP": {
+    "code": "GP",
+    "source": "svg/GP.svg",
+    "crop": "center",
+    "notes": [
+      "Kept as its source drawing has it: Guadeloupe's local flag, flown there though France's tricolour is its only official flag, as in French Guiana and Mayotte. Martinique's is the one source drawing replaced here, by the tricolour, because it is withdrawn from official use and contested (see MQ)."
+    ]
+  },
+  "GQ": {
+    "code": "GQ",
+    "source": "svg/GQ.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "GR": {
+    "code": "GR",
+    "source": "svg/GR.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "GS": {
+    "code": "GS",
+    "source": "svg/GS.svg",
+    "crop": "fly",
+    "notes": [
+      "Text left out: the motto on the scroll under the arms (LEO TERRAM PROPRIAM PROTEGAT), a few pixels tall in an app's flag."
+    ]
+  },
+  "GT": {
+    "code": "GT",
+    "source": "svg/GT.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "GU": {
+    "code": "GU",
+    "source": "svg/GU.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "GW": {
+    "code": "GW",
+    "source": "svg/GW.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "GY": {
+    "code": "GY",
+    "source": "svg/GY.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "HK": {
+    "code": "HK",
+    "source": "svg/HK.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "HM": {
+    "code": "HM",
+    "source": "svg/HM.svg",
+    "crop": "hoist",
+    "notes": [
+      "Recoloured by scripts/flags.py (RECOLOUR) to the colours of the flag's law or standard (the script names each one's source): #00008b to #001b69, #ff0000 to #e50027."
+    ]
+  },
+  "HN": {
+    "code": "HN",
+    "source": "svg/HN.svg",
+    "crop": "center",
+    "notes": [
+      "Kept as its source drawing has it, with its blue (#0073cf). The shade is contested: the law (Decree 29 of 1949) says turquoise blue with no code, and governments have flown turquoise (2022 to 2026) and navy (since January 2026)."
+    ]
+  },
+  "HR": {
+    "code": "HR",
+    "source": "svg/HR.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "HT": {
+    "code": "HT",
+    "source": "svg/HT.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "HU": {
+    "code": "HU",
+    "source": "svg/HU.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "IC": {
+    "code": "IC",
+    "source": "svg/IC.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "ID": {
+    "code": "ID",
+    "source": "svg/ID.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "IE": {
+    "code": "IE",
+    "source": "svg/IE.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "IL": {
+    "code": "IL",
+    "source": "svg/IL.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "IM": {
+    "code": "IM",
+    "source": "svg/IM.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "IN": {
+    "code": "IN",
+    "source": "svg/IN.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "IO": {
+    "code": "IO",
+    "source": "svg/IO.svg",
+    "crop": "fly",
+    "notes": [
+      "Kept as its source drawing has it: the British Indian Ocean Territory's flag, the administering power's while the UK-Mauritius treaty of 2025 on the Chagos Archipelago is not in force. Since 2025 the flag carries the Tudor Crown; the source drawing has St Edward's."
+    ]
+  },
+  "IQ": {
+    "code": "IQ",
+    "source": "svg/IQ.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "IR": {
+    "code": "IR",
+    "source": "svg/IR.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "IS": {
+    "code": "IS",
+    "source": "svg/IS.svg",
+    "crop": "center",
+    "notes": [
+      "Recoloured by scripts/flags.py (RECOLOUR) to the colours of the flag's law or standard (the script names each one's source): #003897 to #02529c, #d72828 to #dc1e35."
+    ]
+  },
+  "IT": {
+    "code": "IT",
+    "source": "svg/IT.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "JE": {
+    "code": "JE",
+    "source": "svg/JE.svg",
+    "crop": "center",
+    "notes": [
+      "Exempt from copyright under national law rather than tagged public domain: https://commons.wikimedia.org/wiki/File:Flag_of_Jersey.svg"
+    ]
+  },
+  "JM": {
+    "code": "JM",
+    "source": "svg/JM.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "JO": {
+    "code": "JO",
+    "source": "svg/JO.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "JP": {
+    "code": "JP",
+    "source": "svg/JP.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "KE": {
+    "code": "KE",
+    "source": "svg/KE.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "KG": {
+    "code": "KG",
+    "source": "scripts/flags.py kyrgyzstan()",
+    "crop": "center",
+    "notes": [
+      "Kyrgyzstan's flag since 2023 (the law of 22 December 2023), drawn by scripts/flags.py (kyrgyzstan()) from its specification: 3:5, red, a golden sun at the centre with forty evenly spaced straight rays, and in the sun a red tunduk of two sets of four crossing rods. Ratio, rays, rods and the proportions kept from the 1992 law (the rayed disc 3/5 of the height, the sun 3/5 of it, the tunduk half of it) are the laws'; the colours are the 2024 state standard's (RGB 255-0-0 and 255-255-0). No construction sheet of the 2023 flag gives the rest in words, so it keeps the 1992 sheet's (as Flags of the World reads it: the tunduk's golden disc 1/100 of the height above the sun's centre) and the public domain drawing of the 1992 flag: each ray a triangle on its fortieth of the sun's edge, and the rods bands on circles centred 18/150 of the height below the sun's centre, spanning what the 1992 flag's three span, a band to a gap as 3 to 2."
+    ]
+  },
+  "KH": {
+    "code": "KH",
+    "source": "svg/KH.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "KI": {
+    "code": "KI",
+    "source": "svg/KI.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "KM": {
+    "code": "KM",
+    "source": "svg/KM.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "KN": {
+    "code": "KN",
+    "source": "svg/KN.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "KP": {
+    "code": "KP",
+    "source": "scripts/flags.py north_korea()",
+    "crop": "hoist",
+    "notes": [
+      "North Korea's flag since 2026 (the constitution of March 2026, art. 166), drawn by scripts/flags.py (north_korea()) from its specification: 1:1.65 where it was 1:2, blue, white, red, white and blue bands, and a red five-pointed star in a white disc on the red band, toward the hoist. Only the ratio changed in words; the rest is the 1992 rules' as Wikipedia reads them (bands 6:1:22:1:6 of the height, the disc 4/9 of the height across, centred at half the height and a third of the length) with Flags of the World's colours (#024fa2, #ed1c27), and the star, which no text sizes, the public domain drawing's (its circumscribed radius 31/32 of the disc's)."
+    ]
+  },
+  "KR": {
+    "code": "KR",
+    "source": "svg/KR.svg",
+    "crop": "center",
+    "notes": [
+      "Recoloured by scripts/flags.py (RECOLOUR) to the colours of the flag's law or standard (the script names each one's source): #c60c30 to #cd2e3a, #003478 to #0047a0."
+    ]
+  },
+  "KW": {
+    "code": "KW",
+    "source": "svg/KW.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "KY": {
+    "code": "KY",
+    "source": "svg/KY.svg",
+    "crop": "fly",
+    "notes": []
+  },
+  "KZ": {
+    "code": "KZ",
+    "source": "svg/KZ.svg",
+    "crop": "center",
+    "notes": [
+      "Exempt from copyright under national law rather than tagged public domain: https://commons.wikimedia.org/wiki/File:Flag_of_Kazakhstan.svg"
+    ]
+  },
+  "LA": {
+    "code": "LA",
+    "source": "svg/LA.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "LB": {
+    "code": "LB",
+    "source": "svg/LB.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "LC": {
+    "code": "LC",
+    "source": "svg/LC.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "LI": {
+    "code": "LI",
+    "source": "svg/LI.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "LK": {
+    "code": "LK",
+    "source": "svg/LK.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "LR": {
+    "code": "LR",
+    "source": "svg/LR.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "LS": {
+    "code": "LS",
+    "source": "svg/LS.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "LT": {
+    "code": "LT",
+    "source": "svg/LT.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "LU": {
+    "code": "LU",
+    "source": "svg/LU.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "LV": {
+    "code": "LV",
+    "source": "svg/LV.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "LY": {
+    "code": "LY",
+    "source": "svg/LY.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "MA": {
+    "code": "MA",
+    "source": "svg/MA.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "MC": {
+    "code": "MC",
+    "source": "svg/MC.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "MD": {
+    "code": "MD",
+    "source": "svg/MD.svg",
+    "crop": "center",
+    "notes": [
+      "Exempt from copyright under national law rather than tagged public domain: https://commons.wikimedia.org/wiki/File:Flag_of_Moldova.svg"
+    ]
+  },
+  "ME": {
+    "code": "ME",
+    "source": "svg/ME.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "MF": {
+    "code": "MF",
+    "source": "svg/MF.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "MG": {
+    "code": "MG",
+    "source": "svg/MG.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "MH": {
+    "code": "MH",
+    "source": "svg/MH.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "MK": {
+    "code": "MK",
+    "source": "svg/MK.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "ML": {
+    "code": "ML",
+    "source": "svg/ML.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "MM": {
+    "code": "MM",
+    "source": "svg/MM.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "MN": {
+    "code": "MN",
+    "source": "svg/MN.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "MO": {
+    "code": "MO",
+    "source": "svg/MO.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "MP": {
+    "code": "MP",
+    "source": "svg/MP.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "MQ": {
+    "code": "MQ",
+    "source": "svg/FR.svg",
+    "crop": "center",
+    "notes": [
+      "The source drawing svg/MQ.svg is the 1766 snake flag, withdrawn from official use and contested: not shipped. In its place, France's tricolour (svg/FR.svg), which Martinique flies officially. The Assembly of Martinique adopted a red, green and black flag on 2 February 2023 to represent Martinique beside it; it is not drawn here."
+    ]
+  },
+  "MR": {
+    "code": "MR",
+    "source": "scripts/flags.py mauritania()",
+    "crop": "center",
+    "notes": [
+      "Mauritania's flag since 2017 (decree 2017-467), drawn by scripts/flags.py (mauritania()) from its specification: 2:3, green between two red bands each a fifth of the height, with a golden crescent, horns up, and a golden five-pointed star between its horns. Ratio, bands and the emblem's frame (centred, a tenth of the height from each band, the crescent as wide as half the length) are the decree's and its guide's in words; the colours are the government's (Wikipedia's table: #00a95c, #d01c1f, #ffd700). The crescent and star follow Flags of the World's reading of the construction sheet (Heimer, 2020): on a 150 x 100 flag the crescent is the ellipse 37.5 x 36.5 (semi-axes) centred 3.5 below the star's top less the ellipse 38 x 31.4 centred 5.1 above it, and the star's circumscribed circle, 20.85 across, touches the emblem's top."
+    ]
+  },
+  "MS": {
+    "code": "MS",
+    "source": "svg/MS.svg",
+    "crop": "fly",
+    "notes": []
+  },
+  "MT": {
+    "code": "MT",
+    "source": "svg/MT.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "MU": {
+    "code": "MU",
+    "source": "svg/MU.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "MV": {
+    "code": "MV",
+    "source": "svg/MV.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "MW": {
+    "code": "MW",
+    "source": "svg/MW.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "MX": {
+    "code": "MX",
+    "source": "svg/MX.svg",
+    "crop": "center",
+    "notes": [
+      "Exempt from copyright under national law rather than tagged public domain: https://commons.wikimedia.org/wiki/File:Flag_of_Mexico.svg"
+    ]
+  },
+  "MY": {
+    "code": "MY",
+    "source": "svg/MY.svg",
+    "crop": "hoist",
+    "notes": [
+      "Exempt from copyright under national law rather than tagged public domain: https://commons.wikimedia.org/wiki/File:Flag_of_Malaysia.svg"
+    ]
+  },
+  "MZ": {
+    "code": "MZ",
+    "source": "svg/MZ.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "NA": {
+    "code": "NA",
+    "source": "svg/NA.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "NC": {
+    "code": "NC",
+    "source": "svg/NC.svg",
+    "crop": "hoist",
+    "notes": [
+      "Kept as its source drawing has it: the Kanak flag, which New Caledonia flies beside France's tricolour. The tricolour is not drawn for NC."
+    ]
+  },
+  "NE": {
+    "code": "NE",
+    "source": "svg/NE.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "NF": {
+    "code": "NF",
+    "source": "svg/NF.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "NG": {
+    "code": "NG",
+    "source": "svg/NG.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "NI": {
+    "code": "NI",
+    "source": "svg/NI.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "NL": {
+    "code": "NL",
+    "source": "svg/NL.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "NO": {
+    "code": "NO",
+    "source": "svg/NO.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "NP": {
+    "code": "NP",
+    "source": "svg/NP.svg",
+    "crop": "center",
+    "notes": [
+      "Background added: #ffffff, behind a flag that doesn't fill its square."
+    ]
+  },
+  "NR": {
+    "code": "NR",
+    "source": "svg/NR.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "NU": {
+    "code": "NU",
+    "source": "svg/NU.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "NZ": {
+    "code": "NZ",
+    "source": "svg/NZ.svg",
+    "crop": "fly",
+    "notes": []
+  },
+  "OM": {
+    "code": "OM",
+    "source": "svg/OM.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "PA": {
+    "code": "PA",
+    "source": "svg/PA.svg",
+    "crop": "center",
+    "notes": [
+      "Recoloured by scripts/flags.py (RECOLOUR) to the colours of the flag's law or standard (the script names each one's source): #005293 to #072357, #d21034 to #da121a."
+    ]
+  },
+  "PE": {
+    "code": "PE",
+    "source": "svg/PE.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "PF": {
+    "code": "PF",
+    "source": "svg/PF.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "PG": {
+    "code": "PG",
+    "source": "svg/PG.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "PH": {
+    "code": "PH",
+    "source": "svg/PH.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "PK": {
+    "code": "PK",
+    "source": "svg/PK.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "PL": {
+    "code": "PL",
+    "source": "svg/PL.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "PM": {
+    "code": "PM",
+    "source": "svg/PM.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "PN": {
+    "code": "PN",
+    "source": "svg/PN.svg",
+    "crop": "fly",
+    "notes": []
+  },
+  "PR": {
+    "code": "PR",
+    "source": "svg/PR.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "PS": {
+    "code": "PS",
+    "source": "svg/PS.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "PT": {
+    "code": "PT",
+    "source": "svg/PT.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "PW": {
+    "code": "PW",
+    "source": "svg/PW.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "PY": {
+    "code": "PY",
+    "source": "svg/PY.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "QA": {
+    "code": "QA",
+    "source": "svg/QA.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "RE": {
+    "code": "RE",
+    "source": "svg/RE.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "RO": {
+    "code": "RO",
+    "source": "svg/RO.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "RS": {
+    "code": "RS",
+    "source": "svg/RS.svg",
+    "crop": "center",
+    "notes": [
+      "Exempt from copyright under national law rather than tagged public domain: https://commons.wikimedia.org/wiki/File:Flag_of_Serbia.svg"
+    ]
+  },
+  "RU": {
+    "code": "RU",
+    "source": "svg/RU.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "RW": {
+    "code": "RW",
+    "source": "svg/RW.svg",
+    "crop": "fly",
+    "notes": []
+  },
+  "SA": {
+    "code": "SA",
+    "source": "svg/SA.svg",
+    "crop": "center",
+    "notes": [
+      "Recoloured by scripts/flags.py (RECOLOUR) to the colours of the flag's law or standard (the script names each one's source): #006c35 to #005430."
+    ]
+  },
+  "SB": {
+    "code": "SB",
+    "source": "svg/SB.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "SC": {
+    "code": "SC",
+    "source": "svg/SC.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "SD": {
+    "code": "SD",
+    "source": "svg/SD.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "SE": {
+    "code": "SE",
+    "source": "svg/SE.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "SG": {
+    "code": "SG",
+    "source": "svg/SG.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "SH": {
+    "code": "SH",
+    "source": "svg/SH.svg",
+    "crop": "fly",
+    "notes": []
+  },
+  "SI": {
+    "code": "SI",
+    "source": "svg/SI.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "SJ": {
+    "code": "SJ",
+    "source": "svg/SJ.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "SK": {
+    "code": "SK",
+    "source": "svg/SK.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "SL": {
+    "code": "SL",
+    "source": "svg/SL.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "SM": {
+    "code": "SM",
+    "source": "svg/SM.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "SN": {
+    "code": "SN",
+    "source": "svg/SN.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "SO": {
+    "code": "SO",
+    "source": "svg/SO.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "SR": {
+    "code": "SR",
+    "source": "svg/SR.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "SS": {
+    "code": "SS",
+    "source": "scripts/flags.py south_sudan()",
+    "crop": "hoist",
+    "notes": [
+      "South Sudan's flag since 2023 (the Media Authority's standard of 25 August 2023), drawn by scripts/flags.py (south_sudan()) from its specification: 1:2, black, white, red, white and green bands, a light blue triangle at the hoist and a yellow five-pointed star in it, point up. The 2023 standard changed the triangle's blue, dark until then, and set the star upright, where it pointed at the hoist; the bands (6:1:6:1:6 of the height), the equilateral triangle on the hoist and the star (at the triangle's centroid, its circumscribed radius 4/25 of the height) keep the measures of the flag before it, which it didn't change. No law gives the colours as codes: they are the table of Commons' current file, as Wikipedia and Flags of the World give it (https://en.wikipedia.org/wiki/Flag_of_South_Sudan, https://www.crwflags.com/fotw/flags/ss.html)."
+    ]
+  },
+  "ST": {
+    "code": "ST",
+    "source": "svg/ST.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "SV": {
+    "code": "SV",
+    "source": "svg/SV.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "SX": {
+    "code": "SX",
+    "source": "svg/SX.svg",
+    "crop": "hoist",
+    "notes": [
+      "Background added: #012a87, behind its red and blue halves, so the page doesn't show through where they meet."
+    ]
+  },
+  "SY": {
+    "code": "SY",
+    "source": "scripts/flags.py syria()",
+    "crop": "center",
+    "notes": [
+      "Syria's flag since 2025 (the independence flag), drawn by scripts/flags.py (syria()) from its specification: 2:3, three equal bands, green, white and black, with three red five-pointed stars on the white one. Ratio, bands and colours are the 2025 Constitutional Declaration's (art. 6) with the colours of Wikipedia's and Commons' tables; no construction sheet gives the stars in words, so each is the 1980 flag's star (circumscribed radius 13/120 of the height), point up on the white band's midline, at a quarter, half and three quarters of the length (as Flags of the World measured the 1961 flag's)."
+    ]
+  },
+  "SZ": {
+    "code": "SZ",
+    "source": "svg/SZ.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "TA": {
+    "code": "TA",
+    "source": "svg/TA.svg",
+    "crop": "fly",
+    "notes": []
+  },
+  "TC": {
+    "code": "TC",
+    "source": "svg/TC.svg",
+    "crop": "fly",
+    "notes": []
+  },
+  "TD": {
+    "code": "TD",
+    "source": "svg/TD.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "TF": {
+    "code": "TF",
+    "source": "svg/TF.svg",
+    "crop": "center",
+    "notes": [
+      "Kept as its source drawing has it: France's tricolour, the national flag. The administration's own flag (decree 2007-18, with its T.A.A.F. monogram) is not drawn."
+    ]
+  },
+  "TG": {
+    "code": "TG",
+    "source": "svg/TG.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "TH": {
+    "code": "TH",
+    "source": "svg/TH.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "TJ": {
+    "code": "TJ",
+    "source": "svg/TJ.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "TK": {
+    "code": "TK",
+    "source": "svg/TK.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "TL": {
+    "code": "TL",
+    "source": "svg/TL.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "TM": {
+    "code": "TM",
+    "source": "svg/TM.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "TN": {
+    "code": "TN",
+    "source": "svg/TN.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "TO": {
+    "code": "TO",
+    "source": "svg/TO.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "TR": {
+    "code": "TR",
+    "source": "svg/TR.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "TT": {
+    "code": "TT",
+    "source": "svg/TT.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "TV": {
+    "code": "TV",
+    "source": "svg/TV.svg",
+    "crop": "fly",
+    "notes": []
+  },
+  "TW": {
+    "code": "TW",
+    "source": "svg/TW.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "TZ": {
+    "code": "TZ",
+    "source": "svg/TZ.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "UA": {
+    "code": "UA",
+    "source": "svg/UA.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "UG": {
+    "code": "UG",
+    "source": "svg/UG.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "UM": {
+    "code": "UM",
+    "source": "svg/UM.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "UN": {
+    "code": "UN",
+    "source": "svg/UN.svg",
+    "crop": "center",
+    "notes": [
+      "Recoloured by scripts/flags.py (RECOLOUR) to the colours of the flag's law or standard (the script names each one's source): #4b92db to #009edb."
+    ]
+  },
+  "US": {
+    "code": "US",
+    "source": "svg/US.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "UY": {
+    "code": "UY",
+    "source": "svg/UY.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "UZ": {
+    "code": "UZ",
+    "source": "svg/UZ.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "VA": {
+    "code": "VA",
+    "source": "svg/VA.svg",
+    "crop": "fly",
+    "notes": [
+      "Kept as its source drawing has it: the 2023 law that reissued the flag changes nothing visible at this size."
+    ]
+  },
+  "VC": {
+    "code": "VC",
+    "source": "svg/VC.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "VE": {
+    "code": "VE",
+    "source": "svg/VE.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "VG": {
+    "code": "VG",
+    "source": "svg/VG.svg",
+    "crop": "fly",
+    "notes": []
+  },
+  "VI": {
+    "code": "VI",
+    "source": "svg/VI.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "VN": {
+    "code": "VN",
+    "source": "svg/VN.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "VU": {
+    "code": "VU",
+    "source": "svg/VU.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "WF": {
+    "code": "WF",
+    "source": "svg/WF.svg",
+    "crop": "fly",
+    "notes": []
+  },
+  "WS": {
+    "code": "WS",
+    "source": "svg/WS.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "XK": {
+    "code": "XK",
+    "source": "svg/XK.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "YE": {
+    "code": "YE",
+    "source": "svg/YE.svg",
+    "crop": "center",
+    "notes": []
+  },
+  "YT": {
+    "code": "YT",
+    "source": "svg/YT.svg",
+    "crop": "center",
+    "notes": [
+      "Exempt from copyright under national law rather than tagged public domain: https://commons.wikimedia.org/wiki/File:Flag_of_Mayotte_(local).svg",
+      "Kept as its source drawing has it: Mayotte's local flag, flown there though France's tricolour is its only official flag, as in French Guiana and Guadeloupe. The name MAYOTTE across its top reaches past the circle at both ends; the arms are whole in it."
+    ]
+  },
+  "ZA": {
+    "code": "ZA",
+    "source": "svg/ZA.svg",
+    "crop": "hoist",
+    "notes": []
+  },
+  "ZM": {
+    "code": "ZM",
+    "source": "svg/ZM.svg",
+    "crop": "fly",
+    "notes": []
+  },
+  "ZW": {
+    "code": "ZW",
+    "source": "svg/ZW.svg",
+    "crop": "hoist",
+    "notes": []
+  }
+}

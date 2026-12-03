@@ -1,0 +1,3293 @@
+{
+  "AED": {
+    "numeric": "784",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "AED", "local": "Dh" },
+    "nativeNames": [
+      { "lang": "ar", "name": "درهم إماراتي" }
+    ],
+    "countries": ["AE"],
+    "flag": "AE",
+    "wikidata": "Q200294",
+    "notes": [
+      "narrow: WD mul 'DH', esWP 'DH, Dhs' (as written in UAE English, Dh/Dhs); symbol: ISO (Dh/DH shared in form with MAD)",
+      "The new dirham sign ⃃ (U+20C3, Unicode 18.0) is in WPi, WPl and WD: not used here, as Android 7 and iOS 15, the oldest systems the package supports, predate it."
+    ]
+  },
+  "AFN": {
+    "numeric": "971",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "؋", "local": "؋" },
+    "nativeNames": [
+      { "lang": "ps", "name": "افغانۍ" },
+      { "lang": "prs", "name": "افغانی" }
+    ],
+    "countries": ["AF"],
+    "flag": "AF",
+    "wikidata": "Q199471",
+    "notes": ["WD mul '؋', WPi, WPl, esWP '؋'", "Latin Af/Afs (WPi)."]
+  },
+  "ALL": {
+    "numeric": "008",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "ALL", "local": "L" },
+    "nativeNames": [
+      { "lang": "sq", "name": "leku shqiptar" }
+    ],
+    "countries": ["AL"],
+    "flag": "AL",
+    "wikidata": "Q125999",
+    "notes": ["narrow: WD, WPi, WPl, esWP 'L'; symbol: ISO ('L' shared)", "'Lek'/'Lekë' also written."]
+  },
+  "AMD": {
+    "numeric": "051",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "֏", "local": "֏" },
+    "nativeNames": [
+      { "lang": "hy", "name": "հայկական դրամ" }
+    ],
+    "countries": ["AM"],
+    "flag": "AM",
+    "wikidata": "Q130498",
+    "notes": ["WD, WPi, WPl, esWP '֏'"]
+  },
+  "ANG": {
+    "numeric": "532",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "historic",
+    "isoEquivalent": null,
+    "symbols": { "international": "NAƒ", "local": "ƒ" },
+    "nativeNames": [
+      { "lang": "nl", "name": "Antilliaanse gulden" }
+    ],
+    "countries": [],
+    "flag": null,
+    "notes": [
+      "Withdrawn: the Caribbean guilder (XCG) replaced it in 2025. Kept because the market still quotes it.",
+      "No flag: it was the Netherlands Antilles' and then Curaçao's and Sint Maarten's, as XCG is now."
+    ]
+  },
+  "AOA": {
+    "numeric": "973",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "Kz", "local": "Kz" },
+    "nativeNames": [
+      { "lang": "pt", "name": "kwanza" }
+    ],
+    "countries": ["AO"],
+    "flag": "AO",
+    "wikidata": "Q200337",
+    "notes": ["WD, WPi, WPl 'Kz'"]
+  },
+  "ARS": {
+    "numeric": "032",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "AR$", "local": "$" },
+    "nativeNames": [
+      { "lang": "es", "name": "peso argentino" }
+    ],
+    "countries": ["AR"],
+    "flag": "AR",
+    "wikidata": "Q199578",
+    "notes": [
+      "narrow: WD, WPi, WPl, esWP '$'; symbol: the package's own form, the country code before the sign, as no source settles one (WPi comment and the World Bank 'Arg$'; ARS$ is also seen)",
+      "Native name: es label on Wikidata reads \"peso argentino convertible\" (the 1992 name); \"peso argentino\" used."
+    ]
+  },
+  "AUD": {
+    "numeric": "036",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "A$", "local": "$" },
+    "nativeNames": [
+      { "lang": "en", "name": "Australian dollar" }
+    ],
+    "countries": ["AU", "CC", "CX", "HM", "KI", "NF", "NR", "TV"],
+    "flag": "AU",
+    "wikidata": "Q259502",
+    "notes": ["narrow: WPi, WPl; symbol: WD mul 'A$', WPi abbr 'A$, AU$', esWP 'A$'"]
+  },
+  "AWG": {
+    "numeric": "533",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "Afl.", "local": "Afl." },
+    "nativeNames": [
+      { "lang": "pap", "name": "florin" },
+      { "lang": "nl", "name": "Arubaanse florin" }
+    ],
+    "countries": ["AW"],
+    "flag": "AW",
+    "wikidata": "Q232270",
+    "notes": [
+      "issuer usage via WPi: 'Aruban law uses the abbreviation Afl.' (Centrale Bank van Aruba glossary); WD and WPl give 'ƒ'"
+    ]
+  },
+  "AZN": {
+    "numeric": "944",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "₼", "local": "₼" },
+    "nativeNames": [
+      { "lang": "az", "name": "Azərbaycan manatı" }
+    ],
+    "countries": ["AZ"],
+    "flag": "AZ",
+    "wikidata": "Q483725",
+    "notes": ["WD, WPi, WPl, esWP '₼'"]
+  },
+  "BAM": {
+    "numeric": "977",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "KM", "local": "KM" },
+    "nativeNames": [
+      { "lang": "bs", "name": "konvertibilna marka" },
+      { "lang": "hr", "name": "konvertibilna marka" },
+      { "lang": "sr", "name": "конвертибилна марка" }
+    ],
+    "countries": ["BA"],
+    "flag": "BA",
+    "wikidata": "Q179620",
+    "notes": ["WD, WPi, WPl, esWP 'KM'"]
+  },
+  "BBD": {
+    "numeric": "052",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "BDS$", "local": "$" },
+    "nativeNames": [
+      { "lang": "en", "name": "Barbados dollar" }
+    ],
+    "countries": ["BB"],
+    "flag": "BB",
+    "wikidata": "Q194351",
+    "notes": [
+      "narrow: WPi, WPl; symbol: esWP 'BDS$', WPi comment 'BB$, BBD$, BDS$' (WD 'BBD$')",
+      "BDS$ (esWP) kept; Bds$ and BBD$ are in use too. Native name: en label \"Barbadian dollar\"; the Central Bank of Barbados and ISO say \"Barbados dollar\"."
+    ]
+  },
+  "BDT": {
+    "numeric": "050",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "৳", "local": "৳" },
+    "nativeNames": [
+      { "lang": "bn", "name": "বাংলাদেশী টাকা" }
+    ],
+    "countries": ["BD"],
+    "flag": "BD",
+    "wikidata": "Q194453",
+    "notes": ["WD, WPi, WPl, esWP '৳'", "Tk also common (esWP)."]
+  },
+  "BGN": {
+    "numeric": "975",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "historic",
+    "isoEquivalent": null,
+    "symbols": { "international": "BGN", "local": "лв." },
+    "nativeNames": [
+      { "lang": "bg", "name": "български лев" }
+    ],
+    "countries": [],
+    "flag": "BG",
+    "notes": ["Withdrawn: the euro replaced it in 2026. Kept because the market still quotes it."]
+  },
+  "BHD": {
+    "numeric": "048",
+    "minorUnits": 3,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "BD", "local": "BD" },
+    "nativeNames": [
+      { "lang": "ar", "name": "دينار بحريني" }
+    ],
+    "countries": ["BH"],
+    "flag": "BH",
+    "wikidata": "Q201871",
+    "notes": ["WD mul 'BD', WPi comment 'BD (Latin)', WPl, esWP 'BD'"]
+  },
+  "BIF": {
+    "numeric": "108",
+    "minorUnits": 0,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "FBu", "local": "FBu" },
+    "nativeNames": [
+      { "lang": "fr", "name": "franc burundais" },
+      { "lang": "en", "name": "Burundian franc" }
+    ],
+    "countries": ["BI"],
+    "flag": "BI",
+    "wikidata": "Q238007",
+    "notes": ["WD, WPi, WPl, esWP 'FBu'"]
+  },
+  "BMD": {
+    "numeric": "060",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "BD$", "local": "$" },
+    "nativeNames": [
+      { "lang": "en", "name": "Bermuda dollar" }
+    ],
+    "countries": ["BM"],
+    "flag": "BM",
+    "wikidata": "Q210478",
+    "notes": ["narrow: WPi, WPl; symbol: WD mul 'BD$', esWP 'BD$'"]
+  },
+  "BND": {
+    "numeric": "096",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "BN$", "local": "$" },
+    "nativeNames": [
+      { "lang": "ms", "name": "Ringgit Brunei" }
+    ],
+    "countries": ["BN"],
+    "flag": "BN",
+    "wikidata": "Q206319",
+    "notes": [
+      "narrow: WPi, WPl; symbol: the package's own form, the country code before the sign, as WD, WPi and esWP give B$ for both the Brunei and the Bahamian dollar"
+    ]
+  },
+  "BOB": {
+    "numeric": "068",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "Bs", "local": "Bs" },
+    "nativeNames": [
+      { "lang": "es", "name": "boliviano" }
+    ],
+    "countries": ["BO"],
+    "flag": "BO",
+    "wikidata": "Q200737",
+    "notes": ["WD mul 'Bs', WPi 'Bs', WPl 'Bs'"]
+  },
+  "BOV": {
+    "numeric": "984",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "fund",
+    "isoEquivalent": null,
+    "symbols": { "international": "BOV", "local": "BOV" },
+    "nativeNames": [
+      { "lang": "es", "name": "MVDOL" }
+    ],
+    "countries": ["BO"],
+    "flag": null,
+    "wikidata": "Q5731551",
+    "notes": [
+      "ISO (no symbol; esWP lead: 'MVDOL')",
+      "Native name: es label is the long description; the Banco Central de Bolivia writes MVDOL."
+    ]
+  },
+  "BRL": {
+    "numeric": "986",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "R$", "local": "R$" },
+    "nativeNames": [
+      { "lang": "pt", "name": "real" }
+    ],
+    "countries": ["BR"],
+    "flag": "BR",
+    "wikidata": "Q173117",
+    "notes": [
+      "WD, WPi, WPl, esWP all 'R$'",
+      "Native name: pt label \"real brasileiro\"; the Banco Central do Brasil calls it \"real\"."
+    ]
+  },
+  "BSD": {
+    "numeric": "044",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "BS$", "local": "$" },
+    "nativeNames": [
+      { "lang": "en", "name": "Bahamian dollar" }
+    ],
+    "countries": ["BS"],
+    "flag": "BS",
+    "wikidata": "Q194339",
+    "notes": [
+      "narrow: WPi, WPl; symbol: the package's own form, the country code before the sign, as WD, WPi and esWP give B$ for both the Bahamian and the Brunei dollar"
+    ]
+  },
+  "BTN": {
+    "numeric": "064",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "Nu.", "local": "Nu." },
+    "nativeNames": [
+      { "lang": "dz", "name": "དངུལ་ཀྲམ" }
+    ],
+    "countries": ["BT"],
+    "flag": "BT",
+    "wikidata": "Q201799",
+    "notes": ["WPi 'Nu.', esWP 'Nu.' (WD, WPl 'Nu')"]
+  },
+  "BWP": {
+    "numeric": "072",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "P", "local": "P" },
+    "nativeNames": [
+      { "lang": "en", "name": "Botswana pula" },
+      { "lang": "tn", "name": "pula" }
+    ],
+    "countries": ["BW"],
+    "flag": "BW",
+    "wikidata": "Q186794",
+    "notes": ["WD, WPi, WPl, esWP 'P'"]
+  },
+  "BYN": {
+    "numeric": "933",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "BYN", "local": "Br" },
+    "nativeNames": [
+      { "lang": "be", "name": "беларускі рубель" },
+      { "lang": "ru", "name": "белорусский рубль" }
+    ],
+    "countries": ["BY"],
+    "flag": "BY",
+    "wikidata": "Q21531507",
+    "notes": [
+      "narrow: beWP 'Беларускі рубель' (NBRB press release of 2005-05-11 approved 'Br' as the ruble's sign; still used by the NBRB and banks); symbol: ISO ('Br' shared with ETB)",
+      "Official sign approved by the NBRB on 2026-01-27 (based on Cyrillic Б): U+20C5, approved for Unicode 19.0 and not yet released (not used here). 'Br' was the NBRB's sign from 2005 and stays the Latin abbreviation; 'р.'/'руб.' are also common. 'Br' is shared with ETB."
+    ]
+  },
+  "BZD": {
+    "numeric": "084",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "BZ$", "local": "$" },
+    "nativeNames": [
+      { "lang": "en", "name": "Belize dollar" }
+    ],
+    "countries": ["BZ"],
+    "flag": "BZ",
+    "wikidata": "Q275112",
+    "notes": [
+      "narrow: WPi, WPl, esWP; symbol: the Central Bank of Belize writes 'BZ$' (centralbank.org.bz, 2026-12-03; WD 'Bz$')"
+    ]
+  },
+  "CAD": {
+    "numeric": "124",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "CA$", "local": "$" },
+    "nativeNames": [
+      { "lang": "en", "name": "Canadian dollar" },
+      { "lang": "fr", "name": "dollar canadien" }
+    ],
+    "countries": ["CA"],
+    "flag": "CA",
+    "wikidata": "Q1104069",
+    "notes": [
+      "narrow: WPi, WPl; symbol: WPi abbr 'Can$, C$, CA$, CDN$'; WD mul 'C$'",
+      "CA$ (WPi) kept over WD's C$, which is the official sign of the Nicaraguan córdoba (NIO)."
+    ]
+  },
+  "CDF": {
+    "numeric": "976",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "CDF", "local": "FC" },
+    "nativeNames": [
+      { "lang": "fr", "name": "franc congolais" },
+      { "lang": "ln", "name": "falánga ya Kongó" },
+      { "lang": "sw", "name": "faranga ya Kongo" }
+    ],
+    "countries": ["CD"],
+    "flag": "CD",
+    "wikidata": "Q4734",
+    "notes": ["narrow: WPi, WPl 'FC' (WD mul 'CF'); symbol: ISO ('FC' shared with KMF)"]
+  },
+  "CHE": {
+    "numeric": "947",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "fund",
+    "isoEquivalent": null,
+    "symbols": { "international": "CHE", "local": "CHE" },
+    "nativeNames": [],
+    "countries": ["CH"],
+    "flag": null,
+    "wikidata": "Q115184017",
+    "notes": [
+      "ISO (no symbol in sources)", "The Spanish name is the package's own translation (no Spanish label on Wikidata)."
+    ]
+  },
+  "CHF": {
+    "numeric": "756",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "CHF", "local": "Fr." },
+    "nativeNames": [
+      { "lang": "de", "name": "Schweizer Franken" },
+      { "lang": "fr", "name": "franc suisse" },
+      { "lang": "it", "name": "franco svizzero" },
+      { "lang": "rm", "name": "franc svizzer" }
+    ],
+    "countries": ["CH", "LI"],
+    "flag": "CH",
+    "wikidata": "Q25344",
+    "notes": [
+      "narrow: WPi 'Fr.' (German; 'fr.' in French/Italian/Romansh), WD 'Fr', WPl 'Fr'; symbol: ISO, the form the Swiss themselves use in prices and internationally"
+    ]
+  },
+  "CHW": {
+    "numeric": "948",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "fund",
+    "isoEquivalent": null,
+    "symbols": { "international": "CHW", "local": "CHW" },
+    "nativeNames": [
+      { "lang": "de", "name": "WIR-Franken" }
+    ],
+    "countries": ["CH"],
+    "flag": null,
+    "wikidata": "Q107543281",
+    "notes": [
+      "ISO (no symbol in sources)", "The Spanish name is the package's own translation (no Spanish label on Wikidata)."
+    ]
+  },
+  "CLF": {
+    "numeric": "990",
+    "minorUnits": 4,
+    "iso": true,
+    "kind": "fund",
+    "isoEquivalent": null,
+    "symbols": { "international": "UF", "local": "UF" },
+    "nativeNames": [
+      { "lang": "es", "name": "Unidad de Fomento" }
+    ],
+    "countries": ["CL"],
+    "flag": null,
+    "wikidata": "Q1573250",
+    "notes": [
+      "WD es 'UF', WPi 'UF', esWP 'UF'", "Native name: case as written by the Banco Central de Chile."
+    ]
+  },
+  "CLP": {
+    "numeric": "152",
+    "minorUnits": 0,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "CLP$", "local": "$" },
+    "nativeNames": [
+      { "lang": "es", "name": "peso chileno" }
+    ],
+    "countries": ["CL"],
+    "flag": "CL",
+    "wikidata": "Q200050",
+    "notes": [
+      "narrow: WPi, WPl, esWP '$'; symbol: WD mul 'CLP$'",
+      "Ch$ is also seen. Native name: es label on Wikidata is bare \"peso\"; country adjective added."
+    ]
+  },
+  "CNH": {
+    "numeric": null,
+    "minorUnits": 2,
+    "iso": false,
+    "kind": "offshore",
+    "isoEquivalent": "CNY",
+    "symbols": { "international": "CNH", "local": "¥" },
+    "nativeNames": [
+      { "lang": "zh-Hans", "name": "离岸人民币" },
+      { "lang": "zh-Hant", "name": "離岸人民幣" },
+      { "lang": "en", "name": "offshore renminbi" }
+    ],
+    "countries": ["HK"],
+    "flag": "CN",
+    "wikidata": "Q73015708",
+    "notes": [
+      "narrow: WD mul '¥'; symbol: the market code (CN¥ is CNY's)", "Issuer: People's Bank of China.",
+      "The renminbi as traded outside mainland China, chiefly in Hong Kong: the same money as CNY, at a market-set rate that drifts slightly from the onshore one. A market code, not an ISO one. The BCU publishes it daily ('YUAN OFF SHORE', its code 4155). zh-Hans: WD zh label; zh-Hant: its traditional-script form."
+    ]
+  },
+  "CNY": {
+    "numeric": "156",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "CN¥", "local": "¥" },
+    "nativeNames": [
+      { "lang": "zh-Hans", "name": "人民币" }
+    ],
+    "countries": ["CN"],
+    "flag": "CN",
+    "wikidata": "Q39099",
+    "notes": [
+      "narrow: WD, WPi, WPl, esWP '¥'; symbol: the package's own form, the country code before the sign, as the sources give ¥ alone, which the yen shares",
+      "'RMB' (WPi abbr) is as common in English."
+    ]
+  },
+  "COP": {
+    "numeric": "170",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "COL$", "local": "$" },
+    "nativeNames": [
+      { "lang": "es", "name": "peso colombiano" }
+    ],
+    "countries": ["CO"],
+    "flag": "CO",
+    "wikidata": "Q244819",
+    "notes": [
+      "narrow: WPi, WPl, esWP '$'; symbol: WD mul 'COL$'", "Native name: es label is bare \"peso\"; adjective added."
+    ]
+  },
+  "COU": {
+    "numeric": "970",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "fund",
+    "isoEquivalent": null,
+    "symbols": { "international": "UVR", "local": "UVR" },
+    "nativeNames": [
+      { "lang": "es", "name": "Unidad de Valor Real" }
+    ],
+    "countries": ["CO"],
+    "flag": null,
+    "wikidata": "Q73016560",
+    "notes": [
+      "WPi (ISO 4217 list) 'Unidad de Valor Real (UVR)', esWP lead 'UVR'",
+      "WD 'COU$' and WPi '$' (of the Colombian peso article) not used. Native name: case as written by the Banco de la República."
+    ]
+  },
+  "CRC": {
+    "numeric": "188",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "₡", "local": "₡" },
+    "nativeNames": [
+      { "lang": "es", "name": "colón costarricense" }
+    ],
+    "countries": ["CR"],
+    "flag": "CR",
+    "wikidata": "Q242915",
+    "notes": ["WD, WPi, WPl, esWP '₡'"]
+  },
+  "CUC": {
+    "numeric": "931",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "historic",
+    "isoEquivalent": null,
+    "symbols": { "international": "CUC$", "local": "$" },
+    "nativeNames": [
+      { "lang": "es", "name": "peso cubano convertible" }
+    ],
+    "countries": [],
+    "flag": "CU",
+    "notes": ["Withdrawn in 2021. Kept because the market still quotes it."]
+  },
+  "CUP": {
+    "numeric": "192",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "$MN", "local": "$" },
+    "nativeNames": [
+      { "lang": "es", "name": "peso cubano" }
+    ],
+    "countries": ["CU"],
+    "flag": "CU",
+    "wikidata": "Q201505",
+    "notes": [
+      "narrow: WPi, WPl, esWP '$'; symbol: WD mul '$MN' (moneda nacional)",
+      "'$MN' (WD) kept: it dates from the CUC era (CUC withdrawn), and 'CUP' is now as common. Native name: es label is bare \"peso\"; adjective added."
+    ]
+  },
+  "CVE": {
+    "numeric": "132",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "CVE", "local": "Esc" },
+    "nativeNames": [
+      { "lang": "pt", "name": "escudo cabo-verdiano" }
+    ],
+    "countries": ["CV"],
+    "flag": "CV",
+    "wikidata": "Q4591",
+    "notes": [
+      "narrow: esWP 'Esc.'; symbol: ISO",
+      "Cape Verde writes the cifrão as the decimal separator (1.000$00, WPi); a prefix '$' would be wrong. ECV is also seen locally."
+    ]
+  },
+  "CZK": {
+    "numeric": "203",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "Kč", "local": "Kč" },
+    "nativeNames": [
+      { "lang": "cs", "name": "koruna česká" }
+    ],
+    "countries": ["CZ"],
+    "flag": "CZ",
+    "wikidata": "Q131016",
+    "notes": ["WD cs, WPi, WPl, esWP 'Kč'"]
+  },
+  "DJF": {
+    "numeric": "262",
+    "minorUnits": 0,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "Fdj", "local": "Fdj" },
+    "nativeNames": [
+      { "lang": "fr", "name": "franc Djibouti" },
+      { "lang": "ar", "name": "فرنك جيبوتي" }
+    ],
+    "countries": ["DJ"],
+    "flag": "DJ",
+    "wikidata": "Q4594",
+    "notes": ["WD, WPi, WPl 'Fdj'"]
+  },
+  "DKK": {
+    "numeric": "208",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "DKK", "local": "kr." },
+    "nativeNames": [
+      { "lang": "da", "name": "dansk krone" }
+    ],
+    "countries": ["DK", "FO", "GL"],
+    "flag": "DK",
+    "wikidata": "Q25417",
+    "notes": ["narrow: WD da 'kr.', WPi 'kr.', esWP 'kr.'; symbol: ISO ('kr' shared)"]
+  },
+  "DOP": {
+    "numeric": "214",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "RD$", "local": "$" },
+    "nativeNames": [
+      { "lang": "es", "name": "peso dominicano" }
+    ],
+    "countries": ["DO"],
+    "flag": "DO",
+    "wikidata": "Q242922",
+    "notes": [
+      "narrow: WPi, WPl '$'; symbol: WD mul 'RD$', esWP 'RD$', WPi comment '(RD$)'",
+      "Locally RD$ is used as often as $."
+    ]
+  },
+  "DZD": {
+    "numeric": "012",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "DA", "local": "DA" },
+    "nativeNames": [
+      { "lang": "ar", "name": "دينار جزائري" }
+    ],
+    "countries": ["DZ"],
+    "flag": "DZ",
+    "wikidata": "Q199674",
+    "notes": ["WD mul 'DA', WPi comment 'DA (Latin)', WPl, esWP 'DA'"]
+  },
+  "EGP": {
+    "numeric": "818",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "E£", "local": "LE" },
+    "nativeNames": [
+      { "lang": "ar", "name": "جنيه مصري" }
+    ],
+    "countries": ["EG", "PS"],
+    "flag": "EG",
+    "wikidata": "Q199462",
+    "notes": [
+      "narrow: WD preferred 'LE', WPl 'LE'; symbol: WD en 'E£' (WD fr '£E'); WPi '£'",
+      "Countries: PS added from en.wikipedia \"List of circulating currencies\" (not an ISO 4217 entity for this code). Arabic ج.م (WD ar, esWP)."
+    ]
+  },
+  "ERN": {
+    "numeric": "232",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "Nfk", "local": "Nfk" },
+    "nativeNames": [
+      { "lang": "ti", "name": "ናቕፋ" },
+      { "lang": "ar", "name": "نقفة" },
+      { "lang": "en", "name": "nakfa" }
+    ],
+    "countries": ["ER"],
+    "flag": "ER",
+    "wikidata": "Q171503",
+    "notes": ["WD, WPi, esWP 'Nfk' (WPl 'Nkf')"]
+  },
+  "ETB": {
+    "numeric": "230",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "ETB", "local": "Br" },
+    "nativeNames": [
+      { "lang": "am", "name": "የኢትዮጵያ ብር" }
+    ],
+    "countries": ["ET"],
+    "flag": "ET",
+    "wikidata": "Q206243",
+    "notes": ["narrow: WD, WPi, WPl, esWP 'Br'; symbol: ISO (Br also used for the Belarusian ruble)"]
+  },
+  "EUR": {
+    "numeric": "978",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "supranational",
+    "isoEquivalent": null,
+    "symbols": { "international": "€", "local": "€" },
+    "nativeNames": [
+      { "lang": "de", "name": "Euro" },
+      { "lang": "fr", "name": "euro" },
+      { "lang": "nl", "name": "euro" },
+      { "lang": "it", "name": "euro" },
+      { "lang": "es", "name": "euro" },
+      { "lang": "pt", "name": "euro" },
+      { "lang": "el", "name": "ευρώ" },
+      { "lang": "fi", "name": "euro" },
+      { "lang": "sv", "name": "euro" },
+      { "lang": "et", "name": "euro" },
+      { "lang": "lv", "name": "eiro" },
+      { "lang": "lt", "name": "euras" },
+      { "lang": "sk", "name": "euro" },
+      { "lang": "sl", "name": "evro" },
+      { "lang": "mt", "name": "ewro" },
+      { "lang": "ga", "name": "euro" },
+      { "lang": "en", "name": "euro" },
+      { "lang": "hr", "name": "euro" },
+      { "lang": "bg", "name": "евро" },
+      { "lang": "lb", "name": "Euro" }
+    ],
+    "countries": [
+      "AD", "AT", "AX", "BE", "BG", "BL", "CY", "DE", "EA", "EE", "ES", "EU", "FI", "FR", "GF", "GP", "GR", "HR", "IC",
+      "IE", "IT", "LT", "LU", "LV", "MC", "ME", "MF", "MQ", "MT", "NL", "PM", "PT", "RE", "SI", "SK", "SM", "TF", "VA",
+      "XK", "YT"
+    ],
+    "flag": "EU",
+    "wikidata": "Q4916",
+    "notes": [
+      "WD, WPi, WPl, esWP '€'",
+      "ISO also lists the European Union itself as an entity (no alpha-2). Countries: XK added (Kosovo uses the euro unilaterally; XK is not an ISO 3166 code, so ISO 4217 does not list it)."
+    ]
+  },
+  "FJD": {
+    "numeric": "242",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "FJ$", "local": "$" },
+    "nativeNames": [
+      { "lang": "en", "name": "Fiji dollar" }
+    ],
+    "countries": ["FJ"],
+    "flag": "FJ",
+    "wikidata": "Q4592",
+    "notes": [
+      "narrow: WPl; symbol: WD mul 'FJ$', WPi 'FJ$'",
+      "Native name: en label \"Fijian dollar\"; the Reserve Bank of Fiji and ISO say \"Fiji dollar\"."
+    ]
+  },
+  "FKP": {
+    "numeric": "238",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "FK£", "local": "£" },
+    "nativeNames": [
+      { "lang": "en", "name": "Falkland Islands pound" }
+    ],
+    "countries": ["FK", "GS"],
+    "flag": "FK",
+    "wikidata": "Q330044",
+    "notes": [
+      "narrow: WPi, WPl '£'; symbol: WD mul 'FK£', esWP 'FK£'",
+      "Countries: GS added from en.wikipedia (ISO 4217 lists no universal currency for GS)."
+    ]
+  },
+  "FOK": {
+    "numeric": null,
+    "minorUnits": 2,
+    "iso": false,
+    "kind": "local-issue",
+    "isoEquivalent": "DKK",
+    "symbols": { "international": "FOK", "local": "kr." },
+    "nativeNames": [
+      { "lang": "fo", "name": "føroysk króna" },
+      { "lang": "da", "name": "færøsk krone" }
+    ],
+    "countries": ["FO"],
+    "flag": "FO",
+    "wikidata": "Q191068",
+    "notes": [
+      "narrow: WD fo 'kr.' (WPi 'kr'); symbol: the de facto code ('kr.' is shared with DKK)",
+      "Issuer: Danmarks Nationalbank (banknotes; the coins are Danish).",
+      "Faroese banknotes denominated in Danish kroner, at par with DKK since 1949; not a separate currency, so cards and transfers settle in DKK. Subunit oyra. Current notes: 2012 revision of the 2001-2005 series (50 to 1,000 krónur)."
+    ]
+  },
+  "GBP": {
+    "numeric": "826",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "£", "local": "£" },
+    "nativeNames": [
+      { "lang": "en", "name": "pound sterling" }
+    ],
+    "countries": ["GB", "GG", "GS", "IM", "IO", "JE", "SH", "TA"],
+    "flag": "GB",
+    "wikidata": "Q25224",
+    "notes": [
+      "WD, WPi, WPl, esWP '£'",
+      "Countries: GS, IO and SH added from en.wikipedia (ISO 4217 maps GS to no universal currency, IO to USD and SH to SHP)."
+    ]
+  },
+  "GEL": {
+    "numeric": "981",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "₾", "local": "₾" },
+    "nativeNames": [
+      { "lang": "ka", "name": "ლარი" }
+    ],
+    "countries": ["GE"],
+    "flag": "GE",
+    "wikidata": "Q4608",
+    "notes": ["WD, WPi, WPl, esWP '₾'"]
+  },
+  "GGP": {
+    "numeric": null,
+    "minorUnits": 2,
+    "iso": false,
+    "kind": "local-issue",
+    "isoEquivalent": "GBP",
+    "symbols": { "international": "GGP", "local": "£" },
+    "nativeNames": [
+      { "lang": "en", "name": "Guernsey pound" },
+      { "lang": "fr", "name": "livre de Guernesey" }
+    ],
+    "countries": ["GG", "JE"],
+    "flag": "GG",
+    "wikidata": "Q255792",
+    "notes": [
+      "narrow: WD, WPi '£'; symbol: the de facto code (no disambiguated form in sources)", "Issuer: States of Guernsey.",
+      "Notes and coins of the States of Guernsey at par with sterling; legal tender only in the Bailiwick of Guernsey (Alderney and Sark included); not legal tender in Jersey but accepted there in practice (hence JE in countries); UK shops often refuse it. A new polymer note series (£1, £5, £10, £20) is due in 2027."
+    ]
+  },
+  "GHS": {
+    "numeric": "936",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "GH₵", "local": "₵" },
+    "nativeNames": [
+      { "lang": "en", "name": "Ghana cedi" }
+    ],
+    "countries": ["GH"],
+    "flag": "GH",
+    "wikidata": "Q183530",
+    "notes": ["narrow: WD, WPl, esWP '₵'; symbol: WPi 'GH₵'", "GH¢ also common (WPi)."]
+  },
+  "GIP": {
+    "numeric": "292",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "GIP", "local": "£" },
+    "nativeNames": [
+      { "lang": "en", "name": "Gibraltar pound" }
+    ],
+    "countries": ["GI"],
+    "flag": "GI",
+    "wikidata": "Q41429",
+    "notes": [
+      "narrow: WD, WPi, WPl '£'; symbol: ISO (no disambiguated form in sources)",
+      "Pegged 1:1 to GBP, which also circulates in Gibraltar."
+    ]
+  },
+  "GMD": {
+    "numeric": "270",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "D", "local": "D" },
+    "nativeNames": [
+      { "lang": "en", "name": "dalasi" }
+    ],
+    "countries": ["GM"],
+    "flag": "GM",
+    "wikidata": "Q202885",
+    "notes": ["WD, WPi, WPl, esWP 'D'"]
+  },
+  "GNF": {
+    "numeric": "324",
+    "minorUnits": 0,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "FG", "local": "FG" },
+    "nativeNames": [
+      { "lang": "fr", "name": "franc guinéen" }
+    ],
+    "countries": ["GN"],
+    "flag": "GN",
+    "wikidata": "Q213311",
+    "notes": ["WD mul 'FG', WPi 'FG' (WPl 'Fr')"]
+  },
+  "GTQ": {
+    "numeric": "320",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "Q", "local": "Q" },
+    "nativeNames": [
+      { "lang": "es", "name": "quetzal" }
+    ],
+    "countries": ["GT"],
+    "flag": "GT",
+    "wikidata": "Q207396",
+    "notes": ["WD, WPi, WPl, esWP 'Q'"]
+  },
+  "GYD": {
+    "numeric": "328",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "G$", "local": "$" },
+    "nativeNames": [
+      { "lang": "en", "name": "Guyana dollar" }
+    ],
+    "countries": ["GY"],
+    "flag": "GY",
+    "wikidata": "Q213005",
+    "notes": ["narrow: WPi, WPl; symbol: WD en 'G$', WPi 'G$, GY$'"]
+  },
+  "HKD": {
+    "numeric": "344",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "HK$", "local": "$" },
+    "nativeNames": [
+      { "lang": "zh-Hant", "name": "港元" },
+      { "lang": "en", "name": "Hong Kong dollar" }
+    ],
+    "countries": ["HK"],
+    "flag": "HK",
+    "wikidata": "Q31015",
+    "notes": ["narrow: WPi, WPl; symbol: WD mul 'HK$', esWP 'HK$'"]
+  },
+  "HNL": {
+    "numeric": "340",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "HNL", "local": "L" },
+    "nativeNames": [
+      { "lang": "es", "name": "lempira" }
+    ],
+    "countries": ["HN"],
+    "flag": "HN",
+    "wikidata": "Q4719",
+    "notes": ["narrow: WD, WPi, WPl, esWP 'L'; symbol: ISO ('L' shared with ALL, MDL, LSL, SZL)"]
+  },
+  "HRK": {
+    "numeric": "191",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "historic",
+    "isoEquivalent": null,
+    "symbols": { "international": "HRK", "local": "kn" },
+    "nativeNames": [
+      { "lang": "hr", "name": "hrvatska kuna" }
+    ],
+    "countries": [],
+    "flag": "HR",
+    "notes": ["Withdrawn: the euro replaced it in 2023. Kept because the market still quotes it."]
+  },
+  "HTG": {
+    "numeric": "332",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "G", "local": "G" },
+    "nativeNames": [
+      { "lang": "fr", "name": "gourde" },
+      { "lang": "ht", "name": "goud" }
+    ],
+    "countries": ["HT"],
+    "flag": "HT",
+    "wikidata": "Q203955",
+    "notes": ["WD mul 'G', WPi, WPl, esWP 'G'", "Gde. also seen (WD fr)."]
+  },
+  "HUF": {
+    "numeric": "348",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "Ft", "local": "Ft" },
+    "nativeNames": [
+      { "lang": "hu", "name": "magyar forint" }
+    ],
+    "countries": ["HU"],
+    "flag": "HU",
+    "wikidata": "Q47190",
+    "notes": ["WD, WPi, WPl, esWP 'Ft'"]
+  },
+  "IDR": {
+    "numeric": "360",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "Rp", "local": "Rp" },
+    "nativeNames": [
+      { "lang": "id", "name": "rupiah" }
+    ],
+    "countries": ["ID"],
+    "flag": "ID",
+    "wikidata": "Q41588",
+    "notes": [
+      "WD, WPi, WPl, esWP 'Rp'", "Native name: id label \"rupiah Indonesia\"; Bank Indonesia calls it \"rupiah\"."
+    ]
+  },
+  "ILS": {
+    "numeric": "376",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "₪", "local": "₪" },
+    "nativeNames": [
+      { "lang": "he", "name": "שקל חדש" }
+    ],
+    "countries": ["IL", "PS"],
+    "flag": "IL",
+    "wikidata": "Q131309",
+    "notes": [
+      "WD, WPi, WPl, esWP '₪'",
+      "Countries: PS added from en.wikipedia \"List of circulating currencies\" (not an ISO 4217 entity for this code). NIS also common (WPi)."
+    ]
+  },
+  "IMP": {
+    "numeric": null,
+    "minorUnits": 2,
+    "iso": false,
+    "kind": "local-issue",
+    "isoEquivalent": "GBP",
+    "symbols": { "international": "IM£", "local": "£" },
+    "nativeNames": [
+      { "lang": "en", "name": "Manx pound" },
+      { "lang": "gv", "name": "punt Manninagh" }
+    ],
+    "countries": ["IM"],
+    "flag": "IM",
+    "wikidata": "Q27614",
+    "notes": [
+      "narrow: WD, WPi '£'; symbol: WD mul 'IM£'", "Issuer: Isle of Man Government (Treasury).",
+      "Notes and coins of the Isle of Man Government at par with sterling, which is legal tender on the island too. WD names the Isle of Man Bank as issuer; WPi gives the Government, used here."
+    ]
+  },
+  "INR": {
+    "numeric": "356",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "₹", "local": "₹" },
+    "nativeNames": [
+      { "lang": "hi", "name": "भारतीय रुपया" },
+      { "lang": "en", "name": "Indian rupee" }
+    ],
+    "countries": ["BT", "IN"],
+    "flag": "IN",
+    "wikidata": "Q80524",
+    "notes": ["WD, WPi, WPl, esWP '₹'"]
+  },
+  "IQD": {
+    "numeric": "368",
+    "minorUnits": 3,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "IQD", "local": "ID" },
+    "nativeNames": [
+      { "lang": "ar", "name": "دينار عراقي" },
+      { "lang": "ckb", "name": "دیناری عێراقی" }
+    ],
+    "countries": ["IQ"],
+    "flag": "IQ",
+    "wikidata": "Q193094",
+    "notes": [
+      "narrow: WD mul 'ID', WPl 'ID'; symbol: ISO (ID reads as Indonesia's country code)",
+      "WPi gives 'IQD or د.ع' for the sign."
+    ]
+  },
+  "IRR": {
+    "numeric": "364",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "IRR", "local": "﷼" },
+    "nativeNames": [
+      { "lang": "fa", "name": "ریال ایران" }
+    ],
+    "countries": ["IR"],
+    "flag": "IR",
+    "wikidata": "Q188608",
+    "notes": [
+      "narrow: WD, WPi, esWP '﷼'; symbol: ISO (﷼ shared with YER)",
+      "WPi: the sign is 'not in common use'; Latin 'Rl/Rls'. Prices are commonly quoted in toman (10 rials)."
+    ]
+  },
+  "ISK": {
+    "numeric": "352",
+    "minorUnits": 0,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "ISK", "local": "kr" },
+    "nativeNames": [
+      { "lang": "is", "name": "íslensk króna" }
+    ],
+    "countries": ["IS"],
+    "flag": "IS",
+    "wikidata": "Q131473",
+    "notes": ["narrow: WD, WPi, WPl 'kr'; symbol: ISO ('kr' shared; esWP 'Íkr')"]
+  },
+  "JEP": {
+    "numeric": null,
+    "minorUnits": 2,
+    "iso": false,
+    "kind": "local-issue",
+    "isoEquivalent": "GBP",
+    "symbols": { "international": "JE£", "local": "£" },
+    "nativeNames": [
+      { "lang": "en", "name": "Jersey pound" },
+      { "lang": "fr", "name": "livre de Jersey" }
+    ],
+    "countries": ["GG", "JE"],
+    "flag": "JE",
+    "wikidata": "Q270744",
+    "notes": [
+      "narrow: WD, WPi '£'; symbol: WD mul 'JE£'", "Issuer: States of Jersey.",
+      "Notes and coins of the States of Jersey at par with sterling; Jersey money is also common in Alderney (GG) in summer. Jèrriais name per WPi: louis d'Jèrri."
+    ]
+  },
+  "JMD": {
+    "numeric": "388",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "J$", "local": "$" },
+    "nativeNames": [
+      { "lang": "en", "name": "Jamaican dollar" }
+    ],
+    "countries": ["JM"],
+    "flag": "JM",
+    "wikidata": "Q209792",
+    "notes": ["narrow: WPi, WPl; symbol: WD mul 'J$'"]
+  },
+  "JOD": {
+    "numeric": "400",
+    "minorUnits": 3,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "JD", "local": "JD" },
+    "nativeNames": [
+      { "lang": "ar", "name": "دينار أردني" }
+    ],
+    "countries": ["JO", "PS"],
+    "flag": "JO",
+    "wikidata": "Q203722",
+    "notes": [
+      "WD mul 'JD', WPi 'JD', WPl, esWP 'JD'",
+      "Countries: PS added from en.wikipedia \"List of circulating currencies\" (not an ISO 4217 entity for this code)."
+    ]
+  },
+  "JPY": {
+    "numeric": "392",
+    "minorUnits": 0,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "¥", "local": "¥" },
+    "nativeNames": [
+      { "lang": "ja", "name": "円" }
+    ],
+    "countries": ["JP"],
+    "flag": "JP",
+    "wikidata": "Q8146",
+    "notes": [
+      "WD mul '¥', WPi, WPl, esWP '¥'",
+      "Japanese writes 円 after the amount (WD ja). ¥ alone is read as yen internationally; the renminbi gets CN¥."
+    ]
+  },
+  "KES": {
+    "numeric": "404",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "KSh", "local": "KSh" },
+    "nativeNames": [
+      { "lang": "en", "name": "Kenyan shilling" },
+      { "lang": "sw", "name": "shilingi ya Kenya" }
+    ],
+    "countries": ["KE"],
+    "flag": "KE",
+    "wikidata": "Q202882",
+    "notes": [
+      "WPi lead 'abbreviation: KSh'; WD mul 'Ksh'; WPl 'Sh or Shs (pl.)'", "Amounts are also written 100/= or 100/-."
+    ]
+  },
+  "KGS": {
+    "numeric": "417",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "сом", "local": "сом" },
+    "nativeNames": [
+      { "lang": "ky", "name": "кыргыз сому" },
+      { "lang": "ru", "name": "киргизский сом" }
+    ],
+    "countries": ["KG"],
+    "flag": "KG",
+    "wikidata": "Q35881",
+    "notes": [
+      "symbol and narrow: 'сом', the unit as the National Bank of the Kyrgyz Republic writes it beside amounts (nbkr.kg, 2026-12-03); WPi names the unit сом (Cyrillic) / som (Latin)",
+      "WD, WPi and WPl give the sign the National Bank approved in 2017, ⃀ (U+20C0, Unicode 14.0, 2021): not used here, as Android 7, the oldest system the package supports, predates it."
+    ]
+  },
+  "KHR": {
+    "numeric": "116",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "៛", "local": "៛" },
+    "nativeNames": [
+      { "lang": "km", "name": "រៀល" }
+    ],
+    "countries": ["KH"],
+    "flag": "KH",
+    "wikidata": "Q204737",
+    "notes": ["WD, WPi, WPl, esWP '៛'"]
+  },
+  "KID": {
+    "numeric": null,
+    "minorUnits": 2,
+    "iso": false,
+    "kind": "local-issue",
+    "isoEquivalent": "AUD",
+    "symbols": { "international": "KID", "local": "$" },
+    "nativeNames": [
+      { "lang": "en", "name": "Kiribati dollar" }
+    ],
+    "countries": ["KI"],
+    "flag": "KI",
+    "wikidata": "Q1049963",
+    "notes": [
+      "narrow: WD mul '$' (P5061), WPi '$'; symbol: the de facto code. ja.wikipedia lists 'K$, KID, KRI' without a source, and it/fr Wikipedia say the AUD's 'A$' is often used; no sourced form of its own, so the symbol stays 'KID'",
+      "Issuer: Government of Kiribati.",
+      "Coins only, at par with AUD; Australian notes and coins are what mostly circulates. No circulation coins minted since 1992; the later commemorative and collector issues (the 2000 $5, $10 and $20 pieces, for example) are not everyday money. The remaining circulation coins are legal tender but scarce. WD (and es/fr/it/ja/eo Wikipedia) name the Reserve Bank of Australia as issuer, but the RBA issues only Australian banknotes and this currency is coins only; en and ru Wikipedia give the Government of Kiribati, used here (not yet checked against Kiribati's currency law). No Gilbertese name in sources: it.wikipedia's unsourced 'taara' (also 'tara') is confirmed by no other (no gil label on Wikidata, no Gilbertese entry in en.wiktionary)."
+    ]
+  },
+  "KMF": {
+    "numeric": "174",
+    "minorUnits": 0,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "KMF", "local": "FC" },
+    "nativeNames": [
+      { "lang": "ar", "name": "فرنك قمري" },
+      { "lang": "fr", "name": "franc comorien" }
+    ],
+    "countries": ["KM"],
+    "flag": "KM",
+    "wikidata": "Q267264",
+    "notes": [
+      "narrow: issuer BCC 'FC' (banque-comores.km, 2026-12-03), frWP 'FC', WPi, WPl 'FC' (WD mul 'CF'); symbol: ISO ('FC' shared with CDF)"
+    ]
+  },
+  "KPW": {
+    "numeric": "408",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "KPW", "local": "₩" },
+    "nativeNames": [
+      { "lang": "ko", "name": "조선 원" }
+    ],
+    "countries": ["KP"],
+    "flag": "KP",
+    "wikidata": "Q106720",
+    "notes": ["narrow: WD, WPi, WPl '₩'; symbol: ISO (₩ shared with KRW)"]
+  },
+  "KRW": {
+    "numeric": "410",
+    "minorUnits": 0,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "₩", "local": "₩" },
+    "nativeNames": [
+      { "lang": "ko", "name": "원" }
+    ],
+    "countries": ["KR"],
+    "flag": "KR",
+    "wikidata": "Q202040",
+    "notes": ["WD, WPi, WPl, esWP '₩'"]
+  },
+  "KWD": {
+    "numeric": "414",
+    "minorUnits": 3,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "KD", "local": "KD" },
+    "nativeNames": [
+      { "lang": "ar", "name": "دينار كويتي" }
+    ],
+    "countries": ["KW"],
+    "flag": "KW",
+    "wikidata": "Q193098",
+    "notes": ["WD en 'KD', WPi 'KD', WPl 'KD'"]
+  },
+  "KYD": {
+    "numeric": "136",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "CI$", "local": "$" },
+    "nativeNames": [
+      { "lang": "en", "name": "Cayman Islands dollar" }
+    ],
+    "countries": ["KY"],
+    "flag": "KY",
+    "wikidata": "Q319885",
+    "notes": ["narrow: WPi, WPl; symbol: WD mul 'CI$', esWP 'CI$'"]
+  },
+  "KZT": {
+    "numeric": "398",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "₸", "local": "₸" },
+    "nativeNames": [
+      { "lang": "kk", "name": "Қазақстан теңгесі" },
+      { "lang": "ru", "name": "казахстанский тенге" }
+    ],
+    "countries": ["KZ"],
+    "flag": "KZ",
+    "wikidata": "Q173751",
+    "notes": ["WD, WPi, WPl, esWP '₸'"]
+  },
+  "LAK": {
+    "numeric": "418",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "₭", "local": "₭" },
+    "nativeNames": [
+      { "lang": "lo", "name": "ກີບ" }
+    ],
+    "countries": ["LA"],
+    "flag": "LA",
+    "wikidata": "Q200055",
+    "notes": ["WD, WPi, WPl, esWP '₭'"]
+  },
+  "LBP": {
+    "numeric": "422",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "LL", "local": "LL" },
+    "nativeNames": [
+      { "lang": "ar", "name": "ليرة لبنانية" },
+      { "lang": "fr", "name": "livre libanaise" }
+    ],
+    "countries": ["LB"],
+    "flag": "LB",
+    "wikidata": "Q201880",
+    "notes": ["WD 'LL', WPl 'LL', WPi comment 'None official. LL or ل.ل.'"]
+  },
+  "LKR": {
+    "numeric": "144",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "LKR", "local": "Rs" },
+    "nativeNames": [
+      { "lang": "si", "name": "ශ්‍රී ලංකා රුපියල" },
+      { "lang": "ta", "name": "இலங்கை ரூபாய்" }
+    ],
+    "countries": ["LK"],
+    "flag": "LK",
+    "wikidata": "Q4596",
+    "notes": [
+      "narrow: WD 'Rs', WPl 'Re or Rs (pl.)'; symbol: ISO ('Rs' shared)", "Sinhala රු and Tamil ௹ (WPi)."
+    ]
+  },
+  "LRD": {
+    "numeric": "430",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "L$", "local": "$" },
+    "nativeNames": [
+      { "lang": "en", "name": "Liberian dollar" }
+    ],
+    "countries": ["LR"],
+    "flag": "LR",
+    "wikidata": "Q242988",
+    "notes": ["narrow: WPi, WPl; symbol: WD mul 'L$', WPi 'L$', esWP 'L$'"]
+  },
+  "LSL": {
+    "numeric": "426",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "M", "local": "M" },
+    "nativeNames": [
+      { "lang": "st", "name": "loti" },
+      { "lang": "en", "name": "loti" }
+    ],
+    "countries": ["LS"],
+    "flag": "LS",
+    "wikidata": "Q208039",
+    "notes": [
+      "WD mul 'M', WPl 'L or M (pl.)', WPi comment 'or M (pl.)'",
+      "Singular L (loti), plural M (maloti); amounts are written with M."
+    ]
+  },
+  "LYD": {
+    "numeric": "434",
+    "minorUnits": 3,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "LD", "local": "LD" },
+    "nativeNames": [
+      { "lang": "ar", "name": "دينار ليبي" }
+    ],
+    "countries": ["LY"],
+    "flag": "LY",
+    "wikidata": "Q190699",
+    "notes": ["WD mul 'LD', WPi 'LD', WPl 'LD'"]
+  },
+  "MAD": {
+    "numeric": "504",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "DH", "local": "DH" },
+    "nativeNames": [
+      { "lang": "ar", "name": "درهم مغربي" }
+    ],
+    "countries": ["EH", "MA"],
+    "flag": "MA",
+    "wikidata": "Q200192",
+    "notes": ["WD mul 'DH', WPi 'DH', WPl 'DH'"]
+  },
+  "MDL": {
+    "numeric": "498",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "MDL", "local": "L" },
+    "nativeNames": [
+      { "lang": "ro", "name": "leu moldovenesc" }
+    ],
+    "countries": ["MD"],
+    "flag": "MD",
+    "wikidata": "Q181129",
+    "notes": [
+      "narrow: WD mul 'L', WPi lead 'abbreviation: L'; symbol: ISO ('L' shared)", "WPl 'Leu or Lei (pl.)'."
+    ]
+  },
+  "MGA": {
+    "numeric": "969",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "Ar", "local": "Ar" },
+    "nativeNames": [
+      { "lang": "mg", "name": "ariary" },
+      { "lang": "fr", "name": "ariary" }
+    ],
+    "countries": ["MG"],
+    "flag": "MG",
+    "wikidata": "Q4584",
+    "notes": ["WD, WPi, WPl, esWP 'Ar'"]
+  },
+  "MKD": {
+    "numeric": "807",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "den", "local": "den" },
+    "nativeNames": [
+      { "lang": "mk", "name": "македонски денар" }
+    ],
+    "countries": ["MK"],
+    "flag": "MK",
+    "wikidata": "Q177875",
+    "notes": ["WPi 'den (ден)', mkWP 'ден' (WD mul and WPl 'DEN')"]
+  },
+  "MMK": {
+    "numeric": "104",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "MMK", "local": "K" },
+    "nativeNames": [
+      { "lang": "my", "name": "မြန်မာကျပ်" }
+    ],
+    "countries": ["MM"],
+    "flag": "MM",
+    "wikidata": "Q201875",
+    "notes": ["narrow: WD, WPi 'K', WPl 'K or Ks (pl.)'; symbol: ISO ('K' shared)"]
+  },
+  "MNT": {
+    "numeric": "496",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "₮", "local": "₮" },
+    "nativeNames": [
+      { "lang": "mn", "name": "төгрөг" }
+    ],
+    "countries": ["MN"],
+    "flag": "MN",
+    "wikidata": "Q183435",
+    "notes": ["WD, WPi, WPl, esWP '₮'"]
+  },
+  "MOP": {
+    "numeric": "446",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "MOP$", "local": "$" },
+    "nativeNames": [
+      { "lang": "zh-Hant", "name": "澳門元" },
+      { "lang": "pt", "name": "pataca" }
+    ],
+    "countries": ["MO"],
+    "flag": "MO",
+    "wikidata": "Q241214",
+    "notes": ["narrow: WPl '$'; symbol: WD mul 'MOP$', WPi, esWP 'MOP$'", "Locally also 元 / ptc."]
+  },
+  "MRU": {
+    "numeric": "929",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "UM", "local": "UM" },
+    "nativeNames": [
+      { "lang": "ar", "name": "أوقية موريتانية" }
+    ],
+    "countries": ["MR"],
+    "flag": "MR",
+    "wikidata": "Q207024",
+    "notes": ["WD, WPi, WPl, esWP 'UM'"]
+  },
+  "MUR": {
+    "numeric": "480",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "MUR", "local": "Rs" },
+    "nativeNames": [
+      { "lang": "en", "name": "Mauritian rupee" },
+      { "lang": "fr", "name": "roupie mauricienne" }
+    ],
+    "countries": ["MU"],
+    "flag": "MU",
+    "wikidata": "Q212967",
+    "notes": [
+      "narrow: WPi 'Re/Rs' (the Bank of Mauritius prints 'Rs' on notes), WPl; symbol: ISO ('Rs' shared)"
+    ]
+  },
+  "MVR": {
+    "numeric": "462",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "Rf", "local": "Rf" },
+    "nativeNames": [
+      { "lang": "dv", "name": "ދިވެހި ރުފިޔާ" }
+    ],
+    "countries": ["MV"],
+    "flag": "MV",
+    "wikidata": "Q206600",
+    "notes": [
+      "WD mul 'Rf', WPi abbr 'Rf', WPl 'Rf or ⃂'",
+      "The new rufiyaa sign ⃂ (U+20C2) is in Unicode 18.0 (2026): not used here, as Android 7 and iOS 15, the oldest systems the package supports, predate it."
+    ]
+  },
+  "MWK": {
+    "numeric": "454",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "MK", "local": "MK" },
+    "nativeNames": [
+      { "lang": "en", "name": "Malawian kwacha" },
+      { "lang": "ny", "name": "Kwacha ya Malaŵi" }
+    ],
+    "countries": ["MW"],
+    "flag": "MW",
+    "wikidata": "Q211694",
+    "notes": ["WD mul 'MK', esWP 'MK' (WPi, WPl 'K')"]
+  },
+  "MXN": {
+    "numeric": "484",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "MX$", "local": "$" },
+    "nativeNames": [
+      { "lang": "es", "name": "peso mexicano" }
+    ],
+    "countries": ["MX"],
+    "flag": "MX",
+    "wikidata": "Q4730",
+    "notes": [
+      "narrow: WD, WPi, WPl, esWP '$'; symbol: the package's own form, the country code before the sign, as no source gives one",
+      "Mex$ is also common in English-language press; Banxico writes '$' and 'MXN'. Native name: es label is bare \"peso\"; adjective added."
+    ]
+  },
+  "MXV": {
+    "numeric": "979",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "fund",
+    "isoEquivalent": null,
+    "symbols": { "international": "UDI", "local": "UDI" },
+    "nativeNames": [
+      { "lang": "es", "name": "Unidades de Inversión" }
+    ],
+    "countries": ["MX"],
+    "flag": null,
+    "wikidata": "Q6156187",
+    "notes": [
+      "esWP lead 'Unidades de Inversión (UDI)', ISO name 'Mexican Unidad de Inversion (UDI)'",
+      "Native name: case as written by Banxico."
+    ]
+  },
+  "MYR": {
+    "numeric": "458",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "RM", "local": "RM" },
+    "nativeNames": [
+      { "lang": "ms", "name": "Ringgit Malaysia" }
+    ],
+    "countries": ["MY"],
+    "flag": "MY",
+    "wikidata": "Q163712",
+    "notes": ["WD, WPi, WPl, esWP 'RM'"]
+  },
+  "MZN": {
+    "numeric": "943",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "MT", "local": "MT" },
+    "nativeNames": [
+      { "lang": "pt", "name": "metical" }
+    ],
+    "countries": ["MZ"],
+    "flag": "MZ",
+    "wikidata": "Q200753",
+    "notes": ["WD mul 'MT', WPi 'MT, MTn' (WPl 'Mt')"]
+  },
+  "NAD": {
+    "numeric": "516",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "N$", "local": "$" },
+    "nativeNames": [
+      { "lang": "en", "name": "Namibian dollar" }
+    ],
+    "countries": ["NA"],
+    "flag": "NA",
+    "wikidata": "Q202462",
+    "notes": ["narrow: WPi, WPl; symbol: WD mul 'N$', WPi 'N$', esWP 'N$'"]
+  },
+  "NGN": {
+    "numeric": "566",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "₦", "local": "₦" },
+    "nativeNames": [
+      { "lang": "en", "name": "naira" }
+    ],
+    "countries": ["NG"],
+    "flag": "NG",
+    "wikidata": "Q203567",
+    "notes": ["WD, WPi, WPl, esWP '₦'"]
+  },
+  "NIO": {
+    "numeric": "558",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "C$", "local": "C$" },
+    "nativeNames": [
+      { "lang": "es", "name": "córdoba" }
+    ],
+    "countries": ["NI"],
+    "flag": "NI",
+    "wikidata": "Q207312",
+    "notes": ["WD, WPi, WPl, esWP 'C$'"]
+  },
+  "NOK": {
+    "numeric": "578",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "NOK", "local": "kr" },
+    "nativeNames": [
+      { "lang": "nb", "name": "norsk krone" },
+      { "lang": "nn", "name": "norsk krone" }
+    ],
+    "countries": ["BV", "NO", "SJ"],
+    "flag": "NO",
+    "wikidata": "Q132643",
+    "notes": ["narrow: WD, WPi, WPl 'kr'; symbol: ISO ('kr' shared)"]
+  },
+  "NPR": {
+    "numeric": "524",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "NPR", "local": "Rs" },
+    "nativeNames": [
+      { "lang": "ne", "name": "नेपाली रुपैयाँ" }
+    ],
+    "countries": ["NP"],
+    "flag": "NP",
+    "wikidata": "Q202895",
+    "notes": [
+      "narrow: WPi lead 'informally Re./Rs.', esWP 'Rs'; symbol: ISO ('Rs' shared)",
+      "The Nepali sign is रु (WPi, WPl); WD 'N₨'."
+    ]
+  },
+  "NZD": {
+    "numeric": "554",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "NZ$", "local": "$" },
+    "nativeNames": [
+      { "lang": "en", "name": "New Zealand dollar" },
+      { "lang": "mi", "name": "tāra o Aotearoa" }
+    ],
+    "countries": ["CK", "NU", "NZ", "PN", "TK"],
+    "flag": "NZ",
+    "wikidata": "Q1472704",
+    "notes": ["narrow: WPi, WPl; symbol: WD mul 'NZ$', esWP 'NZ$'"]
+  },
+  "OMR": {
+    "numeric": "512",
+    "minorUnits": 3,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "RO", "local": "RO" },
+    "nativeNames": [
+      { "lang": "ar", "name": "ريال عُماني" }
+    ],
+    "countries": ["OM"],
+    "flag": "OM",
+    "wikidata": "Q272290",
+    "notes": [
+      "WPi banknote tables 'RO 1', 'RO 5' (rial Omani); WD and esWP give only Arabic 'ر.ع.'",
+      "RO as written in English (en.wikipedia 'Omani rial' banknote tables: RO ¼, RO 1, RO 5). The new rial sign ⃄ (U+20C4, Unicode 18.0) is in WPi/WPl: not used here, as Android 7 and iOS 15, the oldest systems the package supports, predate it."
+    ]
+  },
+  "PAB": {
+    "numeric": "590",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "B/.", "local": "B/." },
+    "nativeNames": [
+      { "lang": "es", "name": "balboa" }
+    ],
+    "countries": ["PA"],
+    "flag": "PA",
+    "wikidata": "Q210472",
+    "notes": ["WD, WPi, esWP 'B/.' (WPl 'B/')"]
+  },
+  "PEN": {
+    "numeric": "604",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "S/", "local": "S/" },
+    "nativeNames": [
+      { "lang": "es", "name": "sol" }
+    ],
+    "countries": ["PE"],
+    "flag": "PE",
+    "wikidata": "Q204656",
+    "notes": ["WD preferred 'S/', WPi, WPl 'S/'"]
+  },
+  "PGK": {
+    "numeric": "598",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "PGK", "local": "K" },
+    "nativeNames": [
+      { "lang": "en", "name": "kina" },
+      { "lang": "tpi", "name": "kina" }
+    ],
+    "countries": ["PG"],
+    "flag": "PG",
+    "wikidata": "Q200759",
+    "notes": ["narrow: WD, WPi, WPl 'K'; symbol: ISO ('K' shared with MMK, ZMW)"]
+  },
+  "PHP": {
+    "numeric": "608",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "₱", "local": "₱" },
+    "nativeNames": [
+      { "lang": "fil", "name": "piso ng Pilipinas" },
+      { "lang": "en", "name": "Philippine peso" }
+    ],
+    "countries": ["PH"],
+    "flag": "PH",
+    "wikidata": "Q17193",
+    "notes": ["WD, WPi, WPl, esWP '₱'"]
+  },
+  "PKR": {
+    "numeric": "586",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "PKR", "local": "Rs" },
+    "nativeNames": [
+      { "lang": "ur", "name": "پاکستانی روپیہ" },
+      { "lang": "en", "name": "Pakistani rupee" }
+    ],
+    "countries": ["PK"],
+    "flag": "PK",
+    "wikidata": "Q188289",
+    "notes": [
+      "narrow: WPl 'Re or Rs (pl.)', esWP 'Rs' (WD, WPi '₨'); symbol: ISO ('Rs' shared by several rupees)"
+    ]
+  },
+  "PLN": {
+    "numeric": "985",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "zł", "local": "zł" },
+    "nativeNames": [
+      { "lang": "pl", "name": "złoty" }
+    ],
+    "countries": ["PL"],
+    "flag": "PL",
+    "wikidata": "Q123213",
+    "notes": ["WD, WPi, WPl, esWP 'zł'"]
+  },
+  "PRB": {
+    "numeric": null,
+    "minorUnits": 2,
+    "iso": false,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "руб. ПМР", "local": "руб." },
+    "nativeNames": [
+      { "lang": "ru", "name": "приднестровский рубль" },
+      { "lang": "uk", "name": "придністровський рубль" },
+      { "lang": "ro", "name": "rublă transnistreană" }
+    ],
+    "countries": ["MD"],
+    "flag": null,
+    "wikidata": "Q200979",
+    "notes": [
+      "narrow: issuer writes 'руб.' (cbpmr.net, 2026-12-03); symbol: WPi ('руб.' or 'р.', sometimes followed by 'ПМР'). The bank's own sign (2012) is a font glyph outside Unicode",
+      "Issuer: Transnistrian Republican Bank.",
+      "Currency of Transnistria, a breakaway region of Moldova (ISO 3166 MD). Held at 16.1 per US dollar (the bank's table effective 2026-12-04): a de facto peg, not par, hence no isoEquivalent. Codes: no ISO 4217 code. PRB is the code Wikipedia (en, es, ru) and Wikidata give, and the one kept here (PR is Puerto Rico's prefix); inside Transnistria, banks write RUP (Agroprombank's rate tables, 'USD/RUP', 2026-12-03; the central bank's swap terms, 2011), and the central bank's site gives no code for its own currency. Subunit kopeck; composite (plastic) coins since 2014."
+    ]
+  },
+  "PYG": {
+    "numeric": "600",
+    "minorUnits": 0,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "₲", "local": "₲" },
+    "nativeNames": [
+      { "lang": "es", "name": "guaraní" },
+      { "lang": "gn", "name": "guarani" }
+    ],
+    "countries": ["PY"],
+    "flag": "PY",
+    "wikidata": "Q207514",
+    "notes": ["WD, WPi '₲ or Gs.', WPl, esWP", "Gs. is common locally."]
+  },
+  "QAR": {
+    "numeric": "634",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "QR", "local": "QR" },
+    "nativeNames": [
+      { "lang": "ar", "name": "ريال قطري" }
+    ],
+    "countries": ["QA"],
+    "flag": "QA",
+    "wikidata": "Q206386",
+    "notes": ["WD mul 'QR', WPi 'QR', WPl 'QR', esWP 'QR'"]
+  },
+  "RON": {
+    "numeric": "946",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "RON", "local": "lei" },
+    "nativeNames": [
+      { "lang": "ro", "name": "leu românesc" }
+    ],
+    "countries": ["RO"],
+    "flag": "RO",
+    "wikidata": "Q131645",
+    "notes": [
+      "narrow: WD mul 'lei'/'leu', WPl 'Leu or Lei (pl.)'; symbol: ISO", "Romanians write amounts with 'lei' (plural)."
+    ]
+  },
+  "RSD": {
+    "numeric": "941",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "din", "local": "din" },
+    "nativeNames": [
+      { "lang": "sr", "name": "српски динар" }
+    ],
+    "countries": ["RS"],
+    "flag": "RS",
+    "wikidata": "Q172524",
+    "notes": ["WD mul 'din', srWP 'дин. / д.', WPi abbr 'DIN / дин' (small caps; WPl 'DIN')"]
+  },
+  "RUB": {
+    "numeric": "643",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "₽", "local": "₽" },
+    "nativeNames": [
+      { "lang": "ru", "name": "российский рубль" }
+    ],
+    "countries": ["RU"],
+    "flag": "RU",
+    "wikidata": "Q41044",
+    "notes": ["WD, WPi, WPl, esWP '₽'"]
+  },
+  "RWF": {
+    "numeric": "646",
+    "minorUnits": 0,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "FRw", "local": "FRw" },
+    "nativeNames": [
+      { "lang": "rw", "name": "amafaranga y'u Rwanda" },
+      { "lang": "en", "name": "Rwandan franc" },
+      { "lang": "fr", "name": "franc rwandais" },
+      { "lang": "sw", "name": "faranga ya Rwanda" }
+    ],
+    "countries": ["RW"],
+    "flag": "RW",
+    "wikidata": "Q4741",
+    "notes": ["WPl 'FRw', WD fr 'FRw' (WPi 'RF, R₣')", "FRw kept; RF and R₣ (WPi) are in use too."]
+  },
+  "SAR": {
+    "numeric": "682",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "SR", "local": "SR" },
+    "nativeNames": [
+      { "lang": "ar", "name": "ريال سعودي" }
+    ],
+    "countries": ["SA"],
+    "flag": "SA",
+    "wikidata": "Q199857",
+    "notes": [
+      "WD mul 'SR'",
+      "The new riyal sign ⃁ (U+20C1, Unicode 17.0, SAMA 2025) is in WPi and WPl: not used here, as Android 7 and iOS 15, the oldest systems the package supports, predate it."
+    ]
+  },
+  "SBD": {
+    "numeric": "090",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "SI$", "local": "$" },
+    "nativeNames": [
+      { "lang": "en", "name": "Solomon Islands dollar" }
+    ],
+    "countries": ["SB"],
+    "flag": "SB",
+    "wikidata": "Q4597",
+    "notes": ["narrow: WPi, WPl; symbol: WD mul 'SI$', WPi 'SI$'"]
+  },
+  "SCR": {
+    "numeric": "690",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "SCR", "local": "Rs" },
+    "nativeNames": [
+      { "lang": "en", "name": "Seychelles rupee" },
+      { "lang": "fr", "name": "roupie seychelloise" }
+    ],
+    "countries": ["SC"],
+    "flag": "SC",
+    "wikidata": "Q4595",
+    "notes": [
+      "narrow: WPl 'Re or Rs (pl.)', WPi 'R, SCR, SR, Re/Rs'; symbol: ISO",
+      "The code is the international symbol: WD gives 'SRe' and esWP 'SR o SRe', and SR is the Saudi riyal's."
+    ]
+  },
+  "SDG": {
+    "numeric": "938",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "SDG", "local": "LS" },
+    "nativeNames": [
+      { "lang": "ar", "name": "جنيه سوداني" },
+      { "lang": "en", "name": "Sudanese pound" }
+    ],
+    "countries": ["SD"],
+    "flag": "SD",
+    "wikidata": "Q271206",
+    "notes": [
+      "narrow: WPl 'LS', WPi comment 'None official. LS or ج.س'; symbol: ISO (LS is shared with the Syrian pound)",
+      "WD en 'sud£', esWP 'SD£'."
+    ]
+  },
+  "SEK": {
+    "numeric": "752",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "SEK", "local": "kr" },
+    "nativeNames": [
+      { "lang": "sv", "name": "svensk krona" }
+    ],
+    "countries": ["SE"],
+    "flag": "SE",
+    "wikidata": "Q122922",
+    "notes": [
+      "narrow: WD, WPi, WPl, esWP 'kr'; symbol: ISO ('kr' shared by four crowns)", "Swedish also ':-' (WPi)."
+    ]
+  },
+  "SGD": {
+    "numeric": "702",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "S$", "local": "$" },
+    "nativeNames": [
+      { "lang": "en", "name": "Singapore dollar" },
+      { "lang": "ms", "name": "Dolar Singapura" },
+      { "lang": "zh-Hans", "name": "新加坡元" },
+      { "lang": "ta", "name": "சிங்கப்பூர் வெள்ளி" }
+    ],
+    "countries": ["SG"],
+    "flag": "SG",
+    "wikidata": "Q190951",
+    "notes": ["narrow: WPi, WPl; symbol: WD mul 'S$', WPl 'S$', esWP 'S$'"]
+  },
+  "SHP": {
+    "numeric": "654",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "SHP", "local": "£" },
+    "nativeNames": [
+      { "lang": "en", "name": "Saint Helena pound" }
+    ],
+    "countries": ["AC", "SH"],
+    "flag": "SH",
+    "wikidata": "Q374453",
+    "notes": [
+      "narrow: WD, WPi, WPl '£'; symbol: ISO (no disambiguated form in sources)", "Pegged 1:1 to GBP."
+    ]
+  },
+  "SLE": {
+    "numeric": "925",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "Le", "local": "Le" },
+    "nativeNames": [
+      { "lang": "en", "name": "leone" }
+    ],
+    "countries": ["SL"],
+    "flag": "SL",
+    "wikidata": "Q4587",
+    "notes": ["WD, WPi, WPl, esWP 'Le'"]
+  },
+  "SLL": {
+    "numeric": "694",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "historic",
+    "isoEquivalent": null,
+    "symbols": { "international": "SLL", "local": "Le" },
+    "nativeNames": [],
+    "countries": [],
+    "flag": "SL",
+    "notes": [
+      "Withdrawn: the new leone (SLE) replaced it in 2022, 1 SLE to 1,000 SLL. Kept because the market still quotes it."
+    ]
+  },
+  "SLS": {
+    "numeric": null,
+    "minorUnits": 2,
+    "iso": false,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "Sl.Sh.", "local": "Sl.Sh." },
+    "nativeNames": [
+      { "lang": "so", "name": "shilin Somaliland" },
+      { "lang": "ar", "name": "شلن صوماليلاندي" }
+    ],
+    "countries": ["SO"],
+    "flag": null,
+    "wikidata": "Q737384",
+    "notes": [
+      "WPi 'Sl.Sh.' (also 'SLSH'; '/-' written after amounts)", "Issuer: Bank of Somaliland.",
+      "Currency of Somaliland (ISO 3166 SO). Not fixed: the Bank of Somaliland sets an official rate against the US dollar (4,550 in Nov 2000, 8,530 in Dec 2022), and hawala agents and money changers quote unofficial ones; about 10,000 per US dollar was the generally recognized rate in Sept 2025 (WPi). SLS is the most common of several unofficial codes (SL is Sierra Leone's prefix): SQS, SSH and SIS also appear, and the usual written abbreviation is Sl.Sh. or SLSH. Cents are nominal and were never issued; notes 100 to 5,000. so name: WPi infobox spelling (the lead writes 'Shillin')."
+    ]
+  },
+  "SOS": {
+    "numeric": "706",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "Sh.So.", "local": "Sh.So." },
+    "nativeNames": [
+      { "lang": "so", "name": "shilin Soomaali" },
+      { "lang": "ar", "name": "شلن صومالي" }
+    ],
+    "countries": ["SO"],
+    "flag": "SO",
+    "wikidata": "Q4603",
+    "notes": ["WD mul 'Sh.So.', WPi 'Sh.So.'"]
+  },
+  "SRD": {
+    "numeric": "968",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "Sr$", "local": "$" },
+    "nativeNames": [
+      { "lang": "nl", "name": "Surinaamse dollar" }
+    ],
+    "countries": ["SR"],
+    "flag": "SR",
+    "wikidata": "Q202036",
+    "notes": [
+      "narrow: WD, WPi, WPl '$'; symbol: esWP 'Sr$' (WPi 'Sur$')",
+      "Sr$ (esWP) kept; WPi gives Sur$, and the central bank mostly writes 'SRD'."
+    ]
+  },
+  "SSP": {
+    "numeric": "728",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "SSP", "local": "SSP" },
+    "nativeNames": [
+      { "lang": "en", "name": "South Sudanese pound" }
+    ],
+    "countries": ["SS"],
+    "flag": "SS",
+    "wikidata": "Q244366",
+    "notes": [
+      "WPi lead: 'ISO code and abbreviation: SSP' (citing the Bank of South Sudan); WPl gives 'SS£'",
+      "SS£ is also seen (WPl); WD's 'Db' on this item is not used (Db is the dobra's sign)."
+    ]
+  },
+  "STN": {
+    "numeric": "930",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "Db", "local": "Db" },
+    "nativeNames": [
+      { "lang": "pt", "name": "dobra" }
+    ],
+    "countries": ["ST"],
+    "flag": "ST",
+    "wikidata": "Q193712",
+    "notes": ["WPi 'Db', WPl 'Db', WD pt 'Db' (WD mul '₡' looks wrong)"]
+  },
+  "SVC": {
+    "numeric": "222",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "SVC", "local": "₡" },
+    "nativeNames": [
+      { "lang": "es", "name": "colón salvadoreño" }
+    ],
+    "countries": ["SV"],
+    "flag": "SV",
+    "wikidata": "Q829043",
+    "notes": [
+      "narrow: WPi '₡', esWP '₡'; symbol: ISO (₡ shared with CRC)",
+      "Not in practical use: El Salvador uses USD (since 2001), the colón remains in ISO 4217."
+    ]
+  },
+  "SYP": {
+    "numeric": "760",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "SYP", "local": "LS" },
+    "nativeNames": [
+      { "lang": "ar", "name": "ليرة سورية" }
+    ],
+    "countries": ["SY"],
+    "flag": "SY",
+    "wikidata": "Q240468",
+    "notes": [
+      "narrow: WD mul 'LS', WPl 'LS', WPi comment 'LS, SP, or ل.س'; symbol: ISO (LS shared with the Sudanese pound)",
+      "WD en 'syr£', esWP 'S£'. The Central Bank of Syria prints 'SP' on notes (WPi). Redenominated 100:1 with new notes from January 2026 (old notes exchanged until 30 July 2026); the ISO code is still SYP/760."
+    ]
+  },
+  "SZL": {
+    "numeric": "748",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "E", "local": "E" },
+    "nativeNames": [
+      { "lang": "ss", "name": "lilangeni" },
+      { "lang": "en", "name": "lilangeni" }
+    ],
+    "countries": ["SZ"],
+    "flag": "SZ",
+    "wikidata": "Q4823",
+    "notes": [
+      "WD mul 'E', WPi 'L or E (pl.)', WPl",
+      "Singular L (lilangeni), plural E (emalangeni); amounts are written with E. Native name: ss label \"Emalangeni\" is the plural; singular used."
+    ]
+  },
+  "THB": {
+    "numeric": "764",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "฿", "local": "฿" },
+    "nativeNames": [
+      { "lang": "th", "name": "บาท" }
+    ],
+    "countries": ["TH"],
+    "flag": "TH",
+    "wikidata": "Q177882",
+    "notes": ["WD, WPi comment '฿ or บ', WPl, esWP '฿'"]
+  },
+  "TJS": {
+    "numeric": "972",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "SM", "local": "SM" },
+    "nativeNames": [
+      { "lang": "tg", "name": "сомонӣ" },
+      { "lang": "ru", "name": "таджикский сомони" }
+    ],
+    "countries": ["TJ"],
+    "flag": "TJ",
+    "wikidata": "Q199886",
+    "notes": ["WD mul 'SM', WPi 'SM', WPl 'SM'"]
+  },
+  "TMT": {
+    "numeric": "934",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "TMT", "local": "m" },
+    "nativeNames": [
+      { "lang": "tk", "name": "manat" }
+    ],
+    "countries": ["TM"],
+    "flag": "TM",
+    "wikidata": "Q486637",
+    "notes": ["narrow: WPi 'm', WPl 'm'; symbol: WD mul 'TMT'"]
+  },
+  "TND": {
+    "numeric": "788",
+    "minorUnits": 3,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "DT", "local": "DT" },
+    "nativeNames": [
+      { "lang": "ar", "name": "دينار تونسي" }
+    ],
+    "countries": ["TN"],
+    "flag": "TN",
+    "wikidata": "Q4602",
+    "notes": ["WD mul 'DT', WPi comment 'DT (Latin)', WPl 'DT'"]
+  },
+  "TOP": {
+    "numeric": "776",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "T$", "local": "$" },
+    "nativeNames": [
+      { "lang": "to", "name": "paʻanga" },
+      { "lang": "en", "name": "Tongan paʻanga" }
+    ],
+    "countries": ["TO"],
+    "flag": "TO",
+    "wikidata": "Q4613",
+    "notes": [
+      "narrow: issuer NRBT writes '$' (reservebank.to, 2026-12-03); symbol: WD, WPi, WPl, esWP 'T$' (WPi: 'sometimes PT')"
+    ]
+  },
+  "TRY": {
+    "numeric": "949",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "₺", "local": "₺" },
+    "nativeNames": [
+      { "lang": "tr", "name": "Türk lirası" }
+    ],
+    "countries": ["TR"],
+    "flag": "TR",
+    "wikidata": "Q172872",
+    "notes": ["WD, WPi, WPl, esWP '₺'", "TL also common (WPi)."]
+  },
+  "TTD": {
+    "numeric": "780",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "TT$", "local": "$" },
+    "nativeNames": [
+      { "lang": "en", "name": "Trinidad and Tobago dollar" }
+    ],
+    "countries": ["TT"],
+    "flag": "TT",
+    "wikidata": "Q242890",
+    "notes": ["narrow: WPi, WPl; symbol: WD mul 'TT$'"]
+  },
+  "TVD": {
+    "numeric": null,
+    "minorUnits": 2,
+    "iso": false,
+    "kind": "local-issue",
+    "isoEquivalent": "AUD",
+    "symbols": { "international": "TV$", "local": "$" },
+    "nativeNames": [
+      { "lang": "en", "name": "Tuvaluan dollar" }
+    ],
+    "countries": ["TV"],
+    "flag": "TV",
+    "wikidata": "Q4406",
+    "notes": [
+      "narrow: WPi '$'; symbol: WD en 'TV$' (also '$T'), WPi '$, $T, TV$'", "Issuer: Government of Tuvalu.",
+      "Coins only, at par with AUD; Australian notes are used. No circulation coins struck since 1994; those already issued are legal tender and still passed. The bullion and collector coins the Perth Mint strikes for Tuvalu are legal tender too, but are not meant to circulate. WD names the National Bank of Tuvalu as issuer; WPi, the Perth Mint and ABC News give the Government of Tuvalu, used here (its Ministry of Finance approves the designs). No Tuvaluan name in sources."
+    ]
+  },
+  "TWD": {
+    "numeric": "901",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "NT$", "local": "$" },
+    "nativeNames": [
+      { "lang": "zh-Hant", "name": "新臺幣" }
+    ],
+    "countries": ["TW"],
+    "flag": "TW",
+    "wikidata": "Q208526",
+    "notes": ["narrow: WPl; symbol: WD 'NT$', WPi 'NT$', esWP 'NT$'", "Locally also 元 (WPi)."]
+  },
+  "TZS": {
+    "numeric": "834",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "TSh", "local": "TSh" },
+    "nativeNames": [
+      { "lang": "sw", "name": "shilingi ya Tanzania" },
+      { "lang": "en", "name": "Tanzanian shilling" }
+    ],
+    "countries": ["TZ"],
+    "flag": "TZ",
+    "wikidata": "Q4589",
+    "notes": ["WPi lead 'abbreviation: TSh', WD mul 'TSh'; WPl 'Sh'", "Also 100/= or 100/-."]
+  },
+  "UAH": {
+    "numeric": "980",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "₴", "local": "₴" },
+    "nativeNames": [
+      { "lang": "uk", "name": "гривня" }
+    ],
+    "countries": ["UA"],
+    "flag": "UA",
+    "wikidata": "Q81893",
+    "notes": ["WD, WPi, WPl, esWP '₴'"]
+  },
+  "UFV": {
+    "numeric": null,
+    "minorUnits": null,
+    "iso": false,
+    "kind": "unit-of-account",
+    "isoEquivalent": null,
+    "symbols": { "international": "UFV", "local": "UFV" },
+    "nativeNames": [
+      { "lang": "es", "name": "Unidad de Fomento de Vivienda" }
+    ],
+    "countries": ["BO"],
+    "flag": null,
+    "wikidata": "Q6156116",
+    "notes": [
+      "the abbreviation of Decreto Supremo 26390 and the BCB", "Issuer: Banco Central de Bolivia.",
+      "Bolivia's CPI-indexed unit (Decreto Supremo 26390, 2001; Ley 2434): the BCB publishes its value in bolivianos every day, to 5 decimals; contracts and tax debts are kept in it. Not in ISO 4217, and not the ISO Mvdol (BOV), which follows the US dollar. Name as in the decree (WD label adds 'la')."
+    ]
+  },
+  "UGX": {
+    "numeric": "800",
+    "minorUnits": 0,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "USh", "local": "USh" },
+    "nativeNames": [
+      { "lang": "en", "name": "Ugandan shilling" },
+      { "lang": "sw", "name": "shilingi ya Uganda" }
+    ],
+    "countries": ["UG"],
+    "flag": "UG",
+    "wikidata": "Q4598",
+    "notes": ["WPi lead 'abbreviation: USh', esWP 'USh' (WD 'Ush')", "Also 100/= or 100/-."]
+  },
+  "UI": {
+    "numeric": null,
+    "minorUnits": 0,
+    "iso": false,
+    "kind": "unit-of-account",
+    "isoEquivalent": "UYI",
+    "symbols": { "international": "UI", "local": "UI" },
+    "nativeNames": [
+      { "lang": "es", "name": "Unidad Indexada" }
+    ],
+    "countries": ["UY"],
+    "flag": null,
+    "wikidata": "Q115124969",
+    "notes": [
+      "Ley 17.761 'Unidad Indexada (UI)'; the BCU and INE write 'UI'",
+      "Issuer: Instituto Nacional de Estadística (Uruguay).",
+      "Uruguay's inflation-indexed unit (Ley 17.761): $1.2841 on 2003-08-01, its peso value moves every day with the CPI; INE computes it, to 4 decimals. The same unit as ISO's fund code UYI (minorUnits 0 copied from it). The BCU publishes it every calendar day (its code 9800)."
+    ]
+  },
+  "UP": {
+    "numeric": null,
+    "minorUnits": 4,
+    "iso": false,
+    "kind": "unit-of-account",
+    "isoEquivalent": "UYW",
+    "symbols": { "international": "UP", "local": "UP" },
+    "nativeNames": [
+      { "lang": "es", "name": "Unidad Previsional" }
+    ],
+    "countries": ["UY"],
+    "flag": null,
+    "wikidata": "Q107631325",
+    "notes": [
+      "Ley 19.608 art. 1 'Unidad Previsional (UP)'; INE writes 'Unidad Previsional (UP)'; the BCU names it 'UNIDAD PREVISIONAL' (code 9700)",
+      "Issuer: Instituto Nacional de Estadística (Uruguay).",
+      "Uruguay's wage-indexed unit of account (Ley 19.608, 2018): $1.00 at the start; INE administers it and publishes a value for every day, moving daily so that each month it gathers the variation of INE's Índice Medio de Salarios Nominales in the month before. The same unit as ISO's UYW (numeric 927; minorUnits 4 copied from it). The BCU publishes it every calendar day to 4 decimals (its code 9700, 'UNIDAD PREVISIONAL')."
+    ]
+  },
+  "UR": {
+    "numeric": null,
+    "minorUnits": null,
+    "iso": false,
+    "kind": "unit-of-account",
+    "isoEquivalent": null,
+    "symbols": { "international": "UR", "local": "UR" },
+    "nativeNames": [
+      { "lang": "es", "name": "Unidad Reajustable" }
+    ],
+    "countries": ["UY"],
+    "flag": null,
+    "notes": [
+      "Decreto-Ley 14.219 art. 14 ('UR - Unidad Reajustable'); the monthly decrees ('Unidad Reajustable (UR)') and INE ('UR, URA') write 'UR'",
+      "Issuer: Banco Hipotecario del Uruguay (publishes the monthly value; the Poder Ejecutivo fixes it by monthly decree for rents, Decreto-Ley 14.219).",
+      "Uruguay's housing unit (Ley 13.728 of 1968, art. 38): the Banco Hipotecario del Uruguay publishes its peso value each month, to 2 decimals, adjusted by the Índice Medio de Salarios (Ley 13.728 arts. 38-39; INE computes the IMS), and the Poder Ejecutivo repeats it by monthly decree for rents (Decreto-Ley 14.219), e.g. May 2026 at $1.921,36 (Decreto 139/026); mortgages and housing law use it. Not in ISO 4217; no Wikidata item. The BCU publishes it daily (its code 9900). Not the URA, the separate rent unit fixed by the same decrees."
+    ]
+  },
+  "USD": {
+    "numeric": "840",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "US$", "local": "$" },
+    "nativeNames": [
+      { "lang": "en", "name": "United States dollar" }
+    ],
+    "countries": [
+      "AS", "BQ", "DG", "EC", "FM", "GU", "HT", "IO", "LR", "MH", "MP", "PA", "PR", "PW", "SV", "TC", "TL", "UM", "US",
+      "VG", "VI", "ZW"
+    ],
+    "flag": "US",
+    "wikidata": "Q4917",
+    "notes": [
+      "narrow: WD ($, preferred), WPi, WPl; symbol: WD en 'US$'; issuer of the quote BCU writes 'US$' (bcu.gub.uy home, 2026-12-02)",
+      "Countries: LR added from en.wikipedia \"List of circulating currencies\", ZW from en.wikipedia \"Zimbabwe\" (de facto alongside ZWG); neither is an ISO 4217 entity for this code. HT lists USD, as ISO 4217 does, though the gourde is Haiti's only legal tender."
+    ]
+  },
+  "USN": {
+    "numeric": "997",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "fund",
+    "isoEquivalent": null,
+    "symbols": { "international": "USN", "local": "$" },
+    "nativeNames": [
+      { "lang": "en", "name": "US dollar (next day)" }
+    ],
+    "countries": ["US"],
+    "flag": null,
+    "wikidata": "Q114778501",
+    "notes": [
+      "narrow: as USD; symbol: ISO (a next-day settlement funds code for the US dollar)",
+      "The Spanish name is the package's own translation (no Spanish label on Wikidata)."
+    ]
+  },
+  "UTM": {
+    "numeric": null,
+    "minorUnits": null,
+    "iso": false,
+    "kind": "unit-of-account",
+    "isoEquivalent": null,
+    "symbols": { "international": "UTM", "local": "UTM" },
+    "nativeNames": [
+      { "lang": "es", "name": "Unidad Tributaria Mensual" }
+    ],
+    "countries": ["CL"],
+    "flag": null,
+    "wikidata": "Q6156171",
+    "notes": [
+      "the SII's abbreviation", "Issuer: Servicio de Impuestos Internos (Chile).",
+      "Chile's monthly tax unit (Código Tributario, DL 830, art. 8 N° 10): set each month from the CPI, in whole pesos (cents under 50 dropped, 50 or more rounded up); taxes, fines and fees are written in it. Not in ISO 4217 (the UF is, as CLF)."
+    ]
+  },
+  "UVA": {
+    "numeric": null,
+    "minorUnits": null,
+    "iso": false,
+    "kind": "unit-of-account",
+    "isoEquivalent": null,
+    "symbols": { "international": "UVA", "local": "UVA" },
+    "nativeNames": [
+      { "lang": "es", "name": "Unidad de Valor Adquisitivo" }
+    ],
+    "countries": ["AR"],
+    "flag": null,
+    "wikidata": "Q109423582",
+    "notes": [
+      "the BCRA's abbreviation since its 2016-09-15 rename, as in its daily 'B' communications (B 11417/2016: 'Unidad de Valor Adquisitivo actualizable por \"CER\" - Ley 25.827 (\"UVA\")'); Com. 'A' 5945 (April 2016) had called the unit 'UVI'",
+      "Issuer: Banco Central de la República Argentina.",
+      "Argentina's CER-indexed unit (BCRA Com. 'A' 5945 and 'A' 6069; called 'UVI' until the BCRA renamed it UVA on 2016-09-15): 14.05 pesos on 2016-03-31, a thousandth of a square metre of housing then; the BCRA publishes its value for every calendar day, to 2 decimals. Mortgages, loans and deposits are written in it. Not in ISO 4217, and not the BCRA's other unit, the UVI, which is indexed by construction costs. Wikidata's label is 'Unidad Valor Adquisitivo' (without 'de')."
+    ]
+  },
+  "UYI": {
+    "numeric": "940",
+    "minorUnits": 0,
+    "iso": true,
+    "kind": "fund",
+    "isoEquivalent": null,
+    "symbols": { "international": "UI", "local": "UI" },
+    "nativeNames": [
+      { "lang": "es", "name": "Unidad Indexada" }
+    ],
+    "countries": ["UY"],
+    "flag": null,
+    "wikidata": "Q115124969",
+    "notes": [
+      "ISO name 'Uruguay Peso en Unidades Indexadas (UI)'; 'UI' is the abbreviation used in Uruguay (BCU, contracts)",
+      "Native name: no es label on Wikidata; the BCU name."
+    ]
+  },
+  "UYU": {
+    "numeric": "858",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "$U", "local": "$" },
+    "nativeNames": [
+      { "lang": "es", "name": "peso uruguayo" }
+    ],
+    "countries": ["UY"],
+    "flag": "UY",
+    "wikidata": "Q209272",
+    "notes": [
+      "narrow: WPi, WPl, esWP '$'; issuer BCU writes pesos with '$' and dollars 'US$'; symbol: WD mul '$U'",
+      "Also seen: 'UYU', 'Ur$' (WPi comment, World Bank style guide). In Uruguay '$U' is the usual disambiguated form; the BCU itself uses plain '$'."
+    ]
+  },
+  "UYW": {
+    "numeric": "927",
+    "minorUnits": 4,
+    "iso": true,
+    "kind": "fund",
+    "isoEquivalent": null,
+    "symbols": { "international": "UP", "local": "UP" },
+    "nativeNames": [
+      { "lang": "es", "name": "Unidad Previsional" }
+    ],
+    "countries": ["UY"],
+    "flag": null,
+    "wikidata": "Q107631325",
+    "notes": [
+      "Ley 19.608 (2018) art. 1 created the 'Unidad Previsional (UP)'; INE writes 'Unidad Previsional (UP)'; no symbol in WD/WPi",
+      "Native name: no es label on Wikidata; the BCU name."
+    ]
+  },
+  "UZS": {
+    "numeric": "860",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "UZS", "local": "soʻm" },
+    "nativeNames": [
+      { "lang": "uz", "name": "soʻm" }
+    ],
+    "countries": ["UZ"],
+    "flag": "UZ",
+    "wikidata": "Q487888",
+    "notes": [
+      "narrow: WD mul 'Soʻm' (lower-cased), WPl 'Sʻ'; symbol: ISO",
+      "No sign is in common use, so the code is the international symbol."
+    ]
+  },
+  "VED": {
+    "numeric": "926",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "Bs.D", "local": "Bs." },
+    "nativeNames": [
+      { "lang": "es", "name": "bolívar digital" }
+    ],
+    "countries": ["VE"],
+    "flag": "VE",
+    "wikidata": "Q123493742",
+    "notes": ["narrow: WPi 'Bs.', esWP 'Bs.'; symbol: WPl 'Bs.D', WPi comment 'or Bs.D'"]
+  },
+  "VES": {
+    "numeric": "928",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "Bs.S", "local": "Bs." },
+    "nativeNames": [
+      { "lang": "es", "name": "bolívar soberano" }
+    ],
+    "countries": ["VE"],
+    "flag": "VE",
+    "wikidata": "Q56349362",
+    "notes": [
+      "narrow: WPi 'Bs.'; symbol: WD 'Bs.S', WPl 'Bs.S'", "Venezuela's central bank writes 'Bs.' for current amounts."
+    ]
+  },
+  "VND": {
+    "numeric": "704",
+    "minorUnits": 0,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "₫", "local": "₫" },
+    "nativeNames": [
+      { "lang": "vi", "name": "đồng Việt Nam" }
+    ],
+    "countries": ["VN"],
+    "flag": "VN",
+    "wikidata": "Q192090",
+    "notes": ["WD, WPi, WPl, esWP '₫'"]
+  },
+  "VUV": {
+    "numeric": "548",
+    "minorUnits": 0,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "VT", "local": "VT" },
+    "nativeNames": [
+      { "lang": "bi", "name": "vatu" },
+      { "lang": "en", "name": "vatu" },
+      { "lang": "fr", "name": "vatu" }
+    ],
+    "countries": ["VU"],
+    "flag": "VU",
+    "wikidata": "Q207523",
+    "notes": [
+      "WD mul 'VT', WPi lead 'VT', WPl 'VT'",
+      "Vt also seen (esWP). Native name: en label \"Vanuatu vatus\" fixed to \"vatu\"."
+    ]
+  },
+  "WST": {
+    "numeric": "882",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "WS$", "local": "$" },
+    "nativeNames": [
+      { "lang": "sm", "name": "tālā" },
+      { "lang": "en", "name": "Samoan tālā" }
+    ],
+    "countries": ["WS"],
+    "flag": "WS",
+    "wikidata": "Q4588",
+    "notes": [
+      "narrow: WPi, WPl '$'; symbol: WD 'WS$', esWP 'WS$'",
+      "Locally also T / ST / SAT (WPi). The issuer, the Central Bank of Samoa, writes 'SAT' and 'SAT $' (cbs.gov.ws, 2026-12-03) and never 'WS$'. WPi: 'The symbol WS$ is still used'."
+    ]
+  },
+  "XAD": {
+    "numeric": "396",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "fund",
+    "isoEquivalent": null,
+    "symbols": { "international": "XAD", "local": "XAD" },
+    "nativeNames": [],
+    "countries": [],
+    "flag": null,
+    "wikidata": "Q134441291",
+    "notes": [
+      "ISO (no symbol in sources)",
+      "The Arab Monetary Fund has written 'AAD' for this unit: not verified (amf.org.ae refused the request). Kind: ISO 4217 flags XAD as a fund (IsFund); it is the Arab Monetary Fund's unit of account. The Spanish name is the package's own translation (no Spanish label on Wikidata)."
+    ]
+  },
+  "XAF": {
+    "numeric": "950",
+    "minorUnits": 0,
+    "iso": true,
+    "kind": "supranational",
+    "isoEquivalent": null,
+    "symbols": { "international": "XAF", "local": "F.CFA" },
+    "nativeNames": [
+      { "lang": "fr", "name": "franc CFA d'Afrique centrale" }
+    ],
+    "countries": ["CF", "CG", "CM", "GA", "GQ", "TD"],
+    "flag": null,
+    "wikidata": "Q847739",
+    "notes": [
+      "narrow: WPi, WPl 'F.CFA'; symbol: ISO (F.CFA shared with XOF)",
+      "BEAC's site (beac.int) speaks of the 'Franc CFA' and quotes rates against XAF; FCFA is also seen."
+    ]
+  },
+  "XAG": {
+    "numeric": "961",
+    "minorUnits": null,
+    "iso": true,
+    "kind": "metal",
+    "isoEquivalent": null,
+    "symbols": { "international": "XAG", "local": "XAG" },
+    "nativeNames": [],
+    "countries": [],
+    "flag": null,
+    "wikidata": "Q1584286",
+    "notes": [
+      "ISO (no symbol)", "The Spanish name is the package's own translation (no Spanish label on Wikidata)."
+    ]
+  },
+  "XAU": {
+    "numeric": "959",
+    "minorUnits": null,
+    "iso": true,
+    "kind": "metal",
+    "isoEquivalent": null,
+    "symbols": { "international": "XAU", "local": "XAU" },
+    "nativeNames": [],
+    "countries": [],
+    "flag": null,
+    "wikidata": "Q791975",
+    "notes": [
+      "ISO (no symbol)", "The Spanish name is the package's own translation (no Spanish label on Wikidata)."
+    ]
+  },
+  "XBA": {
+    "numeric": "955",
+    "minorUnits": null,
+    "iso": true,
+    "kind": "supranational",
+    "isoEquivalent": null,
+    "symbols": { "international": "XBA", "local": "XBA" },
+    "nativeNames": [],
+    "countries": [],
+    "flag": null,
+    "wikidata": "Q115123957",
+    "notes": [
+      "ISO (no symbol)", "The Spanish name is the package's own translation (no Spanish label on Wikidata)."
+    ]
+  },
+  "XBB": {
+    "numeric": "956",
+    "minorUnits": null,
+    "iso": true,
+    "kind": "supranational",
+    "isoEquivalent": null,
+    "symbols": { "international": "XBB", "local": "XBB" },
+    "nativeNames": [],
+    "countries": [],
+    "flag": null,
+    "wikidata": "Q115124012",
+    "notes": [
+      "ISO (no symbol)", "The Spanish name is the package's own translation (no Spanish label on Wikidata)."
+    ]
+  },
+  "XBC": {
+    "numeric": "957",
+    "minorUnits": null,
+    "iso": true,
+    "kind": "supranational",
+    "isoEquivalent": null,
+    "symbols": { "international": "XBC", "local": "XBC" },
+    "nativeNames": [],
+    "countries": [],
+    "flag": null,
+    "wikidata": "Q115124154",
+    "notes": [
+      "ISO (no symbol)", "The Spanish name is the package's own translation (no Spanish label on Wikidata)."
+    ]
+  },
+  "XBD": {
+    "numeric": "958",
+    "minorUnits": null,
+    "iso": true,
+    "kind": "supranational",
+    "isoEquivalent": null,
+    "symbols": { "international": "XBD", "local": "XBD" },
+    "nativeNames": [],
+    "countries": [],
+    "flag": null,
+    "wikidata": "Q115124340",
+    "notes": [
+      "ISO (no symbol)", "The Spanish name is the package's own translation (no Spanish label on Wikidata)."
+    ]
+  },
+  "XCD": {
+    "numeric": "951",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "supranational",
+    "isoEquivalent": null,
+    "symbols": { "international": "EC$", "local": "$" },
+    "nativeNames": [
+      { "lang": "en", "name": "Eastern Caribbean dollar" }
+    ],
+    "countries": ["AG", "AI", "DM", "GD", "KN", "LC", "MS", "VC"],
+    "flag": null,
+    "wikidata": "Q26365",
+    "notes": ["narrow: WPi '$'; symbol: WD mul 'EC$', WPl 'EC$'"]
+  },
+  "XCG": {
+    "numeric": "532",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "supranational",
+    "isoEquivalent": null,
+    "symbols": { "international": "Cg", "local": "Cg" },
+    "nativeNames": [
+      { "lang": "nl", "name": "Caribische gulden" },
+      { "lang": "pap", "name": "florin karibense" },
+      { "lang": "en", "name": "Caribbean guilder" }
+    ],
+    "countries": ["CW", "SX"],
+    "flag": null,
+    "wikidata": "Q737779",
+    "notes": [
+      "WPi lead: the Central Bank of Curaçao and Sint Maarten announced 'Cg' as the official abbreviation; WPl 'Cg', WD nl 'Cg'",
+      "No flag: the currency of Curaçao and Sint Maarten, issued by their joint central bank, so neither's flag stands for it."
+    ]
+  },
+  "XDR": {
+    "numeric": "960",
+    "minorUnits": null,
+    "iso": true,
+    "kind": "supranational",
+    "isoEquivalent": null,
+    "symbols": { "international": "SDR", "local": "SDR" },
+    "nativeNames": [],
+    "countries": [],
+    "flag": null,
+    "wikidata": "Q363958",
+    "notes": ["WPi 'SDR' (WD 'XDR')", "Spanish DEG (esWP)."]
+  },
+  "XOF": {
+    "numeric": "952",
+    "minorUnits": 0,
+    "iso": true,
+    "kind": "supranational",
+    "isoEquivalent": null,
+    "symbols": { "international": "XOF", "local": "F.CFA" },
+    "nativeNames": [
+      { "lang": "fr", "name": "franc CFA" }
+    ],
+    "countries": ["BF", "BJ", "CI", "GW", "ML", "NE", "SN", "TG"],
+    "flag": null,
+    "wikidata": "Q861690",
+    "notes": [
+      "narrow: issuer BCEAO writes 'F.CFA' (bceao.int, 2026-12-03), WPi, WPl 'F.CFA'; symbol: ISO (F.CFA shared with XAF)",
+      "FCFA and F CFA are also seen."
+    ]
+  },
+  "XPD": {
+    "numeric": "964",
+    "minorUnits": null,
+    "iso": true,
+    "kind": "metal",
+    "isoEquivalent": null,
+    "symbols": { "international": "XPD", "local": "XPD" },
+    "nativeNames": [],
+    "countries": [],
+    "flag": null,
+    "wikidata": "Q1669450",
+    "notes": [
+      "ISO (no symbol)", "The Spanish name is the package's own translation (no Spanish label on Wikidata)."
+    ]
+  },
+  "XPF": {
+    "numeric": "953",
+    "minorUnits": 0,
+    "iso": true,
+    "kind": "supranational",
+    "isoEquivalent": null,
+    "symbols": { "international": "F CFP", "local": "F" },
+    "nativeNames": [
+      { "lang": "fr", "name": "franc Pacifique" }
+    ],
+    "countries": ["NC", "PF", "WF"],
+    "flag": null,
+    "wikidata": "Q214393",
+    "notes": [
+      "narrow: WPi, WPl 'F'; symbol: issuer IEOM writes 'franc Pacifique (F CFP)' (ieom.fr, 2026-12-03)",
+      "IEOM quotes rates as XPF. ₣ in WD/esWP is not used by the issuer. Kind: issued by France's IEOM for three French Pacific collectivities (NC, PF, WF), so several places' (supranational), and no one of the three's flag stands for it."
+    ]
+  },
+  "XPT": {
+    "numeric": "962",
+    "minorUnits": null,
+    "iso": true,
+    "kind": "metal",
+    "isoEquivalent": null,
+    "symbols": { "international": "XPT", "local": "XPT" },
+    "nativeNames": [],
+    "countries": [],
+    "flag": null,
+    "wikidata": "Q691671",
+    "notes": [
+      "ISO (no symbol)", "The Spanish name is the package's own translation (no Spanish label on Wikidata)."
+    ]
+  },
+  "XSU": {
+    "numeric": "994",
+    "minorUnits": null,
+    "iso": true,
+    "kind": "supranational",
+    "isoEquivalent": null,
+    "symbols": { "international": "XSU", "local": "XSU" },
+    "nativeNames": [],
+    "countries": [],
+    "flag": null,
+    "wikidata": "Q1148329",
+    "notes": ["WPi 'XSU' (or 'sucre')"]
+  },
+  "XUA": {
+    "numeric": "965",
+    "minorUnits": null,
+    "iso": true,
+    "kind": "supranational",
+    "isoEquivalent": null,
+    "symbols": { "international": "UA", "local": "UA" },
+    "nativeNames": [],
+    "countries": [],
+    "flag": null,
+    "wikidata": "Q112107910",
+    "notes": [
+      "symbol: the African Development Bank writes 'UA' before amounts ('UA 10,000', its Information Statement of 2020-09-21, filed with the SEC)",
+      "WD and WPi give no symbol. The Spanish name is the package's own translation (no Spanish label on Wikidata)."
+    ]
+  },
+  "YER": {
+    "numeric": "886",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "YER", "local": "﷼" },
+    "nativeNames": [
+      { "lang": "ar", "name": "ريال يمني" }
+    ],
+    "countries": ["YE"],
+    "flag": "YE",
+    "wikidata": "Q240512",
+    "notes": [
+      "narrow: WPi '﷼ or YRl/YRls', WD '﷼'; symbol: ISO (﷼ shared with the Iranian rial)", "WPl gives 'Rl or Rls'."
+    ]
+  },
+  "ZAR": {
+    "numeric": "710",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "R", "local": "R" },
+    "nativeNames": [
+      { "lang": "en", "name": "rand" },
+      { "lang": "af", "name": "Suid-Afrikaanse rand" }
+    ],
+    "countries": ["LS", "NA", "SZ", "ZA"],
+    "flag": "ZA",
+    "wikidata": "Q181907",
+    "notes": [
+      "WD, WPi, WPl, esWP 'R'",
+      "Countries: SZ added from en.wikipedia \"List of circulating currencies\" (not an ISO 4217 entity for this code). Native name: af label capitalised \"Rand\"; Afrikaans writes currency names in lower case. Zulu, Xhosa and the other official languages left out (labels missing or casing unsure)."
+    ]
+  },
+  "ZMW": {
+    "numeric": "967",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "ZK", "local": "K" },
+    "nativeNames": [
+      { "lang": "en", "name": "Zambian kwacha" }
+    ],
+    "countries": ["ZM"],
+    "flag": "ZM",
+    "wikidata": "Q73408",
+    "notes": ["narrow: WD en 'K', WPi 'K, ZK', WPl 'K'; symbol: WD mul 'ZK', WPi"]
+  },
+  "ZWG": {
+    "numeric": "924",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "national",
+    "isoEquivalent": null,
+    "symbols": { "international": "ZiG", "local": "ZiG" },
+    "nativeNames": [
+      { "lang": "en", "name": "Zimbabwe Gold" }
+    ],
+    "countries": ["ZW"],
+    "flag": "ZW",
+    "wikidata": "Q125352135",
+    "notes": [
+      "WPi 'ZiG', WPl 'ZiG', esWP 'ZiG'", "Native name: en label \"Zimbabwe ZiG\"; the official name is Zimbabwe Gold."
+    ]
+  },
+  "ZWL": {
+    "numeric": "932",
+    "minorUnits": 2,
+    "iso": true,
+    "kind": "historic",
+    "isoEquivalent": null,
+    "symbols": { "international": "ZWL", "local": "$" },
+    "nativeNames": [],
+    "countries": [],
+    "flag": "ZW",
+    "notes": ["Withdrawn: Zimbabwe Gold (ZWG) replaced it in 2024. Kept because the market still quotes it."]
+  }
+}

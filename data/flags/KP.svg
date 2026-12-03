@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- North Korea's flag since 2026, drawn in code from its specification, its square at the hoist: locale-atlas, scripts/flags.py. -->
+  <path d="M0,0h844.8v512h-844.8z" fill="#024fa2"/>
+  <path d="M0,85.3h844.8v341.4h-844.8z" fill="#ffffff"/>
+  <path d="M0,99.6h844.8v312.8h-844.8z" fill="#ed1c27"/>
+  <path d="M395.4,256c0,62.8-51,113.8-113.8,113.8c-62.8,0-113.8-51-113.8-113.8c0-62.8,51-113.8,113.8-113.8c62.8,0,113.8,51,113.8,113.8z" fill="#ffffff"/>
+  <path d="M281.6,145.8l24.7,76.1h80.1l-64.8,47.1l24.8,76.2l-64.8-47.1l-64.8,47.1l24.8-76.2l-64.8-47.1h80.1z" fill="#ed1c27"/>
+</svg>

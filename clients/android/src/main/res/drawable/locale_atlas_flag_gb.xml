@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- locale-atlas data/flags/GB.svg, made by scripts/platforms.py: edit the scripts, not this. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <path android:fillColor="#00247d" android:pathData="M-256,0v512h1024v-512z" />
+    <path android:fillColor="#000000" android:strokeColor="#ffffff" android:strokeWidth="102.4" android:pathData="M-256,0l1024,512M768,0l-1024,512" />
+    <group>
+        <clip-path android:pathData="M256,256h512v256zv256h-512zh-512v-256zv-256h512z" />
+        <path android:fillColor="#000000" android:strokeColor="#cf142b" android:strokeWidth="68.27" android:pathData="M-256,0l1024,512M768,0l-1024,512" />
+    </group>
+    <path android:fillColor="#000000" android:strokeColor="#ffffff" android:strokeWidth="170.67" android:pathData="M256,0v512M-256,256h1024" />
+    <path android:fillColor="#000000" android:strokeColor="#cf142b" android:strokeWidth="102.4" android:pathData="M256,0v512M-256,256h1024" />
+</vector>

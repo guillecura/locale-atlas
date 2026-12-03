@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- locale-atlas data/flags/HM.svg, made by scripts/platforms.py: edit the scripts, not this. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <path android:fillColor="#001b69" android:pathData="M0,0h1024v512h-1024z" />
+    <path android:fillColor="#000000" android:strokeColor="#ffffff" android:strokeWidth="51.2" android:pathData="M0,0l512,256M512,0l-512,256" />
+    <group>
+        <clip-path android:pathData="M0,0v128h597.3v128h-85.3zM512,0h-256v298.7h-256v-42.7z" />
+        <path android:fillColor="#000000" android:strokeColor="#e50027" android:strokeWidth="34.13" android:pathData="M0,0l512,256M512,0l-512,256" />
+    </group>
+    <path android:fillColor="#000000" android:strokeColor="#ffffff" android:strokeWidth="85.33" android:pathData="M256,0v298.7M0,128h597.3" />
+    <path android:fillColor="#000000" android:strokeColor="#e50027" android:strokeWidth="51.2" android:pathData="M256,0v298.7M0,128h597.3" />
+    <path android:fillColor="#001b69" android:pathData="M0,256h512v-256h170.7v341.3h-682.7z" />
+    <path android:fillColor="#ffffff" android:pathData="M256,307.2l14.8,46l45.2-17.1l-26.7,40.3l41.6,24.7l-48.2,4.2l6.6,47.9l-33.3-35.1l-33.3,35.1l6.6-47.9l-48.2-4.2l41.6-24.7l-26.7-40.3l45.2,17.1z" />
+</vector>

@@ -1,0 +1,3764 @@
+{
+  "AC": {
+    "alpha3": null,
+    "numeric": null,
+    "status": "exceptionally-reserved",
+    "continent": "africa",
+    "languages": ["en"],
+    "currencies": ["SHP"],
+    "callingCodes": ["+247"],
+    "tld": ".ac",
+    "nativeNames": [
+      { "lang": "en", "name": "Ascension Island" }
+    ],
+    "wikidata": "Q46197"
+  },
+  "AD": {
+    "alpha3": "AND",
+    "numeric": "020",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["ca"],
+    "currencies": ["EUR"],
+    "callingCodes": ["+376"],
+    "tld": ".ad",
+    "nativeNames": [
+      { "lang": "ca", "name": "Andorra" }
+    ],
+    "wikidata": "Q228"
+  },
+  "AE": {
+    "alpha3": "ARE",
+    "numeric": "784",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["ar"],
+    "currencies": ["AED"],
+    "callingCodes": ["+971"],
+    "tld": ".ae",
+    "nativeNames": [
+      { "lang": "ar", "name": "الإمارات العربية المتحدة" }
+    ],
+    "wikidata": "Q878"
+  },
+  "AF": {
+    "alpha3": "AFG",
+    "numeric": "004",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["ps", "prs"],
+    "currencies": ["AFN"],
+    "callingCodes": ["+93"],
+    "tld": ".af",
+    "nativeNames": [
+      { "lang": "ps", "name": "افغانستان" },
+      { "lang": "prs", "name": "افغانستان" }
+    ],
+    "wikidata": "Q889"
+  },
+  "AG": {
+    "alpha3": "ATG",
+    "numeric": "028",
+    "status": "official",
+    "continent": "north-america",
+    "languages": ["en", "es"],
+    "currencies": ["XCD"],
+    "callingCodes": ["+1268"],
+    "tld": ".ag",
+    "nativeNames": [
+      { "lang": "en", "name": "Antigua and Barbuda" },
+      { "lang": "es", "name": "Antigua y Barbuda" }
+    ],
+    "wikidata": "Q781"
+  },
+  "AI": {
+    "alpha3": "AIA",
+    "numeric": "660",
+    "status": "official",
+    "continent": "north-america",
+    "languages": ["en"],
+    "currencies": ["XCD"],
+    "callingCodes": ["+1264"],
+    "tld": ".ai",
+    "nativeNames": [
+      { "lang": "en", "name": "Anguilla" }
+    ],
+    "wikidata": "Q25228"
+  },
+  "AL": {
+    "alpha3": "ALB",
+    "numeric": "008",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["sq"],
+    "currencies": ["ALL"],
+    "callingCodes": ["+355"],
+    "tld": ".al",
+    "nativeNames": [
+      { "lang": "sq", "name": "Shqipëria" }
+    ],
+    "wikidata": "Q222"
+  },
+  "AM": {
+    "alpha3": "ARM",
+    "numeric": "051",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["hy"],
+    "currencies": ["AMD"],
+    "callingCodes": ["+374"],
+    "tld": ".am",
+    "nativeNames": [
+      { "lang": "hy", "name": "Հայաստան" }
+    ],
+    "wikidata": "Q399"
+  },
+  "AO": {
+    "alpha3": "AGO",
+    "numeric": "024",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["pt"],
+    "currencies": ["AOA"],
+    "callingCodes": ["+244"],
+    "tld": ".ao",
+    "nativeNames": [
+      { "lang": "pt", "name": "Angola" }
+    ],
+    "wikidata": "Q916"
+  },
+  "AQ": {
+    "alpha3": "ATA",
+    "numeric": "010",
+    "status": "official",
+    "continent": "antarctica",
+    "languages": [],
+    "currencies": [],
+    "callingCodes": ["+672"],
+    "tld": ".aq",
+    "nativeNames": [],
+    "wikidata": "Q51"
+  },
+  "AR": {
+    "alpha3": "ARG",
+    "numeric": "032",
+    "status": "official",
+    "continent": "south-america",
+    "languages": ["es"],
+    "currencies": ["ARS"],
+    "callingCodes": ["+54"],
+    "tld": ".ar",
+    "nativeNames": [
+      { "lang": "es", "name": "Argentina" }
+    ],
+    "wikidata": "Q414"
+  },
+  "AS": {
+    "alpha3": "ASM",
+    "numeric": "016",
+    "status": "official",
+    "continent": "oceania",
+    "languages": ["en", "sm"],
+    "currencies": ["USD"],
+    "callingCodes": ["+1684"],
+    "tld": ".as",
+    "nativeNames": [
+      { "lang": "en", "name": "American Samoa" },
+      { "lang": "sm", "name": "Amerika Sāmoa" }
+    ],
+    "wikidata": "Q16641"
+  },
+  "AT": {
+    "alpha3": "AUT",
+    "numeric": "040",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["de"],
+    "currencies": ["EUR"],
+    "callingCodes": ["+43"],
+    "tld": ".at",
+    "nativeNames": [
+      { "lang": "de", "name": "Österreich" }
+    ],
+    "wikidata": "Q40"
+  },
+  "AU": {
+    "alpha3": "AUS",
+    "numeric": "036",
+    "status": "official",
+    "continent": "oceania",
+    "languages": ["en"],
+    "currencies": ["AUD"],
+    "callingCodes": ["+61"],
+    "tld": ".au",
+    "nativeNames": [
+      { "lang": "en", "name": "Australia" }
+    ],
+    "wikidata": "Q408"
+  },
+  "AW": {
+    "alpha3": "ABW",
+    "numeric": "533",
+    "status": "official",
+    "continent": "north-america",
+    "languages": ["pap", "nl"],
+    "currencies": ["AWG"],
+    "callingCodes": ["+297"],
+    "tld": ".aw",
+    "nativeNames": [
+      { "lang": "pap", "name": "Aruba" },
+      { "lang": "nl", "name": "Aruba" }
+    ],
+    "wikidata": "Q21203"
+  },
+  "AX": {
+    "alpha3": "ALA",
+    "numeric": "248",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["sv"],
+    "currencies": ["EUR"],
+    "callingCodes": ["+35818"],
+    "tld": ".ax",
+    "nativeNames": [
+      { "lang": "sv", "name": "Åland" }
+    ],
+    "wikidata": "Q5689"
+  },
+  "AZ": {
+    "alpha3": "AZE",
+    "numeric": "031",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["az"],
+    "currencies": ["AZN"],
+    "callingCodes": ["+994"],
+    "tld": ".az",
+    "nativeNames": [
+      { "lang": "az", "name": "Azərbaycan" }
+    ],
+    "wikidata": "Q227"
+  },
+  "BA": {
+    "alpha3": "BIH",
+    "numeric": "070",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["bs", "hr", "sr"],
+    "currencies": ["BAM"],
+    "callingCodes": ["+387"],
+    "tld": ".ba",
+    "nativeNames": [
+      { "lang": "bs", "name": "Bosna i Hercegovina" },
+      { "lang": "hr", "name": "Bosna i Hercegovina" },
+      { "lang": "sr", "name": "Босна и Херцеговина" }
+    ],
+    "wikidata": "Q225"
+  },
+  "BB": {
+    "alpha3": "BRB",
+    "numeric": "052",
+    "status": "official",
+    "continent": "north-america",
+    "languages": ["en"],
+    "currencies": ["BBD"],
+    "callingCodes": ["+1246"],
+    "tld": ".bb",
+    "nativeNames": [
+      { "lang": "en", "name": "Barbados" }
+    ],
+    "wikidata": "Q244"
+  },
+  "BD": {
+    "alpha3": "BGD",
+    "numeric": "050",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["bn"],
+    "currencies": ["BDT"],
+    "callingCodes": ["+880"],
+    "tld": ".bd",
+    "nativeNames": [
+      { "lang": "bn", "name": "বাংলাদেশ" }
+    ],
+    "wikidata": "Q902"
+  },
+  "BE": {
+    "alpha3": "BEL",
+    "numeric": "056",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["nl", "fr", "de"],
+    "currencies": ["EUR"],
+    "callingCodes": ["+32"],
+    "tld": ".be",
+    "nativeNames": [
+      { "lang": "nl", "name": "België" },
+      { "lang": "fr", "name": "Belgique" },
+      { "lang": "de", "name": "Belgien" }
+    ],
+    "wikidata": "Q31"
+  },
+  "BF": {
+    "alpha3": "BFA",
+    "numeric": "854",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["mos", "dyu", "ff", "bib"],
+    "currencies": ["XOF"],
+    "callingCodes": ["+226"],
+    "tld": ".bf",
+    "nativeNames": [
+      { "lang": "mos", "name": "Burkina Faso" },
+      { "lang": "dyu", "name": "Burkina Faso" },
+      { "lang": "ff", "name": "Burkina Faso" }
+    ],
+    "wikidata": "Q965"
+  },
+  "BG": {
+    "alpha3": "BGR",
+    "numeric": "100",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["bg"],
+    "currencies": ["EUR"],
+    "callingCodes": ["+359"],
+    "tld": ".bg",
+    "nativeNames": [
+      { "lang": "bg", "name": "България" }
+    ],
+    "wikidata": "Q219"
+  },
+  "BH": {
+    "alpha3": "BHR",
+    "numeric": "048",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["ar"],
+    "currencies": ["BHD"],
+    "callingCodes": ["+973"],
+    "tld": ".bh",
+    "nativeNames": [
+      { "lang": "ar", "name": "البحرين" }
+    ],
+    "wikidata": "Q398"
+  },
+  "BI": {
+    "alpha3": "BDI",
+    "numeric": "108",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["rn", "fr", "en"],
+    "currencies": ["BIF"],
+    "callingCodes": ["+257"],
+    "tld": ".bi",
+    "nativeNames": [
+      { "lang": "rn", "name": "Uburundi" },
+      { "lang": "fr", "name": "Burundi" },
+      { "lang": "en", "name": "Burundi" }
+    ],
+    "wikidata": "Q967"
+  },
+  "BJ": {
+    "alpha3": "BEN",
+    "numeric": "204",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["fr"],
+    "currencies": ["XOF"],
+    "callingCodes": ["+229"],
+    "tld": ".bj",
+    "nativeNames": [
+      { "lang": "fr", "name": "Bénin" }
+    ],
+    "wikidata": "Q962"
+  },
+  "BL": {
+    "alpha3": "BLM",
+    "numeric": "652",
+    "status": "official",
+    "continent": "north-america",
+    "languages": ["fr"],
+    "currencies": ["EUR"],
+    "callingCodes": ["+590"],
+    "tld": null,
+    "nativeNames": [
+      { "lang": "fr", "name": "Saint-Barthélemy" }
+    ],
+    "wikidata": "Q25362"
+  },
+  "BM": {
+    "alpha3": "BMU",
+    "numeric": "060",
+    "status": "official",
+    "continent": "north-america",
+    "languages": ["en"],
+    "currencies": ["BMD"],
+    "callingCodes": ["+1441"],
+    "tld": ".bm",
+    "nativeNames": [
+      { "lang": "en", "name": "Bermuda" }
+    ],
+    "wikidata": "Q23635"
+  },
+  "BN": {
+    "alpha3": "BRN",
+    "numeric": "096",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["ms"],
+    "currencies": ["BND"],
+    "callingCodes": ["+673"],
+    "tld": ".bn",
+    "nativeNames": [
+      { "lang": "ms", "name": "Brunei" }
+    ],
+    "wikidata": "Q921"
+  },
+  "BO": {
+    "alpha3": "BOL",
+    "numeric": "068",
+    "status": "official",
+    "continent": "south-america",
+    "languages": ["es", "qu", "ay", "gn"],
+    "currencies": ["BOB"],
+    "callingCodes": ["+591"],
+    "tld": ".bo",
+    "nativeNames": [
+      { "lang": "es", "name": "Bolivia" },
+      { "lang": "qu", "name": "Puliwya" },
+      { "lang": "ay", "name": "Wuliwya" },
+      { "lang": "gn", "name": "Volívia" }
+    ],
+    "wikidata": "Q750"
+  },
+  "BQ": {
+    "alpha3": "BES",
+    "numeric": "535",
+    "status": "official",
+    "continent": "north-america",
+    "languages": ["nl", "pap", "en"],
+    "currencies": ["USD"],
+    "callingCodes": ["+599"],
+    "tld": null,
+    "nativeNames": [
+      { "lang": "nl", "name": "Caribisch Nederland" },
+      { "lang": "pap", "name": "Hulanda Karibense" },
+      { "lang": "en", "name": "Caribbean Netherlands" }
+    ],
+    "wikidata": "Q27561"
+  },
+  "BR": {
+    "alpha3": "BRA",
+    "numeric": "076",
+    "status": "official",
+    "continent": "south-america",
+    "languages": ["pt"],
+    "currencies": ["BRL"],
+    "callingCodes": ["+55"],
+    "tld": ".br",
+    "nativeNames": [
+      { "lang": "pt", "name": "Brasil" }
+    ],
+    "wikidata": "Q155"
+  },
+  "BS": {
+    "alpha3": "BHS",
+    "numeric": "044",
+    "status": "official",
+    "continent": "north-america",
+    "languages": ["en"],
+    "currencies": ["BSD"],
+    "callingCodes": ["+1242"],
+    "tld": ".bs",
+    "nativeNames": [
+      { "lang": "en", "name": "The Bahamas" }
+    ],
+    "wikidata": "Q778"
+  },
+  "BT": {
+    "alpha3": "BTN",
+    "numeric": "064",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["dz"],
+    "currencies": ["BTN", "INR"],
+    "callingCodes": ["+975"],
+    "tld": ".bt",
+    "nativeNames": [
+      { "lang": "dz", "name": "འབྲུག་ཡུལ་" }
+    ],
+    "wikidata": "Q917"
+  },
+  "BV": {
+    "alpha3": "BVT",
+    "numeric": "074",
+    "status": "official",
+    "continent": "antarctica",
+    "languages": ["nb", "nn"],
+    "currencies": ["NOK"],
+    "callingCodes": [],
+    "tld": ".bv",
+    "nativeNames": [
+      { "lang": "nb", "name": "Bouvetøya" },
+      { "lang": "nn", "name": "Bouvetøya" }
+    ],
+    "wikidata": "Q23408"
+  },
+  "BW": {
+    "alpha3": "BWA",
+    "numeric": "072",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["en"],
+    "currencies": ["BWP"],
+    "callingCodes": ["+267"],
+    "tld": ".bw",
+    "nativeNames": [
+      { "lang": "en", "name": "Botswana" },
+      { "lang": "tn", "name": "Botswana" }
+    ],
+    "wikidata": "Q963"
+  },
+  "BY": {
+    "alpha3": "BLR",
+    "numeric": "112",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["be", "ru"],
+    "currencies": ["BYN"],
+    "callingCodes": ["+375"],
+    "tld": ".by",
+    "nativeNames": [
+      { "lang": "be", "name": "Беларусь" },
+      { "lang": "ru", "name": "Беларусь" }
+    ],
+    "wikidata": "Q184"
+  },
+  "BZ": {
+    "alpha3": "BLZ",
+    "numeric": "084",
+    "status": "official",
+    "continent": "north-america",
+    "languages": ["en"],
+    "currencies": ["BZD"],
+    "callingCodes": ["+501"],
+    "tld": ".bz",
+    "nativeNames": [
+      { "lang": "en", "name": "Belize" }
+    ],
+    "wikidata": "Q242"
+  },
+  "CA": {
+    "alpha3": "CAN",
+    "numeric": "124",
+    "status": "official",
+    "continent": "north-america",
+    "languages": ["en", "fr"],
+    "currencies": ["CAD"],
+    "callingCodes": ["+1"],
+    "tld": ".ca",
+    "nativeNames": [
+      { "lang": "en", "name": "Canada" },
+      { "lang": "fr", "name": "Canada" }
+    ],
+    "wikidata": "Q16"
+  },
+  "CC": {
+    "alpha3": "CCK",
+    "numeric": "166",
+    "status": "official",
+    "continent": "oceania",
+    "languages": ["en"],
+    "currencies": ["AUD"],
+    "callingCodes": ["+6189162"],
+    "tld": ".cc",
+    "nativeNames": [
+      { "lang": "en", "name": "Cocos (Keeling) Islands" }
+    ],
+    "wikidata": "Q36004"
+  },
+  "CD": {
+    "alpha3": "COD",
+    "numeric": "180",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["fr"],
+    "currencies": ["CDF"],
+    "callingCodes": ["+243"],
+    "tld": ".cd",
+    "nativeNames": [
+      { "lang": "fr", "name": "République démocratique du Congo" },
+      { "lang": "ln", "name": "Kongó-Kinsásá" },
+      { "lang": "sw", "name": "Jamhuri ya Kidemokrasia ya Kongo" },
+      { "lang": "lua", "name": "Kongu wa mu ngalata" }
+    ],
+    "wikidata": "Q974"
+  },
+  "CF": {
+    "alpha3": "CAF",
+    "numeric": "140",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["sg", "fr"],
+    "currencies": ["XAF"],
+    "callingCodes": ["+236"],
+    "tld": ".cf",
+    "nativeNames": [
+      { "lang": "sg", "name": "Ködörösêse tî Bêafrîka" },
+      { "lang": "fr", "name": "République centrafricaine" }
+    ],
+    "wikidata": "Q929"
+  },
+  "CG": {
+    "alpha3": "COG",
+    "numeric": "178",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["fr"],
+    "currencies": ["XAF"],
+    "callingCodes": ["+242"],
+    "tld": ".cg",
+    "nativeNames": [
+      { "lang": "fr", "name": "République du Congo" },
+      { "lang": "ln", "name": "Kongó-Brazzaville" }
+    ],
+    "wikidata": "Q971"
+  },
+  "CH": {
+    "alpha3": "CHE",
+    "numeric": "756",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["de", "fr", "it", "rm"],
+    "currencies": ["CHF"],
+    "callingCodes": ["+41"],
+    "tld": ".ch",
+    "nativeNames": [
+      { "lang": "de", "name": "Schweiz" },
+      { "lang": "fr", "name": "Suisse" },
+      { "lang": "it", "name": "Svizzera" },
+      { "lang": "rm", "name": "Svizra" }
+    ],
+    "wikidata": "Q39"
+  },
+  "CI": {
+    "alpha3": "CIV",
+    "numeric": "384",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["fr"],
+    "currencies": ["XOF"],
+    "callingCodes": ["+225"],
+    "tld": ".ci",
+    "nativeNames": [
+      { "lang": "fr", "name": "Côte d'Ivoire" }
+    ],
+    "wikidata": "Q1008"
+  },
+  "CK": {
+    "alpha3": "COK",
+    "numeric": "184",
+    "status": "official",
+    "continent": "oceania",
+    "languages": ["en", "rar"],
+    "currencies": ["NZD"],
+    "callingCodes": ["+682"],
+    "tld": ".ck",
+    "nativeNames": [
+      { "lang": "en", "name": "Cook Islands" },
+      { "lang": "rar", "name": "Kūki 'Āirani" }
+    ],
+    "wikidata": "Q26988"
+  },
+  "CL": {
+    "alpha3": "CHL",
+    "numeric": "152",
+    "status": "official",
+    "continent": "south-america",
+    "languages": ["es"],
+    "currencies": ["CLP"],
+    "callingCodes": ["+56"],
+    "tld": ".cl",
+    "nativeNames": [
+      { "lang": "es", "name": "Chile" }
+    ],
+    "wikidata": "Q298"
+  },
+  "CM": {
+    "alpha3": "CMR",
+    "numeric": "120",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["fr", "en"],
+    "currencies": ["XAF"],
+    "callingCodes": ["+237"],
+    "tld": ".cm",
+    "nativeNames": [
+      { "lang": "fr", "name": "Cameroun" },
+      { "lang": "en", "name": "Cameroon" }
+    ],
+    "wikidata": "Q1009"
+  },
+  "CN": {
+    "alpha3": "CHN",
+    "numeric": "156",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["zh"],
+    "currencies": ["CNY"],
+    "callingCodes": ["+86"],
+    "tld": ".cn",
+    "nativeNames": [
+      { "lang": "zh", "name": "中国" }
+    ],
+    "wikidata": "Q148"
+  },
+  "CO": {
+    "alpha3": "COL",
+    "numeric": "170",
+    "status": "official",
+    "continent": "south-america",
+    "languages": ["es"],
+    "currencies": ["COP"],
+    "callingCodes": ["+57"],
+    "tld": ".co",
+    "nativeNames": [
+      { "lang": "es", "name": "Colombia" }
+    ],
+    "wikidata": "Q739"
+  },
+  "CP": {
+    "alpha3": null,
+    "numeric": null,
+    "status": "exceptionally-reserved",
+    "continent": "north-america",
+    "languages": ["fr"],
+    "currencies": [],
+    "callingCodes": [],
+    "tld": null,
+    "nativeNames": [
+      { "lang": "fr", "name": "Île de Clipperton" }
+    ],
+    "wikidata": "Q161258"
+  },
+  "CR": {
+    "alpha3": "CRI",
+    "numeric": "188",
+    "status": "official",
+    "continent": "north-america",
+    "languages": ["es"],
+    "currencies": ["CRC"],
+    "callingCodes": ["+506"],
+    "tld": ".cr",
+    "nativeNames": [
+      { "lang": "es", "name": "Costa Rica" }
+    ],
+    "wikidata": "Q800"
+  },
+  "CU": {
+    "alpha3": "CUB",
+    "numeric": "192",
+    "status": "official",
+    "continent": "north-america",
+    "languages": ["es"],
+    "currencies": ["CUP"],
+    "callingCodes": ["+53"],
+    "tld": ".cu",
+    "nativeNames": [
+      { "lang": "es", "name": "Cuba" }
+    ],
+    "wikidata": "Q241"
+  },
+  "CV": {
+    "alpha3": "CPV",
+    "numeric": "132",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["pt"],
+    "currencies": ["CVE"],
+    "callingCodes": ["+238"],
+    "tld": ".cv",
+    "nativeNames": [
+      { "lang": "pt", "name": "Cabo Verde" }
+    ],
+    "wikidata": "Q1011"
+  },
+  "CW": {
+    "alpha3": "CUW",
+    "numeric": "531",
+    "status": "official",
+    "continent": "north-america",
+    "languages": ["pap", "nl", "en"],
+    "currencies": ["XCG"],
+    "callingCodes": ["+5999"],
+    "tld": ".cw",
+    "nativeNames": [
+      { "lang": "pap", "name": "Kòrsou" },
+      { "lang": "nl", "name": "Curaçao" },
+      { "lang": "en", "name": "Curaçao" }
+    ],
+    "wikidata": "Q25279"
+  },
+  "CX": {
+    "alpha3": "CXR",
+    "numeric": "162",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["en"],
+    "currencies": ["AUD"],
+    "callingCodes": ["+6189164"],
+    "tld": ".cx",
+    "nativeNames": [
+      { "lang": "en", "name": "Christmas Island" }
+    ],
+    "wikidata": "Q31063"
+  },
+  "CY": {
+    "alpha3": "CYP",
+    "numeric": "196",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["el", "tr"],
+    "currencies": ["EUR"],
+    "callingCodes": ["+357"],
+    "tld": ".cy",
+    "nativeNames": [
+      { "lang": "el", "name": "Κύπρος" },
+      { "lang": "tr", "name": "Kıbrıs" }
+    ],
+    "wikidata": "Q229"
+  },
+  "CZ": {
+    "alpha3": "CZE",
+    "numeric": "203",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["cs"],
+    "currencies": ["CZK"],
+    "callingCodes": ["+420"],
+    "tld": ".cz",
+    "nativeNames": [
+      { "lang": "cs", "name": "Česko" }
+    ],
+    "wikidata": "Q213"
+  },
+  "DE": {
+    "alpha3": "DEU",
+    "numeric": "276",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["de"],
+    "currencies": ["EUR"],
+    "callingCodes": ["+49"],
+    "tld": ".de",
+    "nativeNames": [
+      { "lang": "de", "name": "Deutschland" }
+    ],
+    "wikidata": "Q183"
+  },
+  "DG": {
+    "alpha3": null,
+    "numeric": null,
+    "status": "exceptionally-reserved",
+    "continent": "africa",
+    "languages": ["en"],
+    "currencies": ["USD"],
+    "callingCodes": ["+246"],
+    "tld": null,
+    "nativeNames": [
+      { "lang": "en", "name": "Diego Garcia" }
+    ],
+    "wikidata": "Q184851"
+  },
+  "DJ": {
+    "alpha3": "DJI",
+    "numeric": "262",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["fr", "ar"],
+    "currencies": ["DJF"],
+    "callingCodes": ["+253"],
+    "tld": ".dj",
+    "nativeNames": [
+      { "lang": "fr", "name": "Djibouti" },
+      { "lang": "ar", "name": "جيبوتي" }
+    ],
+    "wikidata": "Q977"
+  },
+  "DK": {
+    "alpha3": "DNK",
+    "numeric": "208",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["da"],
+    "currencies": ["DKK"],
+    "callingCodes": ["+45"],
+    "tld": ".dk",
+    "nativeNames": [
+      { "lang": "da", "name": "Danmark" }
+    ],
+    "wikidata": "Q35"
+  },
+  "DM": {
+    "alpha3": "DMA",
+    "numeric": "212",
+    "status": "official",
+    "continent": "north-america",
+    "languages": ["en"],
+    "currencies": ["XCD"],
+    "callingCodes": ["+1767"],
+    "tld": ".dm",
+    "nativeNames": [
+      { "lang": "en", "name": "Dominica" }
+    ],
+    "wikidata": "Q784"
+  },
+  "DO": {
+    "alpha3": "DOM",
+    "numeric": "214",
+    "status": "official",
+    "continent": "north-america",
+    "languages": ["es"],
+    "currencies": ["DOP"],
+    "callingCodes": ["+1809", "+1829", "+1849"],
+    "tld": ".do",
+    "nativeNames": [
+      { "lang": "es", "name": "República Dominicana" }
+    ],
+    "wikidata": "Q786"
+  },
+  "DZ": {
+    "alpha3": "DZA",
+    "numeric": "012",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["ar", "ber"],
+    "currencies": ["DZD"],
+    "callingCodes": ["+213"],
+    "tld": ".dz",
+    "nativeNames": [
+      { "lang": "ar", "name": "الجزائر" }
+    ],
+    "wikidata": "Q262"
+  },
+  "EA": {
+    "alpha3": null,
+    "numeric": null,
+    "status": "exceptionally-reserved",
+    "continent": "africa",
+    "languages": ["es"],
+    "currencies": ["EUR"],
+    "callingCodes": ["+34"],
+    "tld": null,
+    "nativeNames": [
+      { "lang": "es", "name": "Ceuta y Melilla" }
+    ]
+  },
+  "EC": {
+    "alpha3": "ECU",
+    "numeric": "218",
+    "status": "official",
+    "continent": "south-america",
+    "languages": ["es"],
+    "currencies": ["USD"],
+    "callingCodes": ["+593"],
+    "tld": ".ec",
+    "nativeNames": [
+      { "lang": "es", "name": "Ecuador" }
+    ],
+    "wikidata": "Q736"
+  },
+  "EE": {
+    "alpha3": "EST",
+    "numeric": "233",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["et"],
+    "currencies": ["EUR"],
+    "callingCodes": ["+372"],
+    "tld": ".ee",
+    "nativeNames": [
+      { "lang": "et", "name": "Eesti" }
+    ],
+    "wikidata": "Q191"
+  },
+  "EG": {
+    "alpha3": "EGY",
+    "numeric": "818",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["ar"],
+    "currencies": ["EGP"],
+    "callingCodes": ["+20"],
+    "tld": ".eg",
+    "nativeNames": [
+      { "lang": "ar", "name": "مصر" }
+    ],
+    "wikidata": "Q79"
+  },
+  "EH": {
+    "alpha3": "ESH",
+    "numeric": "732",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["ar"],
+    "currencies": ["MAD"],
+    "callingCodes": ["+212"],
+    "tld": null,
+    "nativeNames": [
+      { "lang": "ar", "name": "الصحراء الغربية" }
+    ],
+    "wikidata": "Q6250"
+  },
+  "ER": {
+    "alpha3": "ERI",
+    "numeric": "232",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["ti", "ar", "en"],
+    "currencies": ["ERN"],
+    "callingCodes": ["+291"],
+    "tld": ".er",
+    "nativeNames": [
+      { "lang": "ti", "name": "ኤርትራ" },
+      { "lang": "ar", "name": "إرتريا" },
+      { "lang": "en", "name": "Eritrea" }
+    ],
+    "wikidata": "Q986"
+  },
+  "ES": {
+    "alpha3": "ESP",
+    "numeric": "724",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["es"],
+    "currencies": ["EUR"],
+    "callingCodes": ["+34"],
+    "tld": ".es",
+    "nativeNames": [
+      { "lang": "es", "name": "España" }
+    ],
+    "wikidata": "Q29"
+  },
+  "ET": {
+    "alpha3": "ETH",
+    "numeric": "231",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["am", "om", "so", "ti", "aa"],
+    "currencies": ["ETB"],
+    "callingCodes": ["+251"],
+    "tld": ".et",
+    "nativeNames": [
+      { "lang": "am", "name": "ኢትዮጵያ" },
+      { "lang": "om", "name": "Itoophiyaa" },
+      { "lang": "so", "name": "Itoobiya" },
+      { "lang": "ti", "name": "ኢትዮጵያ" }
+    ],
+    "wikidata": "Q115"
+  },
+  "EU": {
+    "alpha3": null,
+    "numeric": null,
+    "status": "exceptionally-reserved",
+    "continent": "europe",
+    "languages": [
+      "bg", "cs", "da", "de", "el", "en", "es", "et", "fi", "fr", "ga", "hr", "hu", "it", "lt", "lv", "mt", "nl", "pl",
+      "pt", "ro", "sk", "sl", "sv"
+    ],
+    "currencies": ["EUR"],
+    "callingCodes": [],
+    "tld": ".eu",
+    "nativeNames": [
+      { "lang": "de", "name": "Europäische Union" },
+      { "lang": "en", "name": "European Union" },
+      { "lang": "es", "name": "Unión Europea" },
+      { "lang": "fr", "name": "Union européenne" },
+      { "lang": "it", "name": "Unione europea" },
+      { "lang": "pt", "name": "União Europeia" }
+    ],
+    "wikidata": "Q458"
+  },
+  "FI": {
+    "alpha3": "FIN",
+    "numeric": "246",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["fi", "sv"],
+    "currencies": ["EUR"],
+    "callingCodes": ["+358"],
+    "tld": ".fi",
+    "nativeNames": [
+      { "lang": "fi", "name": "Suomi" },
+      { "lang": "sv", "name": "Finland" }
+    ],
+    "wikidata": "Q33"
+  },
+  "FJ": {
+    "alpha3": "FJI",
+    "numeric": "242",
+    "status": "official",
+    "continent": "oceania",
+    "languages": ["en", "fj", "hif"],
+    "currencies": ["FJD"],
+    "callingCodes": ["+679"],
+    "tld": ".fj",
+    "nativeNames": [
+      { "lang": "en", "name": "Fiji" },
+      { "lang": "fj", "name": "Viti" },
+      { "lang": "hif", "name": "Fiji" }
+    ],
+    "wikidata": "Q712"
+  },
+  "FK": {
+    "alpha3": "FLK",
+    "numeric": "238",
+    "status": "official",
+    "continent": "south-america",
+    "languages": ["en"],
+    "currencies": ["FKP"],
+    "callingCodes": ["+500"],
+    "tld": ".fk",
+    "nativeNames": [
+      { "lang": "en", "name": "Falkland Islands" }
+    ],
+    "wikidata": "Q9648"
+  },
+  "FM": {
+    "alpha3": "FSM",
+    "numeric": "583",
+    "status": "official",
+    "continent": "oceania",
+    "languages": ["en"],
+    "currencies": ["USD"],
+    "callingCodes": ["+691"],
+    "tld": ".fm",
+    "nativeNames": [
+      { "lang": "en", "name": "Federated States of Micronesia" }
+    ],
+    "wikidata": "Q702"
+  },
+  "FO": {
+    "alpha3": "FRO",
+    "numeric": "234",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["fo", "da"],
+    "currencies": ["DKK"],
+    "callingCodes": ["+298"],
+    "tld": ".fo",
+    "nativeNames": [
+      { "lang": "fo", "name": "Føroyar" },
+      { "lang": "da", "name": "Færøerne" }
+    ],
+    "wikidata": "Q4628"
+  },
+  "FR": {
+    "alpha3": "FRA",
+    "numeric": "250",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["fr"],
+    "currencies": ["EUR"],
+    "callingCodes": ["+33"],
+    "tld": ".fr",
+    "nativeNames": [
+      { "lang": "fr", "name": "France" }
+    ],
+    "wikidata": "Q142"
+  },
+  "GA": {
+    "alpha3": "GAB",
+    "numeric": "266",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["fr"],
+    "currencies": ["XAF"],
+    "callingCodes": ["+241"],
+    "tld": ".ga",
+    "nativeNames": [
+      { "lang": "fr", "name": "Gabon" }
+    ],
+    "wikidata": "Q1000"
+  },
+  "GB": {
+    "alpha3": "GBR",
+    "numeric": "826",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["en"],
+    "currencies": ["GBP"],
+    "callingCodes": ["+44"],
+    "tld": ".uk",
+    "nativeNames": [
+      { "lang": "en", "name": "United Kingdom" }
+    ],
+    "wikidata": "Q145"
+  },
+  "GD": {
+    "alpha3": "GRD",
+    "numeric": "308",
+    "status": "official",
+    "continent": "north-america",
+    "languages": ["en"],
+    "currencies": ["XCD"],
+    "callingCodes": ["+1473"],
+    "tld": ".gd",
+    "nativeNames": [
+      { "lang": "en", "name": "Grenada" }
+    ],
+    "wikidata": "Q769"
+  },
+  "GE": {
+    "alpha3": "GEO",
+    "numeric": "268",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["ka"],
+    "currencies": ["GEL"],
+    "callingCodes": ["+995"],
+    "tld": ".ge",
+    "nativeNames": [
+      { "lang": "ka", "name": "საქართველო" }
+    ],
+    "wikidata": "Q230"
+  },
+  "GF": {
+    "alpha3": "GUF",
+    "numeric": "254",
+    "status": "official",
+    "continent": "south-america",
+    "languages": ["fr"],
+    "currencies": ["EUR"],
+    "callingCodes": ["+594"],
+    "tld": ".gf",
+    "nativeNames": [
+      { "lang": "fr", "name": "Guyane" }
+    ],
+    "wikidata": "Q3769"
+  },
+  "GG": {
+    "alpha3": "GGY",
+    "numeric": "831",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["en"],
+    "currencies": ["GBP"],
+    "callingCodes": ["+44"],
+    "tld": ".gg",
+    "nativeNames": [
+      { "lang": "en", "name": "Guernsey" }
+    ],
+    "wikidata": "Q25230"
+  },
+  "GH": {
+    "alpha3": "GHA",
+    "numeric": "288",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["en"],
+    "currencies": ["GHS"],
+    "callingCodes": ["+233"],
+    "tld": ".gh",
+    "nativeNames": [
+      { "lang": "en", "name": "Ghana" }
+    ],
+    "wikidata": "Q117"
+  },
+  "GI": {
+    "alpha3": "GIB",
+    "numeric": "292",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["en"],
+    "currencies": ["GIP"],
+    "callingCodes": ["+350"],
+    "tld": ".gi",
+    "nativeNames": [
+      { "lang": "en", "name": "Gibraltar" }
+    ],
+    "wikidata": "Q1410"
+  },
+  "GL": {
+    "alpha3": "GRL",
+    "numeric": "304",
+    "status": "official",
+    "continent": "north-america",
+    "languages": ["kl"],
+    "currencies": ["DKK"],
+    "callingCodes": ["+299"],
+    "tld": ".gl",
+    "nativeNames": [
+      { "lang": "kl", "name": "Kalaallit Nunaat" }
+    ],
+    "wikidata": "Q223"
+  },
+  "GM": {
+    "alpha3": "GMB",
+    "numeric": "270",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["en"],
+    "currencies": ["GMD"],
+    "callingCodes": ["+220"],
+    "tld": ".gm",
+    "nativeNames": [
+      { "lang": "en", "name": "The Gambia" }
+    ],
+    "wikidata": "Q1005"
+  },
+  "GN": {
+    "alpha3": "GIN",
+    "numeric": "324",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["fr", "ff", "emk", "sus", "kss", "gkp", "tod"],
+    "currencies": ["GNF"],
+    "callingCodes": ["+224"],
+    "tld": ".gn",
+    "nativeNames": [
+      { "lang": "fr", "name": "Guinée" },
+      { "lang": "ff", "name": "Gine" }
+    ],
+    "wikidata": "Q1006"
+  },
+  "GP": {
+    "alpha3": "GLP",
+    "numeric": "312",
+    "status": "official",
+    "continent": "north-america",
+    "languages": ["fr"],
+    "currencies": ["EUR"],
+    "callingCodes": ["+590"],
+    "tld": ".gp",
+    "nativeNames": [
+      { "lang": "fr", "name": "Guadeloupe" }
+    ],
+    "wikidata": "Q17012"
+  },
+  "GQ": {
+    "alpha3": "GNQ",
+    "numeric": "226",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["es", "fr", "pt"],
+    "currencies": ["XAF"],
+    "callingCodes": ["+240"],
+    "tld": ".gq",
+    "nativeNames": [
+      { "lang": "es", "name": "Guinea Ecuatorial" },
+      { "lang": "fr", "name": "Guinée équatoriale" },
+      { "lang": "pt", "name": "Guiné Equatorial" }
+    ],
+    "wikidata": "Q983"
+  },
+  "GR": {
+    "alpha3": "GRC",
+    "numeric": "300",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["el"],
+    "currencies": ["EUR"],
+    "callingCodes": ["+30"],
+    "tld": ".gr",
+    "nativeNames": [
+      { "lang": "el", "name": "Ελλάδα" }
+    ],
+    "wikidata": "Q41"
+  },
+  "GS": {
+    "alpha3": "SGS",
+    "numeric": "239",
+    "status": "official",
+    "continent": "south-america",
+    "languages": ["en"],
+    "currencies": ["GBP", "FKP"],
+    "callingCodes": ["+500"],
+    "tld": ".gs",
+    "nativeNames": [
+      { "lang": "en", "name": "South Georgia and the South Sandwich Islands" }
+    ],
+    "wikidata": "Q35086"
+  },
+  "GT": {
+    "alpha3": "GTM",
+    "numeric": "320",
+    "status": "official",
+    "continent": "north-america",
+    "languages": ["es"],
+    "currencies": ["GTQ"],
+    "callingCodes": ["+502"],
+    "tld": ".gt",
+    "nativeNames": [
+      { "lang": "es", "name": "Guatemala" }
+    ],
+    "wikidata": "Q774"
+  },
+  "GU": {
+    "alpha3": "GUM",
+    "numeric": "316",
+    "status": "official",
+    "continent": "oceania",
+    "languages": ["en", "ch"],
+    "currencies": ["USD"],
+    "callingCodes": ["+1671"],
+    "tld": ".gu",
+    "nativeNames": [
+      { "lang": "en", "name": "Guam" },
+      { "lang": "ch", "name": "Guåhan" }
+    ],
+    "wikidata": "Q16635"
+  },
+  "GW": {
+    "alpha3": "GNB",
+    "numeric": "624",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["pt"],
+    "currencies": ["XOF"],
+    "callingCodes": ["+245"],
+    "tld": ".gw",
+    "nativeNames": [
+      { "lang": "pt", "name": "Guiné-Bissau" }
+    ],
+    "wikidata": "Q1007"
+  },
+  "GY": {
+    "alpha3": "GUY",
+    "numeric": "328",
+    "status": "official",
+    "continent": "south-america",
+    "languages": ["en"],
+    "currencies": ["GYD"],
+    "callingCodes": ["+592"],
+    "tld": ".gy",
+    "nativeNames": [
+      { "lang": "en", "name": "Guyana" }
+    ],
+    "wikidata": "Q734"
+  },
+  "HK": {
+    "alpha3": "HKG",
+    "numeric": "344",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["zh", "en"],
+    "currencies": ["HKD"],
+    "callingCodes": ["+852"],
+    "tld": ".hk",
+    "nativeNames": [
+      { "lang": "zh", "name": "香港" },
+      { "lang": "en", "name": "Hong Kong" }
+    ],
+    "wikidata": "Q8646"
+  },
+  "HM": {
+    "alpha3": "HMD",
+    "numeric": "334",
+    "status": "official",
+    "continent": "antarctica",
+    "languages": ["en"],
+    "currencies": ["AUD"],
+    "callingCodes": [],
+    "tld": ".hm",
+    "nativeNames": [
+      { "lang": "en", "name": "Heard Island and McDonald Islands" }
+    ],
+    "wikidata": "Q131198"
+  },
+  "HN": {
+    "alpha3": "HND",
+    "numeric": "340",
+    "status": "official",
+    "continent": "north-america",
+    "languages": ["es"],
+    "currencies": ["HNL"],
+    "callingCodes": ["+504"],
+    "tld": ".hn",
+    "nativeNames": [
+      { "lang": "es", "name": "Honduras" }
+    ],
+    "wikidata": "Q783"
+  },
+  "HR": {
+    "alpha3": "HRV",
+    "numeric": "191",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["hr"],
+    "currencies": ["EUR"],
+    "callingCodes": ["+385"],
+    "tld": ".hr",
+    "nativeNames": [
+      { "lang": "hr", "name": "Hrvatska" }
+    ],
+    "wikidata": "Q224"
+  },
+  "HT": {
+    "alpha3": "HTI",
+    "numeric": "332",
+    "status": "official",
+    "continent": "north-america",
+    "languages": ["ht", "fr"],
+    "currencies": ["HTG", "USD"],
+    "callingCodes": ["+509"],
+    "tld": ".ht",
+    "nativeNames": [
+      { "lang": "ht", "name": "Ayiti" },
+      { "lang": "fr", "name": "Haïti" }
+    ],
+    "wikidata": "Q790"
+  },
+  "HU": {
+    "alpha3": "HUN",
+    "numeric": "348",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["hu"],
+    "currencies": ["HUF"],
+    "callingCodes": ["+36"],
+    "tld": ".hu",
+    "nativeNames": [
+      { "lang": "hu", "name": "Magyarország" }
+    ],
+    "wikidata": "Q28"
+  },
+  "IC": {
+    "alpha3": null,
+    "numeric": null,
+    "status": "exceptionally-reserved",
+    "continent": "africa",
+    "languages": ["es"],
+    "currencies": ["EUR"],
+    "callingCodes": ["+34"],
+    "tld": null,
+    "nativeNames": [
+      { "lang": "es", "name": "Canarias" }
+    ],
+    "wikidata": "Q5813"
+  },
+  "ID": {
+    "alpha3": "IDN",
+    "numeric": "360",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["id"],
+    "currencies": ["IDR"],
+    "callingCodes": ["+62"],
+    "tld": ".id",
+    "nativeNames": [
+      { "lang": "id", "name": "Indonesia" }
+    ],
+    "wikidata": "Q252"
+  },
+  "IE": {
+    "alpha3": "IRL",
+    "numeric": "372",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["ga", "en"],
+    "currencies": ["EUR"],
+    "callingCodes": ["+353"],
+    "tld": ".ie",
+    "nativeNames": [
+      { "lang": "ga", "name": "Éire" },
+      { "lang": "en", "name": "Ireland" }
+    ],
+    "wikidata": "Q27"
+  },
+  "IL": {
+    "alpha3": "ISR",
+    "numeric": "376",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["he"],
+    "currencies": ["ILS"],
+    "callingCodes": ["+972"],
+    "tld": ".il",
+    "nativeNames": [
+      { "lang": "he", "name": "ישראל" }
+    ],
+    "wikidata": "Q801"
+  },
+  "IM": {
+    "alpha3": "IMN",
+    "numeric": "833",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["en", "gv"],
+    "currencies": ["GBP"],
+    "callingCodes": ["+44"],
+    "tld": ".im",
+    "nativeNames": [
+      { "lang": "en", "name": "Isle of Man" },
+      { "lang": "gv", "name": "Ellan Vannin" }
+    ],
+    "wikidata": "Q9676"
+  },
+  "IN": {
+    "alpha3": "IND",
+    "numeric": "356",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["hi", "en"],
+    "currencies": ["INR"],
+    "callingCodes": ["+91"],
+    "tld": ".in",
+    "nativeNames": [
+      { "lang": "hi", "name": "भारत" },
+      { "lang": "en", "name": "India" }
+    ],
+    "wikidata": "Q668"
+  },
+  "IO": {
+    "alpha3": "IOT",
+    "numeric": "086",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["en"],
+    "currencies": ["GBP", "USD"],
+    "callingCodes": ["+246"],
+    "tld": ".io",
+    "nativeNames": [
+      { "lang": "en", "name": "British Indian Ocean Territory" }
+    ],
+    "wikidata": "Q43448"
+  },
+  "IQ": {
+    "alpha3": "IRQ",
+    "numeric": "368",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["ar", "ckb"],
+    "currencies": ["IQD"],
+    "callingCodes": ["+964"],
+    "tld": ".iq",
+    "nativeNames": [
+      { "lang": "ar", "name": "العراق" },
+      { "lang": "ckb", "name": "عێراق" }
+    ],
+    "wikidata": "Q796"
+  },
+  "IR": {
+    "alpha3": "IRN",
+    "numeric": "364",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["fa"],
+    "currencies": ["IRR"],
+    "callingCodes": ["+98"],
+    "tld": ".ir",
+    "nativeNames": [
+      { "lang": "fa", "name": "ایران" }
+    ],
+    "wikidata": "Q794"
+  },
+  "IS": {
+    "alpha3": "ISL",
+    "numeric": "352",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["is"],
+    "currencies": ["ISK"],
+    "callingCodes": ["+354"],
+    "tld": ".is",
+    "nativeNames": [
+      { "lang": "is", "name": "Ísland" }
+    ],
+    "wikidata": "Q189"
+  },
+  "IT": {
+    "alpha3": "ITA",
+    "numeric": "380",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["it"],
+    "currencies": ["EUR"],
+    "callingCodes": ["+39"],
+    "tld": ".it",
+    "nativeNames": [
+      { "lang": "it", "name": "Italia" }
+    ],
+    "wikidata": "Q38"
+  },
+  "JE": {
+    "alpha3": "JEY",
+    "numeric": "832",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["en", "fr"],
+    "currencies": ["GBP"],
+    "callingCodes": ["+44"],
+    "tld": ".je",
+    "nativeNames": [
+      { "lang": "en", "name": "Jersey" },
+      { "lang": "fr", "name": "Jersey" }
+    ],
+    "wikidata": "Q785"
+  },
+  "JM": {
+    "alpha3": "JAM",
+    "numeric": "388",
+    "status": "official",
+    "continent": "north-america",
+    "languages": ["en"],
+    "currencies": ["JMD"],
+    "callingCodes": ["+1876", "+1658"],
+    "tld": ".jm",
+    "nativeNames": [
+      { "lang": "en", "name": "Jamaica" }
+    ],
+    "wikidata": "Q766"
+  },
+  "JO": {
+    "alpha3": "JOR",
+    "numeric": "400",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["ar"],
+    "currencies": ["JOD"],
+    "callingCodes": ["+962"],
+    "tld": ".jo",
+    "nativeNames": [
+      { "lang": "ar", "name": "الأردن" }
+    ],
+    "wikidata": "Q810"
+  },
+  "JP": {
+    "alpha3": "JPN",
+    "numeric": "392",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["ja"],
+    "currencies": ["JPY"],
+    "callingCodes": ["+81"],
+    "tld": ".jp",
+    "nativeNames": [
+      { "lang": "ja", "name": "日本" }
+    ],
+    "wikidata": "Q17"
+  },
+  "KE": {
+    "alpha3": "KEN",
+    "numeric": "404",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["sw", "en"],
+    "currencies": ["KES"],
+    "callingCodes": ["+254"],
+    "tld": ".ke",
+    "nativeNames": [
+      { "lang": "sw", "name": "Kenya" },
+      { "lang": "en", "name": "Kenya" }
+    ],
+    "wikidata": "Q114"
+  },
+  "KG": {
+    "alpha3": "KGZ",
+    "numeric": "417",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["ky", "ru"],
+    "currencies": ["KGS"],
+    "callingCodes": ["+996"],
+    "tld": ".kg",
+    "nativeNames": [
+      { "lang": "ky", "name": "Кыргызстан" },
+      { "lang": "ru", "name": "Кыргызстан" }
+    ],
+    "wikidata": "Q813"
+  },
+  "KH": {
+    "alpha3": "KHM",
+    "numeric": "116",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["km"],
+    "currencies": ["KHR"],
+    "callingCodes": ["+855"],
+    "tld": ".kh",
+    "nativeNames": [
+      { "lang": "km", "name": "កម្ពុជា" }
+    ],
+    "wikidata": "Q424"
+  },
+  "KI": {
+    "alpha3": "KIR",
+    "numeric": "296",
+    "status": "official",
+    "continent": "oceania",
+    "languages": ["gil", "en"],
+    "currencies": ["AUD"],
+    "callingCodes": ["+686"],
+    "tld": ".ki",
+    "nativeNames": [
+      { "lang": "gil", "name": "Kiribati" },
+      { "lang": "en", "name": "Kiribati" }
+    ],
+    "wikidata": "Q710"
+  },
+  "KM": {
+    "alpha3": "COM",
+    "numeric": "174",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["ar", "fr"],
+    "currencies": ["KMF"],
+    "callingCodes": ["+269"],
+    "tld": ".km",
+    "nativeNames": [
+      { "lang": "ar", "name": "جزر القمر" },
+      { "lang": "fr", "name": "Comores" }
+    ],
+    "wikidata": "Q970"
+  },
+  "KN": {
+    "alpha3": "KNA",
+    "numeric": "659",
+    "status": "official",
+    "continent": "north-america",
+    "languages": ["en"],
+    "currencies": ["XCD"],
+    "callingCodes": ["+1869"],
+    "tld": ".kn",
+    "nativeNames": [
+      { "lang": "en", "name": "Saint Kitts and Nevis" }
+    ],
+    "wikidata": "Q763"
+  },
+  "KP": {
+    "alpha3": "PRK",
+    "numeric": "408",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["ko"],
+    "currencies": ["KPW"],
+    "callingCodes": ["+850"],
+    "tld": ".kp",
+    "nativeNames": [
+      { "lang": "ko", "name": "조선" }
+    ],
+    "wikidata": "Q423"
+  },
+  "KR": {
+    "alpha3": "KOR",
+    "numeric": "410",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["ko"],
+    "currencies": ["KRW"],
+    "callingCodes": ["+82"],
+    "tld": ".kr",
+    "nativeNames": [
+      { "lang": "ko", "name": "한국" }
+    ],
+    "wikidata": "Q884"
+  },
+  "KW": {
+    "alpha3": "KWT",
+    "numeric": "414",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["ar"],
+    "currencies": ["KWD"],
+    "callingCodes": ["+965"],
+    "tld": ".kw",
+    "nativeNames": [
+      { "lang": "ar", "name": "الكويت" }
+    ],
+    "wikidata": "Q817"
+  },
+  "KY": {
+    "alpha3": "CYM",
+    "numeric": "136",
+    "status": "official",
+    "continent": "north-america",
+    "languages": ["en"],
+    "currencies": ["KYD"],
+    "callingCodes": ["+1345"],
+    "tld": ".ky",
+    "nativeNames": [
+      { "lang": "en", "name": "Cayman Islands" }
+    ],
+    "wikidata": "Q5785"
+  },
+  "KZ": {
+    "alpha3": "KAZ",
+    "numeric": "398",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["kk", "ru"],
+    "currencies": ["KZT"],
+    "callingCodes": ["+7"],
+    "tld": ".kz",
+    "nativeNames": [
+      { "lang": "kk", "name": "Қазақстан" },
+      { "lang": "ru", "name": "Казахстан" }
+    ],
+    "wikidata": "Q232"
+  },
+  "LA": {
+    "alpha3": "LAO",
+    "numeric": "418",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["lo"],
+    "currencies": ["LAK"],
+    "callingCodes": ["+856"],
+    "tld": ".la",
+    "nativeNames": [
+      { "lang": "lo", "name": "ປະເທດລາວ" }
+    ],
+    "wikidata": "Q819"
+  },
+  "LB": {
+    "alpha3": "LBN",
+    "numeric": "422",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["ar"],
+    "currencies": ["LBP"],
+    "callingCodes": ["+961"],
+    "tld": ".lb",
+    "nativeNames": [
+      { "lang": "ar", "name": "لبنان" }
+    ],
+    "wikidata": "Q822"
+  },
+  "LC": {
+    "alpha3": "LCA",
+    "numeric": "662",
+    "status": "official",
+    "continent": "north-america",
+    "languages": ["en"],
+    "currencies": ["XCD"],
+    "callingCodes": ["+1758"],
+    "tld": ".lc",
+    "nativeNames": [
+      { "lang": "en", "name": "Saint Lucia" }
+    ],
+    "wikidata": "Q760"
+  },
+  "LI": {
+    "alpha3": "LIE",
+    "numeric": "438",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["de"],
+    "currencies": ["CHF"],
+    "callingCodes": ["+423"],
+    "tld": ".li",
+    "nativeNames": [
+      { "lang": "de", "name": "Liechtenstein" }
+    ],
+    "wikidata": "Q347"
+  },
+  "LK": {
+    "alpha3": "LKA",
+    "numeric": "144",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["si", "ta"],
+    "currencies": ["LKR"],
+    "callingCodes": ["+94"],
+    "tld": ".lk",
+    "nativeNames": [
+      { "lang": "si", "name": "ශ්‍රී ලංකාව" },
+      { "lang": "ta", "name": "இலங்கை" }
+    ],
+    "wikidata": "Q854"
+  },
+  "LR": {
+    "alpha3": "LBR",
+    "numeric": "430",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["en"],
+    "currencies": ["LRD", "USD"],
+    "callingCodes": ["+231"],
+    "tld": ".lr",
+    "nativeNames": [
+      { "lang": "en", "name": "Liberia" }
+    ],
+    "wikidata": "Q1014"
+  },
+  "LS": {
+    "alpha3": "LSO",
+    "numeric": "426",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["st", "en"],
+    "currencies": ["LSL", "ZAR"],
+    "callingCodes": ["+266"],
+    "tld": ".ls",
+    "nativeNames": [
+      { "lang": "st", "name": "Lesotho" },
+      { "lang": "en", "name": "Lesotho" }
+    ],
+    "wikidata": "Q1013"
+  },
+  "LT": {
+    "alpha3": "LTU",
+    "numeric": "440",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["lt"],
+    "currencies": ["EUR"],
+    "callingCodes": ["+370"],
+    "tld": ".lt",
+    "nativeNames": [
+      { "lang": "lt", "name": "Lietuva" }
+    ],
+    "wikidata": "Q37"
+  },
+  "LU": {
+    "alpha3": "LUX",
+    "numeric": "442",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["lb", "fr", "de"],
+    "currencies": ["EUR"],
+    "callingCodes": ["+352"],
+    "tld": ".lu",
+    "nativeNames": [
+      { "lang": "lb", "name": "Lëtzebuerg" },
+      { "lang": "fr", "name": "Luxembourg" },
+      { "lang": "de", "name": "Luxemburg" }
+    ],
+    "wikidata": "Q32"
+  },
+  "LV": {
+    "alpha3": "LVA",
+    "numeric": "428",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["lv"],
+    "currencies": ["EUR"],
+    "callingCodes": ["+371"],
+    "tld": ".lv",
+    "nativeNames": [
+      { "lang": "lv", "name": "Latvija" }
+    ],
+    "wikidata": "Q211"
+  },
+  "LY": {
+    "alpha3": "LBY",
+    "numeric": "434",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["ar"],
+    "currencies": ["LYD"],
+    "callingCodes": ["+218"],
+    "tld": ".ly",
+    "nativeNames": [
+      { "lang": "ar", "name": "ليبيا" }
+    ],
+    "wikidata": "Q1016"
+  },
+  "MA": {
+    "alpha3": "MAR",
+    "numeric": "504",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["ar", "zgh"],
+    "currencies": ["MAD"],
+    "callingCodes": ["+212"],
+    "tld": ".ma",
+    "nativeNames": [
+      { "lang": "ar", "name": "المغرب" },
+      { "lang": "zgh", "name": "ⵍⵎⵖⵔⵉⴱ" }
+    ],
+    "wikidata": "Q1028"
+  },
+  "MC": {
+    "alpha3": "MCO",
+    "numeric": "492",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["fr"],
+    "currencies": ["EUR"],
+    "callingCodes": ["+377"],
+    "tld": ".mc",
+    "nativeNames": [
+      { "lang": "fr", "name": "Monaco" }
+    ],
+    "wikidata": "Q235"
+  },
+  "MD": {
+    "alpha3": "MDA",
+    "numeric": "498",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["ro"],
+    "currencies": ["MDL"],
+    "callingCodes": ["+373"],
+    "tld": ".md",
+    "nativeNames": [
+      { "lang": "ro", "name": "Moldova" }
+    ],
+    "wikidata": "Q217"
+  },
+  "ME": {
+    "alpha3": "MNE",
+    "numeric": "499",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["cnr"],
+    "currencies": ["EUR"],
+    "callingCodes": ["+382"],
+    "tld": ".me",
+    "nativeNames": [
+      { "lang": "cnr", "name": "Crna Gora" }
+    ],
+    "wikidata": "Q236"
+  },
+  "MF": {
+    "alpha3": "MAF",
+    "numeric": "663",
+    "status": "official",
+    "continent": "north-america",
+    "languages": ["fr"],
+    "currencies": ["EUR"],
+    "callingCodes": ["+590"],
+    "tld": null,
+    "nativeNames": [
+      { "lang": "fr", "name": "Saint-Martin" }
+    ],
+    "wikidata": "Q126125"
+  },
+  "MG": {
+    "alpha3": "MDG",
+    "numeric": "450",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["mg", "fr"],
+    "currencies": ["MGA"],
+    "callingCodes": ["+261"],
+    "tld": ".mg",
+    "nativeNames": [
+      { "lang": "mg", "name": "Madagasikara" },
+      { "lang": "fr", "name": "Madagascar" }
+    ],
+    "wikidata": "Q1019"
+  },
+  "MH": {
+    "alpha3": "MHL",
+    "numeric": "584",
+    "status": "official",
+    "continent": "oceania",
+    "languages": ["mh", "en"],
+    "currencies": ["USD"],
+    "callingCodes": ["+692"],
+    "tld": ".mh",
+    "nativeNames": [
+      { "lang": "mh", "name": "M̧ajeļ" },
+      { "lang": "en", "name": "Marshall Islands" }
+    ],
+    "wikidata": "Q709"
+  },
+  "MK": {
+    "alpha3": "MKD",
+    "numeric": "807",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["mk", "sq"],
+    "currencies": ["MKD"],
+    "callingCodes": ["+389"],
+    "tld": ".mk",
+    "nativeNames": [
+      { "lang": "mk", "name": "Северна Македонија" },
+      { "lang": "sq", "name": "Maqedonia e Veriut" }
+    ],
+    "wikidata": "Q221"
+  },
+  "ML": {
+    "alpha3": "MLI",
+    "numeric": "466",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["bm", "ff", "bmq", "boz", "dts", "kao", "mey", "mwk", "myk", "ses", "shz", "snk", "taq"],
+    "currencies": ["XOF"],
+    "callingCodes": ["+223"],
+    "tld": ".ml",
+    "nativeNames": [
+      { "lang": "bm", "name": "Mali" },
+      { "lang": "ff", "name": "Maali" }
+    ],
+    "wikidata": "Q912"
+  },
+  "MM": {
+    "alpha3": "MMR",
+    "numeric": "104",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["my"],
+    "currencies": ["MMK"],
+    "callingCodes": ["+95"],
+    "tld": ".mm",
+    "nativeNames": [
+      { "lang": "my", "name": "မြန်မာ" }
+    ],
+    "wikidata": "Q836"
+  },
+  "MN": {
+    "alpha3": "MNG",
+    "numeric": "496",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["mn"],
+    "currencies": ["MNT"],
+    "callingCodes": ["+976"],
+    "tld": ".mn",
+    "nativeNames": [
+      { "lang": "mn", "name": "Монгол" }
+    ],
+    "wikidata": "Q711"
+  },
+  "MO": {
+    "alpha3": "MAC",
+    "numeric": "446",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["zh", "pt"],
+    "currencies": ["MOP"],
+    "callingCodes": ["+853"],
+    "tld": ".mo",
+    "nativeNames": [
+      { "lang": "zh", "name": "澳門" },
+      { "lang": "pt", "name": "Macau" }
+    ],
+    "wikidata": "Q14773"
+  },
+  "MP": {
+    "alpha3": "MNP",
+    "numeric": "580",
+    "status": "official",
+    "continent": "oceania",
+    "languages": ["en", "ch", "cal"],
+    "currencies": ["USD"],
+    "callingCodes": ["+1670"],
+    "tld": ".mp",
+    "nativeNames": [
+      { "lang": "en", "name": "Northern Mariana Islands" },
+      { "lang": "ch", "name": "Notte Mariånas" }
+    ],
+    "wikidata": "Q16644"
+  },
+  "MQ": {
+    "alpha3": "MTQ",
+    "numeric": "474",
+    "status": "official",
+    "continent": "north-america",
+    "languages": ["fr"],
+    "currencies": ["EUR"],
+    "callingCodes": ["+596"],
+    "tld": ".mq",
+    "nativeNames": [
+      { "lang": "fr", "name": "Martinique" }
+    ],
+    "wikidata": "Q17054"
+  },
+  "MR": {
+    "alpha3": "MRT",
+    "numeric": "478",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["ar"],
+    "currencies": ["MRU"],
+    "callingCodes": ["+222"],
+    "tld": ".mr",
+    "nativeNames": [
+      { "lang": "ar", "name": "موريتانيا" },
+      { "lang": "ff", "name": "Muritani" },
+      { "lang": "wo", "name": "Gànnaar" },
+      { "lang": "snk", "name": "Moritani" }
+    ],
+    "wikidata": "Q1025"
+  },
+  "MS": {
+    "alpha3": "MSR",
+    "numeric": "500",
+    "status": "official",
+    "continent": "north-america",
+    "languages": ["en"],
+    "currencies": ["XCD"],
+    "callingCodes": ["+1664"],
+    "tld": ".ms",
+    "nativeNames": [
+      { "lang": "en", "name": "Montserrat" }
+    ],
+    "wikidata": "Q13353"
+  },
+  "MT": {
+    "alpha3": "MLT",
+    "numeric": "470",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["mt", "en"],
+    "currencies": ["EUR"],
+    "callingCodes": ["+356"],
+    "tld": ".mt",
+    "nativeNames": [
+      { "lang": "mt", "name": "Malta" },
+      { "lang": "en", "name": "Malta" }
+    ],
+    "wikidata": "Q233"
+  },
+  "MU": {
+    "alpha3": "MUS",
+    "numeric": "480",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["en", "fr"],
+    "currencies": ["MUR"],
+    "callingCodes": ["+230"],
+    "tld": ".mu",
+    "nativeNames": [
+      { "lang": "en", "name": "Mauritius" },
+      { "lang": "fr", "name": "Maurice" }
+    ],
+    "wikidata": "Q1027"
+  },
+  "MV": {
+    "alpha3": "MDV",
+    "numeric": "462",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["dv"],
+    "currencies": ["MVR"],
+    "callingCodes": ["+960"],
+    "tld": ".mv",
+    "nativeNames": [
+      { "lang": "dv", "name": "ދިވެހިރާއްޖެ" }
+    ],
+    "wikidata": "Q826"
+  },
+  "MW": {
+    "alpha3": "MWI",
+    "numeric": "454",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["en"],
+    "currencies": ["MWK"],
+    "callingCodes": ["+265"],
+    "tld": ".mw",
+    "nativeNames": [
+      { "lang": "en", "name": "Malawi" }
+    ],
+    "wikidata": "Q1020"
+  },
+  "MX": {
+    "alpha3": "MEX",
+    "numeric": "484",
+    "status": "official",
+    "continent": "north-america",
+    "languages": ["es"],
+    "currencies": ["MXN"],
+    "callingCodes": ["+52"],
+    "tld": ".mx",
+    "nativeNames": [
+      { "lang": "es", "name": "México" }
+    ],
+    "wikidata": "Q96"
+  },
+  "MY": {
+    "alpha3": "MYS",
+    "numeric": "458",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["ms"],
+    "currencies": ["MYR"],
+    "callingCodes": ["+60"],
+    "tld": ".my",
+    "nativeNames": [
+      { "lang": "ms", "name": "Malaysia" }
+    ],
+    "wikidata": "Q833"
+  },
+  "MZ": {
+    "alpha3": "MOZ",
+    "numeric": "508",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["pt"],
+    "currencies": ["MZN"],
+    "callingCodes": ["+258"],
+    "tld": ".mz",
+    "nativeNames": [
+      { "lang": "pt", "name": "Moçambique" }
+    ],
+    "wikidata": "Q1029"
+  },
+  "NA": {
+    "alpha3": "NAM",
+    "numeric": "516",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["en"],
+    "currencies": ["NAD", "ZAR"],
+    "callingCodes": ["+264"],
+    "tld": ".na",
+    "nativeNames": [
+      { "lang": "en", "name": "Namibia" }
+    ],
+    "wikidata": "Q1030"
+  },
+  "NC": {
+    "alpha3": "NCL",
+    "numeric": "540",
+    "status": "official",
+    "continent": "oceania",
+    "languages": ["fr"],
+    "currencies": ["XPF"],
+    "callingCodes": ["+687"],
+    "tld": ".nc",
+    "nativeNames": [
+      { "lang": "fr", "name": "Nouvelle-Calédonie" }
+    ],
+    "wikidata": "Q33788"
+  },
+  "NE": {
+    "alpha3": "NER",
+    "numeric": "562",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["ha"],
+    "currencies": ["XOF"],
+    "callingCodes": ["+227"],
+    "tld": ".ne",
+    "nativeNames": [
+      { "lang": "ha", "name": "Nijar" }
+    ],
+    "wikidata": "Q1032"
+  },
+  "NF": {
+    "alpha3": "NFK",
+    "numeric": "574",
+    "status": "official",
+    "continent": "oceania",
+    "languages": ["en", "pih"],
+    "currencies": ["AUD"],
+    "callingCodes": ["+6723"],
+    "tld": ".nf",
+    "nativeNames": [
+      { "lang": "en", "name": "Norfolk Island" },
+      { "lang": "pih", "name": "Norf'k Ailen" }
+    ],
+    "wikidata": "Q31057"
+  },
+  "NG": {
+    "alpha3": "NGA",
+    "numeric": "566",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["en"],
+    "currencies": ["NGN"],
+    "callingCodes": ["+234"],
+    "tld": ".ng",
+    "nativeNames": [
+      { "lang": "en", "name": "Nigeria" }
+    ],
+    "wikidata": "Q1033"
+  },
+  "NI": {
+    "alpha3": "NIC",
+    "numeric": "558",
+    "status": "official",
+    "continent": "north-america",
+    "languages": ["es"],
+    "currencies": ["NIO"],
+    "callingCodes": ["+505"],
+    "tld": ".ni",
+    "nativeNames": [
+      { "lang": "es", "name": "Nicaragua" }
+    ],
+    "wikidata": "Q811"
+  },
+  "NL": {
+    "alpha3": "NLD",
+    "numeric": "528",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["nl"],
+    "currencies": ["EUR"],
+    "callingCodes": ["+31"],
+    "tld": ".nl",
+    "nativeNames": [
+      { "lang": "nl", "name": "Nederland" }
+    ],
+    "wikidata": "Q55"
+  },
+  "NO": {
+    "alpha3": "NOR",
+    "numeric": "578",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["nb", "nn", "se"],
+    "currencies": ["NOK"],
+    "callingCodes": ["+47"],
+    "tld": ".no",
+    "nativeNames": [
+      { "lang": "nb", "name": "Norge" },
+      { "lang": "nn", "name": "Noreg" },
+      { "lang": "se", "name": "Norga" }
+    ],
+    "wikidata": "Q20"
+  },
+  "NP": {
+    "alpha3": "NPL",
+    "numeric": "524",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["ne"],
+    "currencies": ["NPR"],
+    "callingCodes": ["+977"],
+    "tld": ".np",
+    "nativeNames": [
+      { "lang": "ne", "name": "नेपाल" }
+    ],
+    "wikidata": "Q837"
+  },
+  "NR": {
+    "alpha3": "NRU",
+    "numeric": "520",
+    "status": "official",
+    "continent": "oceania",
+    "languages": ["na", "en"],
+    "currencies": ["AUD"],
+    "callingCodes": ["+674"],
+    "tld": ".nr",
+    "nativeNames": [
+      { "lang": "na", "name": "Naoero" },
+      { "lang": "en", "name": "Naoero" }
+    ],
+    "wikidata": "Q697"
+  },
+  "NU": {
+    "alpha3": "NIU",
+    "numeric": "570",
+    "status": "official",
+    "continent": "oceania",
+    "languages": ["niu", "en"],
+    "currencies": ["NZD"],
+    "callingCodes": ["+683"],
+    "tld": ".nu",
+    "nativeNames": [
+      { "lang": "niu", "name": "Niuē" },
+      { "lang": "en", "name": "Niue" }
+    ],
+    "wikidata": "Q34020"
+  },
+  "NZ": {
+    "alpha3": "NZL",
+    "numeric": "554",
+    "status": "official",
+    "continent": "oceania",
+    "languages": ["en", "mi"],
+    "currencies": ["NZD"],
+    "callingCodes": ["+64"],
+    "tld": ".nz",
+    "nativeNames": [
+      { "lang": "en", "name": "New Zealand" },
+      { "lang": "mi", "name": "Aotearoa" }
+    ],
+    "wikidata": "Q664"
+  },
+  "OM": {
+    "alpha3": "OMN",
+    "numeric": "512",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["ar"],
+    "currencies": ["OMR"],
+    "callingCodes": ["+968"],
+    "tld": ".om",
+    "nativeNames": [
+      { "lang": "ar", "name": "عمان" }
+    ],
+    "wikidata": "Q842"
+  },
+  "PA": {
+    "alpha3": "PAN",
+    "numeric": "591",
+    "status": "official",
+    "continent": "north-america",
+    "languages": ["es"],
+    "currencies": ["PAB", "USD"],
+    "callingCodes": ["+507"],
+    "tld": ".pa",
+    "nativeNames": [
+      { "lang": "es", "name": "Panamá" }
+    ],
+    "wikidata": "Q804"
+  },
+  "PE": {
+    "alpha3": "PER",
+    "numeric": "604",
+    "status": "official",
+    "continent": "south-america",
+    "languages": ["es", "qu", "ay"],
+    "currencies": ["PEN"],
+    "callingCodes": ["+51"],
+    "tld": ".pe",
+    "nativeNames": [
+      { "lang": "es", "name": "Perú" },
+      { "lang": "qu", "name": "Piruw" },
+      { "lang": "ay", "name": "Piruw" }
+    ],
+    "wikidata": "Q419"
+  },
+  "PF": {
+    "alpha3": "PYF",
+    "numeric": "258",
+    "status": "official",
+    "continent": "oceania",
+    "languages": ["fr"],
+    "currencies": ["XPF"],
+    "callingCodes": ["+689"],
+    "tld": ".pf",
+    "nativeNames": [
+      { "lang": "fr", "name": "Polynésie française" }
+    ],
+    "wikidata": "Q30971"
+  },
+  "PG": {
+    "alpha3": "PNG",
+    "numeric": "598",
+    "status": "official",
+    "continent": "oceania",
+    "languages": ["en", "tpi", "ho"],
+    "currencies": ["PGK"],
+    "callingCodes": ["+675"],
+    "tld": ".pg",
+    "nativeNames": [
+      { "lang": "en", "name": "Papua New Guinea" },
+      { "lang": "tpi", "name": "Papua Niugini" },
+      { "lang": "ho", "name": "Papua Niu Gini" }
+    ],
+    "wikidata": "Q691"
+  },
+  "PH": {
+    "alpha3": "PHL",
+    "numeric": "608",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["fil", "en"],
+    "currencies": ["PHP"],
+    "callingCodes": ["+63"],
+    "tld": ".ph",
+    "nativeNames": [
+      { "lang": "fil", "name": "Pilipinas" },
+      { "lang": "en", "name": "Philippines" }
+    ],
+    "wikidata": "Q928"
+  },
+  "PK": {
+    "alpha3": "PAK",
+    "numeric": "586",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["ur", "en"],
+    "currencies": ["PKR"],
+    "callingCodes": ["+92"],
+    "tld": ".pk",
+    "nativeNames": [
+      { "lang": "ur", "name": "پاکستان" },
+      { "lang": "en", "name": "Pakistan" }
+    ],
+    "wikidata": "Q843"
+  },
+  "PL": {
+    "alpha3": "POL",
+    "numeric": "616",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["pl"],
+    "currencies": ["PLN"],
+    "callingCodes": ["+48"],
+    "tld": ".pl",
+    "nativeNames": [
+      { "lang": "pl", "name": "Polska" }
+    ],
+    "wikidata": "Q36"
+  },
+  "PM": {
+    "alpha3": "SPM",
+    "numeric": "666",
+    "status": "official",
+    "continent": "north-america",
+    "languages": ["fr"],
+    "currencies": ["EUR"],
+    "callingCodes": ["+508"],
+    "tld": ".pm",
+    "nativeNames": [
+      { "lang": "fr", "name": "Saint-Pierre-et-Miquelon" }
+    ],
+    "wikidata": "Q34617"
+  },
+  "PN": {
+    "alpha3": "PCN",
+    "numeric": "612",
+    "status": "official",
+    "continent": "oceania",
+    "languages": ["en", "pih"],
+    "currencies": ["NZD"],
+    "callingCodes": ["+64"],
+    "tld": ".pn",
+    "nativeNames": [
+      { "lang": "en", "name": "Pitcairn Islands" },
+      { "lang": "pih", "name": "Pitkern Ailen" }
+    ],
+    "wikidata": "Q35672"
+  },
+  "PR": {
+    "alpha3": "PRI",
+    "numeric": "630",
+    "status": "official",
+    "continent": "north-america",
+    "languages": ["es", "en"],
+    "currencies": ["USD"],
+    "callingCodes": ["+1787", "+1939"],
+    "tld": ".pr",
+    "nativeNames": [
+      { "lang": "es", "name": "Puerto Rico" },
+      { "lang": "en", "name": "Puerto Rico" }
+    ],
+    "wikidata": "Q1183"
+  },
+  "PS": {
+    "alpha3": "PSE",
+    "numeric": "275",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["ar"],
+    "currencies": ["ILS", "EGP", "JOD"],
+    "callingCodes": ["+970"],
+    "tld": ".ps",
+    "nativeNames": [
+      { "lang": "ar", "name": "فلسطين" }
+    ],
+    "wikidata": "Q219060"
+  },
+  "PT": {
+    "alpha3": "PRT",
+    "numeric": "620",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["pt"],
+    "currencies": ["EUR"],
+    "callingCodes": ["+351"],
+    "tld": ".pt",
+    "nativeNames": [
+      { "lang": "pt", "name": "Portugal" }
+    ],
+    "wikidata": "Q45"
+  },
+  "PW": {
+    "alpha3": "PLW",
+    "numeric": "585",
+    "status": "official",
+    "continent": "oceania",
+    "languages": ["pau", "en"],
+    "currencies": ["USD"],
+    "callingCodes": ["+680"],
+    "tld": ".pw",
+    "nativeNames": [
+      { "lang": "pau", "name": "Belau" },
+      { "lang": "en", "name": "Palau" }
+    ],
+    "wikidata": "Q695"
+  },
+  "PY": {
+    "alpha3": "PRY",
+    "numeric": "600",
+    "status": "official",
+    "continent": "south-america",
+    "languages": ["es", "gn"],
+    "currencies": ["PYG"],
+    "callingCodes": ["+595"],
+    "tld": ".py",
+    "nativeNames": [
+      { "lang": "es", "name": "Paraguay" },
+      { "lang": "gn", "name": "Paraguái" }
+    ],
+    "wikidata": "Q733"
+  },
+  "QA": {
+    "alpha3": "QAT",
+    "numeric": "634",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["ar"],
+    "currencies": ["QAR"],
+    "callingCodes": ["+974"],
+    "tld": ".qa",
+    "nativeNames": [
+      { "lang": "ar", "name": "قطر" }
+    ],
+    "wikidata": "Q846"
+  },
+  "RE": {
+    "alpha3": "REU",
+    "numeric": "638",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["fr"],
+    "currencies": ["EUR"],
+    "callingCodes": ["+262"],
+    "tld": ".re",
+    "nativeNames": [
+      { "lang": "fr", "name": "La Réunion" }
+    ],
+    "wikidata": "Q17070"
+  },
+  "RO": {
+    "alpha3": "ROU",
+    "numeric": "642",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["ro"],
+    "currencies": ["RON"],
+    "callingCodes": ["+40"],
+    "tld": ".ro",
+    "nativeNames": [
+      { "lang": "ro", "name": "România" }
+    ],
+    "wikidata": "Q218"
+  },
+  "RS": {
+    "alpha3": "SRB",
+    "numeric": "688",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["sr"],
+    "currencies": ["RSD"],
+    "callingCodes": ["+381"],
+    "tld": ".rs",
+    "nativeNames": [
+      { "lang": "sr", "name": "Србија" }
+    ],
+    "wikidata": "Q403"
+  },
+  "RU": {
+    "alpha3": "RUS",
+    "numeric": "643",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["ru"],
+    "currencies": ["RUB"],
+    "callingCodes": ["+7"],
+    "tld": ".ru",
+    "nativeNames": [
+      { "lang": "ru", "name": "Россия" }
+    ],
+    "wikidata": "Q159"
+  },
+  "RW": {
+    "alpha3": "RWA",
+    "numeric": "646",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["rw", "en", "fr", "sw"],
+    "currencies": ["RWF"],
+    "callingCodes": ["+250"],
+    "tld": ".rw",
+    "nativeNames": [
+      { "lang": "rw", "name": "Rwanda" },
+      { "lang": "en", "name": "Rwanda" },
+      { "lang": "fr", "name": "Rwanda" },
+      { "lang": "sw", "name": "Rwanda" }
+    ],
+    "wikidata": "Q1037"
+  },
+  "SA": {
+    "alpha3": "SAU",
+    "numeric": "682",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["ar"],
+    "currencies": ["SAR"],
+    "callingCodes": ["+966"],
+    "tld": ".sa",
+    "nativeNames": [
+      { "lang": "ar", "name": "السعودية" }
+    ],
+    "wikidata": "Q851"
+  },
+  "SB": {
+    "alpha3": "SLB",
+    "numeric": "090",
+    "status": "official",
+    "continent": "oceania",
+    "languages": ["en"],
+    "currencies": ["SBD"],
+    "callingCodes": ["+677"],
+    "tld": ".sb",
+    "nativeNames": [
+      { "lang": "en", "name": "Solomon Islands" }
+    ],
+    "wikidata": "Q685"
+  },
+  "SC": {
+    "alpha3": "SYC",
+    "numeric": "690",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["crs", "en", "fr"],
+    "currencies": ["SCR"],
+    "callingCodes": ["+248"],
+    "tld": ".sc",
+    "nativeNames": [
+      { "lang": "crs", "name": "Sesel" },
+      { "lang": "en", "name": "Seychelles" },
+      { "lang": "fr", "name": "Seychelles" }
+    ],
+    "wikidata": "Q1042"
+  },
+  "SD": {
+    "alpha3": "SDN",
+    "numeric": "729",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["ar", "en"],
+    "currencies": ["SDG"],
+    "callingCodes": ["+249"],
+    "tld": ".sd",
+    "nativeNames": [
+      { "lang": "ar", "name": "السودان" },
+      { "lang": "en", "name": "Sudan" }
+    ],
+    "wikidata": "Q1049"
+  },
+  "SE": {
+    "alpha3": "SWE",
+    "numeric": "752",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["sv"],
+    "currencies": ["SEK"],
+    "callingCodes": ["+46"],
+    "tld": ".se",
+    "nativeNames": [
+      { "lang": "sv", "name": "Sverige" }
+    ],
+    "wikidata": "Q34"
+  },
+  "SG": {
+    "alpha3": "SGP",
+    "numeric": "702",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["en", "ms", "zh", "ta"],
+    "currencies": ["SGD"],
+    "callingCodes": ["+65"],
+    "tld": ".sg",
+    "nativeNames": [
+      { "lang": "en", "name": "Singapore" },
+      { "lang": "ms", "name": "Singapura" },
+      { "lang": "zh", "name": "新加坡" },
+      { "lang": "ta", "name": "சிங்கப்பூர்" }
+    ],
+    "wikidata": "Q334"
+  },
+  "SH": {
+    "alpha3": "SHN",
+    "numeric": "654",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["en"],
+    "currencies": ["GBP", "SHP"],
+    "callingCodes": ["+290", "+247"],
+    "tld": ".sh",
+    "nativeNames": [
+      { "lang": "en", "name": "Saint Helena, Ascension and Tristan da Cunha" }
+    ],
+    "wikidata": "Q192184"
+  },
+  "SI": {
+    "alpha3": "SVN",
+    "numeric": "705",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["sl"],
+    "currencies": ["EUR"],
+    "callingCodes": ["+386"],
+    "tld": ".si",
+    "nativeNames": [
+      { "lang": "sl", "name": "Slovenija" }
+    ],
+    "wikidata": "Q215"
+  },
+  "SJ": {
+    "alpha3": "SJM",
+    "numeric": "744",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["nb", "nn"],
+    "currencies": ["NOK"],
+    "callingCodes": ["+47"],
+    "tld": ".sj",
+    "nativeNames": [
+      { "lang": "nb", "name": "Svalbard og Jan Mayen" },
+      { "lang": "nn", "name": "Svalbard og Jan Mayen" }
+    ],
+    "wikidata": "Q842829"
+  },
+  "SK": {
+    "alpha3": "SVK",
+    "numeric": "703",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["sk"],
+    "currencies": ["EUR"],
+    "callingCodes": ["+421"],
+    "tld": ".sk",
+    "nativeNames": [
+      { "lang": "sk", "name": "Slovensko" }
+    ],
+    "wikidata": "Q214"
+  },
+  "SL": {
+    "alpha3": "SLE",
+    "numeric": "694",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["en"],
+    "currencies": ["SLE"],
+    "callingCodes": ["+232"],
+    "tld": ".sl",
+    "nativeNames": [
+      { "lang": "en", "name": "Sierra Leone" }
+    ],
+    "wikidata": "Q1044"
+  },
+  "SM": {
+    "alpha3": "SMR",
+    "numeric": "674",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["it"],
+    "currencies": ["EUR"],
+    "callingCodes": ["+378"],
+    "tld": ".sm",
+    "nativeNames": [
+      { "lang": "it", "name": "San Marino" }
+    ],
+    "wikidata": "Q238"
+  },
+  "SN": {
+    "alpha3": "SEN",
+    "numeric": "686",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["fr"],
+    "currencies": ["XOF"],
+    "callingCodes": ["+221"],
+    "tld": ".sn",
+    "nativeNames": [
+      { "lang": "fr", "name": "Sénégal" },
+      { "lang": "wo", "name": "Senegaal" },
+      { "lang": "ff", "name": "Senegaal" }
+    ],
+    "wikidata": "Q1041"
+  },
+  "SO": {
+    "alpha3": "SOM",
+    "numeric": "706",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["so", "ar"],
+    "currencies": ["SOS"],
+    "callingCodes": ["+252"],
+    "tld": ".so",
+    "nativeNames": [
+      { "lang": "so", "name": "Soomaaliya" },
+      { "lang": "ar", "name": "الصومال" }
+    ],
+    "wikidata": "Q1045"
+  },
+  "SR": {
+    "alpha3": "SUR",
+    "numeric": "740",
+    "status": "official",
+    "continent": "south-america",
+    "languages": ["nl"],
+    "currencies": ["SRD"],
+    "callingCodes": ["+597"],
+    "tld": ".sr",
+    "nativeNames": [
+      { "lang": "nl", "name": "Suriname" }
+    ],
+    "wikidata": "Q730"
+  },
+  "SS": {
+    "alpha3": "SSD",
+    "numeric": "728",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["en"],
+    "currencies": ["SSP"],
+    "callingCodes": ["+211"],
+    "tld": ".ss",
+    "nativeNames": [
+      { "lang": "en", "name": "South Sudan" }
+    ],
+    "wikidata": "Q958"
+  },
+  "ST": {
+    "alpha3": "STP",
+    "numeric": "678",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["pt"],
+    "currencies": ["STN"],
+    "callingCodes": ["+239"],
+    "tld": ".st",
+    "nativeNames": [
+      { "lang": "pt", "name": "São Tomé e Príncipe" }
+    ],
+    "wikidata": "Q1039"
+  },
+  "SV": {
+    "alpha3": "SLV",
+    "numeric": "222",
+    "status": "official",
+    "continent": "north-america",
+    "languages": ["es"],
+    "currencies": ["USD", "SVC"],
+    "callingCodes": ["+503"],
+    "tld": ".sv",
+    "nativeNames": [
+      { "lang": "es", "name": "El Salvador" }
+    ],
+    "wikidata": "Q792"
+  },
+  "SX": {
+    "alpha3": "SXM",
+    "numeric": "534",
+    "status": "official",
+    "continent": "north-america",
+    "languages": ["en", "nl"],
+    "currencies": ["XCG"],
+    "callingCodes": ["+1721"],
+    "tld": ".sx",
+    "nativeNames": [
+      { "lang": "en", "name": "Sint Maarten" },
+      { "lang": "nl", "name": "Sint Maarten" }
+    ],
+    "wikidata": "Q26273"
+  },
+  "SY": {
+    "alpha3": "SYR",
+    "numeric": "760",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["ar"],
+    "currencies": ["SYP"],
+    "callingCodes": ["+963"],
+    "tld": ".sy",
+    "nativeNames": [
+      { "lang": "ar", "name": "سوريا" }
+    ],
+    "wikidata": "Q858"
+  },
+  "SZ": {
+    "alpha3": "SWZ",
+    "numeric": "748",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["ss", "en"],
+    "currencies": ["SZL", "ZAR"],
+    "callingCodes": ["+268"],
+    "tld": ".sz",
+    "nativeNames": [
+      { "lang": "ss", "name": "eSwatini" },
+      { "lang": "en", "name": "Eswatini" }
+    ],
+    "wikidata": "Q1050"
+  },
+  "TA": {
+    "alpha3": null,
+    "numeric": null,
+    "status": "exceptionally-reserved",
+    "continent": "africa",
+    "languages": ["en"],
+    "currencies": ["GBP"],
+    "callingCodes": ["+290"],
+    "tld": null,
+    "nativeNames": [
+      { "lang": "en", "name": "Tristan da Cunha" }
+    ],
+    "wikidata": "Q220982"
+  },
+  "TC": {
+    "alpha3": "TCA",
+    "numeric": "796",
+    "status": "official",
+    "continent": "north-america",
+    "languages": ["en"],
+    "currencies": ["USD"],
+    "callingCodes": ["+1649"],
+    "tld": ".tc",
+    "nativeNames": [
+      { "lang": "en", "name": "Turks and Caicos Islands" }
+    ],
+    "wikidata": "Q18221"
+  },
+  "TD": {
+    "alpha3": "TCD",
+    "numeric": "148",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["fr", "ar"],
+    "currencies": ["XAF"],
+    "callingCodes": ["+235"],
+    "tld": ".td",
+    "nativeNames": [
+      { "lang": "fr", "name": "Tchad" },
+      { "lang": "ar", "name": "تشاد" }
+    ],
+    "wikidata": "Q657"
+  },
+  "TF": {
+    "alpha3": "ATF",
+    "numeric": "260",
+    "status": "official",
+    "continent": "antarctica",
+    "languages": ["fr"],
+    "currencies": ["EUR"],
+    "callingCodes": [],
+    "tld": ".tf",
+    "nativeNames": [
+      { "lang": "fr", "name": "Terres australes et antarctiques françaises" }
+    ],
+    "wikidata": "Q129003"
+  },
+  "TG": {
+    "alpha3": "TGO",
+    "numeric": "768",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["fr"],
+    "currencies": ["XOF"],
+    "callingCodes": ["+228"],
+    "tld": ".tg",
+    "nativeNames": [
+      { "lang": "fr", "name": "Togo" },
+      { "lang": "ee", "name": "Togo" },
+      { "lang": "kbp", "name": "Togo" }
+    ],
+    "wikidata": "Q945"
+  },
+  "TH": {
+    "alpha3": "THA",
+    "numeric": "764",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["th"],
+    "currencies": ["THB"],
+    "callingCodes": ["+66"],
+    "tld": ".th",
+    "nativeNames": [
+      { "lang": "th", "name": "ประเทศไทย" }
+    ],
+    "wikidata": "Q869"
+  },
+  "TJ": {
+    "alpha3": "TJK",
+    "numeric": "762",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["tg", "ru"],
+    "currencies": ["TJS"],
+    "callingCodes": ["+992"],
+    "tld": ".tj",
+    "nativeNames": [
+      { "lang": "tg", "name": "Тоҷикистон" },
+      { "lang": "ru", "name": "Таджикистан" }
+    ],
+    "wikidata": "Q863"
+  },
+  "TK": {
+    "alpha3": "TKL",
+    "numeric": "772",
+    "status": "official",
+    "continent": "oceania",
+    "languages": ["tkl", "en"],
+    "currencies": ["NZD"],
+    "callingCodes": ["+690"],
+    "tld": ".tk",
+    "nativeNames": [
+      { "lang": "tkl", "name": "Tokelau" },
+      { "lang": "en", "name": "Tokelau" }
+    ],
+    "wikidata": "Q36823"
+  },
+  "TL": {
+    "alpha3": "TLS",
+    "numeric": "626",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["tet", "pt"],
+    "currencies": ["USD"],
+    "callingCodes": ["+670"],
+    "tld": ".tl",
+    "nativeNames": [
+      { "lang": "tet", "name": "Timór Lorosa'e" },
+      { "lang": "pt", "name": "Timor-Leste" }
+    ],
+    "wikidata": "Q574"
+  },
+  "TM": {
+    "alpha3": "TKM",
+    "numeric": "795",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["tk"],
+    "currencies": ["TMT"],
+    "callingCodes": ["+993"],
+    "tld": ".tm",
+    "nativeNames": [
+      { "lang": "tk", "name": "Türkmenistan" }
+    ],
+    "wikidata": "Q874"
+  },
+  "TN": {
+    "alpha3": "TUN",
+    "numeric": "788",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["ar"],
+    "currencies": ["TND"],
+    "callingCodes": ["+216"],
+    "tld": ".tn",
+    "nativeNames": [
+      { "lang": "ar", "name": "تونس" }
+    ],
+    "wikidata": "Q948"
+  },
+  "TO": {
+    "alpha3": "TON",
+    "numeric": "776",
+    "status": "official",
+    "continent": "oceania",
+    "languages": ["to", "en"],
+    "currencies": ["TOP"],
+    "callingCodes": ["+676"],
+    "tld": ".to",
+    "nativeNames": [
+      { "lang": "to", "name": "Tonga" },
+      { "lang": "en", "name": "Tonga" }
+    ],
+    "wikidata": "Q678"
+  },
+  "TR": {
+    "alpha3": "TUR",
+    "numeric": "792",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["tr"],
+    "currencies": ["TRY"],
+    "callingCodes": ["+90"],
+    "tld": ".tr",
+    "nativeNames": [
+      { "lang": "tr", "name": "Türkiye" }
+    ],
+    "wikidata": "Q43"
+  },
+  "TT": {
+    "alpha3": "TTO",
+    "numeric": "780",
+    "status": "official",
+    "continent": "north-america",
+    "languages": ["en"],
+    "currencies": ["TTD"],
+    "callingCodes": ["+1868"],
+    "tld": ".tt",
+    "nativeNames": [
+      { "lang": "en", "name": "Trinidad and Tobago" }
+    ],
+    "wikidata": "Q754"
+  },
+  "TV": {
+    "alpha3": "TUV",
+    "numeric": "798",
+    "status": "official",
+    "continent": "oceania",
+    "languages": ["tvl", "en"],
+    "currencies": ["AUD"],
+    "callingCodes": ["+688"],
+    "tld": ".tv",
+    "nativeNames": [
+      { "lang": "tvl", "name": "Tuvalu" },
+      { "lang": "en", "name": "Tuvalu" }
+    ],
+    "wikidata": "Q672"
+  },
+  "TW": {
+    "alpha3": "TWN",
+    "numeric": "158",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["zh"],
+    "currencies": ["TWD"],
+    "callingCodes": ["+886"],
+    "tld": ".tw",
+    "nativeNames": [
+      { "lang": "zh", "name": "臺灣" },
+      { "lang": "nan", "name": "Tâi-oân" },
+      { "lang": "hak", "name": "Thòi-vân" }
+    ],
+    "wikidata": "Q865"
+  },
+  "TZ": {
+    "alpha3": "TZA",
+    "numeric": "834",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["sw", "en"],
+    "currencies": ["TZS"],
+    "callingCodes": ["+255"],
+    "tld": ".tz",
+    "nativeNames": [
+      { "lang": "sw", "name": "Tanzania" },
+      { "lang": "en", "name": "Tanzania" }
+    ],
+    "wikidata": "Q924"
+  },
+  "UA": {
+    "alpha3": "UKR",
+    "numeric": "804",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["uk"],
+    "currencies": ["UAH"],
+    "callingCodes": ["+380"],
+    "tld": ".ua",
+    "nativeNames": [
+      { "lang": "uk", "name": "Україна" }
+    ],
+    "wikidata": "Q212"
+  },
+  "UG": {
+    "alpha3": "UGA",
+    "numeric": "800",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["en", "sw"],
+    "currencies": ["UGX"],
+    "callingCodes": ["+256"],
+    "tld": ".ug",
+    "nativeNames": [
+      { "lang": "en", "name": "Uganda" },
+      { "lang": "sw", "name": "Uganda" }
+    ],
+    "wikidata": "Q1036"
+  },
+  "UM": {
+    "alpha3": "UMI",
+    "numeric": "581",
+    "status": "official",
+    "continent": "oceania",
+    "languages": ["en"],
+    "currencies": ["USD"],
+    "callingCodes": [],
+    "tld": null,
+    "nativeNames": [
+      { "lang": "en", "name": "United States Minor Outlying Islands" }
+    ],
+    "wikidata": "Q16645"
+  },
+  "UN": {
+    "alpha3": null,
+    "numeric": null,
+    "status": "exceptionally-reserved",
+    "continent": null,
+    "languages": ["ar", "en", "es", "fr", "ru", "zh"],
+    "currencies": [],
+    "callingCodes": [],
+    "tld": null,
+    "nativeNames": [
+      { "lang": "ar", "name": "الأمم المتحدة" },
+      { "lang": "en", "name": "United Nations" },
+      { "lang": "es", "name": "Naciones Unidas" },
+      { "lang": "fr", "name": "Nations unies" },
+      { "lang": "ru", "name": "Организация Объединённых Наций" },
+      { "lang": "zh", "name": "联合国" }
+    ],
+    "wikidata": "Q1065"
+  },
+  "US": {
+    "alpha3": "USA",
+    "numeric": "840",
+    "status": "official",
+    "continent": "north-america",
+    "languages": ["en"],
+    "currencies": ["USD"],
+    "callingCodes": ["+1"],
+    "tld": ".us",
+    "nativeNames": [
+      { "lang": "en", "name": "United States" }
+    ],
+    "wikidata": "Q30"
+  },
+  "UY": {
+    "alpha3": "URY",
+    "numeric": "858",
+    "status": "official",
+    "continent": "south-america",
+    "languages": ["es"],
+    "currencies": ["UYU"],
+    "callingCodes": ["+598"],
+    "tld": ".uy",
+    "nativeNames": [
+      { "lang": "es", "name": "Uruguay" }
+    ],
+    "wikidata": "Q77"
+  },
+  "UZ": {
+    "alpha3": "UZB",
+    "numeric": "860",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["uz"],
+    "currencies": ["UZS"],
+    "callingCodes": ["+998"],
+    "tld": ".uz",
+    "nativeNames": [
+      { "lang": "uz", "name": "Oʻzbekiston" }
+    ],
+    "wikidata": "Q265"
+  },
+  "VA": {
+    "alpha3": "VAT",
+    "numeric": "336",
+    "status": "official",
+    "continent": "europe",
+    "languages": ["it"],
+    "currencies": ["EUR"],
+    "callingCodes": ["+3906698"],
+    "tld": ".va",
+    "nativeNames": [
+      { "lang": "it", "name": "Città del Vaticano" }
+    ],
+    "wikidata": "Q237"
+  },
+  "VC": {
+    "alpha3": "VCT",
+    "numeric": "670",
+    "status": "official",
+    "continent": "north-america",
+    "languages": ["en"],
+    "currencies": ["XCD"],
+    "callingCodes": ["+1784"],
+    "tld": ".vc",
+    "nativeNames": [
+      { "lang": "en", "name": "Saint Vincent and the Grenadines" }
+    ],
+    "wikidata": "Q757"
+  },
+  "VE": {
+    "alpha3": "VEN",
+    "numeric": "862",
+    "status": "official",
+    "continent": "south-america",
+    "languages": ["es"],
+    "currencies": ["VES", "VED"],
+    "callingCodes": ["+58"],
+    "tld": ".ve",
+    "nativeNames": [
+      { "lang": "es", "name": "Venezuela" }
+    ],
+    "wikidata": "Q717"
+  },
+  "VG": {
+    "alpha3": "VGB",
+    "numeric": "092",
+    "status": "official",
+    "continent": "north-america",
+    "languages": ["en"],
+    "currencies": ["USD"],
+    "callingCodes": ["+1284"],
+    "tld": ".vg",
+    "nativeNames": [
+      { "lang": "en", "name": "British Virgin Islands" }
+    ],
+    "wikidata": "Q25305"
+  },
+  "VI": {
+    "alpha3": "VIR",
+    "numeric": "850",
+    "status": "official",
+    "continent": "north-america",
+    "languages": ["en"],
+    "currencies": ["USD"],
+    "callingCodes": ["+1340"],
+    "tld": ".vi",
+    "nativeNames": [
+      { "lang": "en", "name": "United States Virgin Islands" }
+    ],
+    "wikidata": "Q11703"
+  },
+  "VN": {
+    "alpha3": "VNM",
+    "numeric": "704",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["vi"],
+    "currencies": ["VND"],
+    "callingCodes": ["+84"],
+    "tld": ".vn",
+    "nativeNames": [
+      { "lang": "vi", "name": "Việt Nam" }
+    ],
+    "wikidata": "Q881"
+  },
+  "VU": {
+    "alpha3": "VUT",
+    "numeric": "548",
+    "status": "official",
+    "continent": "oceania",
+    "languages": ["bi", "en", "fr"],
+    "currencies": ["VUV"],
+    "callingCodes": ["+678"],
+    "tld": ".vu",
+    "nativeNames": [
+      { "lang": "bi", "name": "Vanuatu" },
+      { "lang": "en", "name": "Vanuatu" },
+      { "lang": "fr", "name": "Vanuatu" }
+    ],
+    "wikidata": "Q686"
+  },
+  "WF": {
+    "alpha3": "WLF",
+    "numeric": "876",
+    "status": "official",
+    "continent": "oceania",
+    "languages": ["fr"],
+    "currencies": ["XPF"],
+    "callingCodes": ["+681"],
+    "tld": ".wf",
+    "nativeNames": [
+      { "lang": "fr", "name": "Wallis-et-Futuna" }
+    ],
+    "wikidata": "Q35555"
+  },
+  "WS": {
+    "alpha3": "WSM",
+    "numeric": "882",
+    "status": "official",
+    "continent": "oceania",
+    "languages": ["sm", "en"],
+    "currencies": ["WST"],
+    "callingCodes": ["+685"],
+    "tld": ".ws",
+    "nativeNames": [
+      { "lang": "sm", "name": "Sāmoa" },
+      { "lang": "en", "name": "Samoa" }
+    ],
+    "wikidata": "Q683"
+  },
+  "XK": {
+    "alpha3": null,
+    "numeric": null,
+    "status": "user-assigned",
+    "continent": "europe",
+    "languages": ["sq", "sr"],
+    "currencies": ["EUR"],
+    "callingCodes": ["+383"],
+    "tld": null,
+    "nativeNames": [
+      { "lang": "sq", "name": "Kosova" },
+      { "lang": "sr", "name": "Косово" }
+    ],
+    "wikidata": "Q1246"
+  },
+  "YE": {
+    "alpha3": "YEM",
+    "numeric": "887",
+    "status": "official",
+    "continent": "asia",
+    "languages": ["ar"],
+    "currencies": ["YER"],
+    "callingCodes": ["+967"],
+    "tld": ".ye",
+    "nativeNames": [
+      { "lang": "ar", "name": "اليمن" }
+    ],
+    "wikidata": "Q805"
+  },
+  "YT": {
+    "alpha3": "MYT",
+    "numeric": "175",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["fr"],
+    "currencies": ["EUR"],
+    "callingCodes": ["+262"],
+    "tld": ".yt",
+    "nativeNames": [
+      { "lang": "fr", "name": "Mayotte" }
+    ],
+    "wikidata": "Q17063"
+  },
+  "ZA": {
+    "alpha3": "ZAF",
+    "numeric": "710",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["zu", "xh", "af", "en", "nso", "tn", "st", "ts", "ss", "ve", "nr"],
+    "currencies": ["ZAR"],
+    "callingCodes": ["+27"],
+    "tld": ".za",
+    "nativeNames": [
+      { "lang": "zu", "name": "iNingizimu Afrika" },
+      { "lang": "xh", "name": "UMzantsi Afrika" },
+      { "lang": "af", "name": "Suid-Afrika" },
+      { "lang": "en", "name": "South Africa" },
+      { "lang": "nso", "name": "Afrika Borwa" },
+      { "lang": "tn", "name": "Aforika Borwa" },
+      { "lang": "st", "name": "Afrika Borwa" },
+      { "lang": "ts", "name": "Afrika-Dzonga" },
+      { "lang": "ss", "name": "iNingizimu Afrika" },
+      { "lang": "ve", "name": "Afurika Tshipembe" },
+      { "lang": "nr", "name": "Isewula Afrika" }
+    ],
+    "wikidata": "Q258"
+  },
+  "ZM": {
+    "alpha3": "ZMB",
+    "numeric": "894",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["en"],
+    "currencies": ["ZMW"],
+    "callingCodes": ["+260"],
+    "tld": ".zm",
+    "nativeNames": [
+      { "lang": "en", "name": "Zambia" }
+    ],
+    "wikidata": "Q953"
+  },
+  "ZW": {
+    "alpha3": "ZWE",
+    "numeric": "716",
+    "status": "official",
+    "continent": "africa",
+    "languages": ["en", "sn", "nd", "ny", "bwg", "kck", "nmq", "ndc", "st", "toi", "tn", "ts", "ve", "xh"],
+    "currencies": ["ZWG", "USD"],
+    "callingCodes": ["+263"],
+    "tld": ".zw",
+    "nativeNames": [
+      { "lang": "en", "name": "Zimbabwe" },
+      { "lang": "sn", "name": "Zimbabwe" },
+      { "lang": "ny", "name": "Zimbabwe" },
+      { "lang": "st", "name": "Zimbabwe" },
+      { "lang": "tn", "name": "Zimbabwe" },
+      { "lang": "ts", "name": "Zimbabwe" },
+      { "lang": "ve", "name": "Zimbagwe" },
+      { "lang": "xh", "name": "IZimbabwe" }
+    ],
+    "wikidata": "Q954"
+  }
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- locale-atlas data/flags/DJ.svg, made by scripts/platforms.py: edit the scripts, not this. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <path android:fillColor="#6ab2e7" android:pathData="M0,0h768v512h-768z" />
+    <path android:fillColor="#12ad2b" android:pathData="M0,256h768v256h-768z" />
+    <path android:fillColor="#ffffff" android:pathData="M0,0v256v256l221.7-128l221.7-128l-221.7-128l-221.7-128z" />
+    <path android:fillColor="#d7141a" android:pathData="M169.7,192l15.9,48.9h51.4l-41.6,30.2l15.9,48.9l-41.6-30.2l-41.6,30.2l15.9-48.9l-41.6-30.2h51.4l15.9-48.9z" />
+</vector>

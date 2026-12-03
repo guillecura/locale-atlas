@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- locale-atlas data/flags/ST.svg, made by scripts/platforms.py: edit the scripts, not this. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <path android:fillColor="#12ad2b" android:pathData="M0,0h1024v512h-1024z" />
+    <path android:fillColor="#ffce00" android:pathData="M0,146.3h1024v219.4h-1024z" />
+    <path android:fillColor="#d21034" android:pathData="M0,0v512l256-256" />
+    <path android:fillColor="#000000" android:pathData="M512,182.9l-22.6,69.5l34.8,11.3" />
+    <path android:fillColor="#000000" android:pathData="M512,182.9l22.6,69.5l-34.8,11.3" />
+    <path android:fillColor="#000000" android:pathData="M581.6,233.4h-73.2v36.6" />
+    <path android:fillColor="#000000" android:pathData="M581.6,233.4l-59.2,43l-21.5-29.6" />
+    <path android:fillColor="#000000" android:pathData="M555,315.2l-22.6-69.6l-34.8,11.3" />
+    <path android:fillColor="#000000" android:pathData="M555,315.2l-59.2-43l21.5-29.6" />
+    <path android:fillColor="#000000" android:pathData="M469,315.2l59.2-43l-21.5-29.6" />
+    <path android:fillColor="#000000" android:pathData="M469,315.2l22.6-69.6l34.8,11.3" />
+    <path android:fillColor="#000000" android:pathData="M442.4,233.4l59.2,43l21.5-29.6" />
+    <path android:fillColor="#000000" android:pathData="M442.4,233.4h73.2v36.6" />
+</vector>

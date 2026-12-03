@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- locale-atlas data/flags/MU.svg, made by scripts/platforms.py: edit the scripts, not this. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <path android:fillColor="#ea2839" android:pathData="M-128,0h768v128h-768z" />
+    <path android:fillColor="#1a206d" android:pathData="M-128,128h768v128h-768z" />
+    <path android:fillColor="#ffd500" android:pathData="M-128,256h768v128h-768z" />
+    <path android:fillColor="#00a551" android:pathData="M-128,384h768v128h-768z" />
+</vector>

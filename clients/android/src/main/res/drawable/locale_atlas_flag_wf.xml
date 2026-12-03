@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- locale-atlas data/flags/WF.svg, made by scripts/platforms.py: edit the scripts, not this. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <path android:fillColor="#ed2939" android:pathData="M-256,0h768v512h-768z" />
+    <path android:strokeColor="#ffffff" android:strokeWidth="5.12" android:pathData="M-256,204.8h307.2v-204.8" />
+    <path android:fillColor="#ffffff" android:pathData="M281.6,235.5l-61.4-61.4h122.8zM261.1,256l-61.4-61.4v122.8zM281.6,276.5l-61.4,61.4h122.8zM302.1,256l61.4-61.4v122.8z" />
+</vector>

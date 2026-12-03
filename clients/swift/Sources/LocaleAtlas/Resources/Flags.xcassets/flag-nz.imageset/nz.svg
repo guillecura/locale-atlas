@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 512 512">
+  <!-- A public domain drawing (svg/NZ.svg), its square at the fly: locale-atlas, scripts/flags.py. -->
+  <defs>
+    <clipPath id="flag-nz-c0"><path d="M-512,0h512v256h-512z"/></clipPath>
+    <clipPath id="flag-nz-c1"><path d="M-512,0l256,128h-256zM-256,0h256l-256,128zM-256,128h256v128zM-256,128v128h-256z"/></clipPath>
+  </defs>
+  <path d="M-512,0h1024v512h-1024z" fill="#00247d"/>
+  <g clip-path="url(#flag-nz-c0)">
+    <path d="M-512,0l512,256M-512,256l512-256" stroke="#ffffff" stroke-width="51.2"/>
+  </g>
+  <g clip-path="url(#flag-nz-c1)">
+    <path d="M-512,0l512,256M-512,256l512-256" stroke="#cc142b" stroke-width="34.13"/>
+  </g>
+  <g clip-path="url(#flag-nz-c0)">
+    <path d="M-256,0v256M-512,128h512" stroke="#ffffff" stroke-width="85.33"/>
+    <path d="M-256,0v256M-512,128h512" stroke="#cc142b" stroke-width="51.2"/>
+  </g>
+  <path d="M256,89.8v19.4l38.7-19.4z" fill="#ffffff"/>
+  <path d="M263.4,112.6l-11.4-15.7l42.7-7.1z" fill="#ffffff"/>
+  <path d="M256,89.8v19.4l-38.7-19.4z" fill="#ffffff"/>
+  <path d="M248.6,112.6l11.4-15.7l-42.7-7.1z" fill="#ffffff"/>
+  <path d="M268,98.5l-18.5,6l30.4,30.9z" fill="#ffffff"/>
+  <path d="M248.6,112.6l11.4-15.7l19.9,38.5z" fill="#ffffff"/>
+  <path d="M244,98.5l18.5,6l-6.5-42.8z" fill="#ffffff"/>
+  <path d="M268,98.5l-18.5,6l6.5-42.8z" fill="#ffffff"/>
+  <path d="M244,98.5l18.5,6l-30.4,30.9z" fill="#ffffff"/>
+  <path d="M263.4,112.6l-11.4-15.7l-19.9,38.5z" fill="#ffffff"/>
+  <path d="M256,94.1v12.8l25.6-12.8z" fill="#cc142b"/>
+  <path d="M260.9,109.1l-7.5-10.3l28.2-4.7z" fill="#cc142b"/>
+  <path d="M256,94.1v12.8l-25.6-12.8z" fill="#cc142b"/>
+  <path d="M251.1,109.1l7.5-10.3l-28.2-4.7z" fill="#cc142b"/>
+  <path d="M263.9,99.8l-12.2,4l20.1,20.4z" fill="#cc142b"/>
+  <path d="M251.1,109.1l7.5-10.3l13.2,25.4z" fill="#cc142b"/>
+  <path d="M248.1,99.8l12.2,4l-4.3-28.3z" fill="#cc142b"/>
+  <path d="M263.9,99.8l-12.2,4l4.3-28.3z" fill="#cc142b"/>
+  <path d="M248.1,99.8l12.2,4l-20.1,20.4z" fill="#cc142b"/>
+  <path d="M260.9,109.1l-7.5-10.3l-13.2,25.4z" fill="#cc142b"/>
+  <path d="M357.4,179.3v17.3l34.5-17.3z" fill="#ffffff"/>
+  <path d="M364,199.6l-10.1-13.9l38-6.4z" fill="#ffffff"/>
+  <path d="M357.4,179.3v17.3l-34.5-17.3z" fill="#ffffff"/>
+  <path d="M350.8,199.6l10.2-13.9l-38.1-6.4z" fill="#ffffff"/>
+  <path d="M368.1,187.1l-16.4,5.3l27,27.5z" fill="#ffffff"/>
+  <path d="M350.8,199.6l10.2-13.9l17.7,34.2z" fill="#ffffff"/>
+  <path d="M346.8,187.1l16.3,5.3l-5.7-38.1z" fill="#ffffff"/>
+  <path d="M368.1,187.1l-16.4,5.3l5.7-38.1z" fill="#ffffff"/>
+  <path d="M346.8,187.1l16.3,5.3l-27,27.5z" fill="#ffffff"/>
+  <path d="M364,199.6l-10.1-13.9l-17.8,34.2z" fill="#ffffff"/>
+  <path d="M357.4,183.6v10.7l21.3-10.7z" fill="#cc142b"/>
+  <path d="M361.5,196.2l-6.3-8.7l23.5-3.9z" fill="#cc142b"/>
+  <path d="M357.4,183.6v10.7l-21.3-10.7z" fill="#cc142b"/>
+  <path d="M353.3,196.2l6.3-8.7l-23.5-3.9z" fill="#cc142b"/>
+  <path d="M364,188.4l-10.1,3.3l16.7,17z" fill="#cc142b"/>
+  <path d="M353.3,196.2l6.3-8.7l11,21.2z" fill="#cc142b"/>
+  <path d="M350.8,188.4l10.2,3.3l-3.6-23.6z" fill="#cc142b"/>
+  <path d="M364,188.4l-10.1,3.3l3.5-23.6z" fill="#cc142b"/>
+  <path d="M350.8,188.4l10.2,3.3l-16.8,17z" fill="#cc142b"/>
+  <path d="M361.5,196.2l-6.3-8.7l-11,21.2z" fill="#cc142b"/>
+  <path d="M137.7,208.8v19.4l38.7-19.4z" fill="#ffffff"/>
+  <path d="M145.1,231.6l-11.4-15.7l42.7-7.1z" fill="#ffffff"/>
+  <path d="M137.7,208.8v19.4l-38.7-19.4z" fill="#ffffff"/>
+  <path d="M130.3,231.6l11.4-15.7l-42.7-7.1z" fill="#ffffff"/>
+  <path d="M149.7,217.5l-18.5,6l30.4,30.9z" fill="#ffffff"/>
+  <path d="M130.3,231.6l11.4-15.7l19.9,38.5z" fill="#ffffff"/>
+  <path d="M125.7,217.5l18.4,6l-6.4-42.8z" fill="#ffffff"/>
+  <path d="M149.7,217.5l-18.5,6l6.5-42.8z" fill="#ffffff"/>
+  <path d="M125.7,217.5l18.4,6l-30.3,30.9z" fill="#ffffff"/>
+  <path d="M145.1,231.6l-11.4-15.7l-19.9,38.5z" fill="#ffffff"/>
+  <path d="M137.7,213.1v12.8l25.6-12.8z" fill="#cc142b"/>
+  <path d="M142.6,228.2l-7.5-10.4l28.2-4.7z" fill="#cc142b"/>
+  <path d="M137.7,213.1v12.8l-25.6-12.8z" fill="#cc142b"/>
+  <path d="M132.8,228.2l7.5-10.4l-28.2-4.7z" fill="#cc142b"/>
+  <path d="M145.6,218.9l-12.2,3.9l20.1,20.4z" fill="#cc142b"/>
+  <path d="M132.8,228.2l7.5-10.4l13.2,25.4z" fill="#cc142b"/>
+  <path d="M129.8,218.9l12.2,3.9l-4.3-28.3z" fill="#cc142b"/>
+  <path d="M145.6,218.9l-12.2,3.9l4.3-28.3z" fill="#cc142b"/>
+  <path d="M129.8,218.9l12.2,3.9l-20.1,20.4z" fill="#cc142b"/>
+  <path d="M142.6,228.2l-7.5-10.4l-13.2,25.4z" fill="#cc142b"/>
+  <path d="M256,395.6v21.5l43-21.5z" fill="#ffffff"/>
+  <path d="M264.2,420.9l-12.6-17.4l47.4-7.9z" fill="#ffffff"/>
+  <path d="M256,395.6v21.5l-43-21.5z" fill="#ffffff"/>
+  <path d="M247.8,420.9l12.6-17.4l-47.4-7.9z" fill="#ffffff"/>
+  <path d="M269.3,405.3l-20.5,6.6l33.8,34.3z" fill="#ffffff"/>
+  <path d="M247.8,420.9l12.6-17.4l22.2,42.7z" fill="#ffffff"/>
+  <path d="M242.7,405.3l20.5,6.6l-7.2-47.5z" fill="#ffffff"/>
+  <path d="M269.3,405.3l-20.5,6.6l7.2-47.5z" fill="#ffffff"/>
+  <path d="M242.7,405.3l20.5,6.6l-33.8,34.3z" fill="#ffffff"/>
+  <path d="M264.2,420.9l-12.6-17.4l-22.2,42.7z" fill="#ffffff"/>
+  <path d="M256,399.9v14.9l29.9-14.9z" fill="#cc142b"/>
+  <path d="M261.7,417.5l-8.8-12.1l33-5.5z" fill="#cc142b"/>
+  <path d="M256,399.9v14.9l-29.9-14.9z" fill="#cc142b"/>
+  <path d="M250.3,417.5l8.8-12.1l-33-5.5z" fill="#cc142b"/>
+  <path d="M265.2,406.6l-14.2,4.6l23.5,23.8z" fill="#cc142b"/>
+  <path d="M250.3,417.5l8.8-12.1l15.4,29.6z" fill="#cc142b"/>
+  <path d="M246.8,406.6l14.2,4.6l-5-33z" fill="#cc142b"/>
+  <path d="M265.2,406.6l-14.2,4.6l5-33z" fill="#cc142b"/>
+  <path d="M246.8,406.6l14.2,4.6l-23.5,23.8z" fill="#cc142b"/>
+  <path d="M261.7,417.5l-8.8-12.1l-15.4,29.6z" fill="#cc142b"/>
+</svg>

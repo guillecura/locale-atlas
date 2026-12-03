@@ -1,0 +1,39 @@
+# A tag vX.Y.Z stages that version on npm. npm takes it from this workflow alone (trusted publishing: no token kept
+# anywhere, and only `npm stage publish` allowed), with provenance. A staged version isn't public yet: the owner
+# approves it on npmjs.com, or with `npm stage approve <id>` and 2FA. Swift Package Manager and JitPack read the tag
+# themselves, and jsDelivr serves the flags from npm (locale-atlas@<version>/flags/UY.svg) once it is approved.
+#
+# The first version can't come from here: npm needs the package to exist before a trusted publisher can be set for
+# it, and provenance needs the repository to be public. So, once: the repository goes public, a placeholder is
+# published by hand from an empty folder (a package.json with only the name, the version 0.0.0-stage and the
+# description "Temporary package placeholder for staged publishing", and a one-line README, published with
+# `npm publish --access public --tag latest`, as npm 11 wants a tag for a prerelease version; never the first real
+# version, which its tag would then fail to publish again), and the trusted publisher is set on npmjs.com for this
+# file, stage publish only (shortly before the tag: one no publish has used expires). From then on a tag is enough.
+name: Release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: read
+  id-token: write
+concurrency: { group: release }
+jobs:
+  npm:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, registry-url: "https://registry.npmjs.org", cache: npm }
+      - run: npm install -g npm@11.21.3         # it has `npm stage`; pinned, not latest
+      - name: The tag is package.json's version
+        run: test "v$(node -p 'require("./package.json").version')" = "$GITHUB_REF_NAME"
+      - run: npm ci
+      # prepublishOnly checks data/ as a release needs it first (node scripts/data.ts --release: no fixture, sources
+      # for every collection, a flag for every region), then the typecheck, the tests (every copy of the version
+      # agrees, every platform's copy of data/ is current, test/golden.json is what the API answers) and the build.
+      - name: Stage, unless this version is already on npm
+        run: |
+          V=$(node -p 'require("./package.json").version')
+          if npm view "locale-atlas@$V" version >/dev/null 2>&1; then echo "locale-atlas@$V is already on npm"; exit 0; fi
+          npm stage publish --provenance --access public

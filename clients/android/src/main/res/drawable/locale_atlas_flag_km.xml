@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- locale-atlas data/flags/KM.svg, made by scripts/platforms.py: edit the scripts, not this. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <path android:fillColor="#ffc61e" android:pathData="M0,0h853.3v512h-853.3z" />
+    <path android:fillColor="#ffffff" android:pathData="M0,128h853.3v384h-853.3z" />
+    <path android:fillColor="#ce1126" android:pathData="M0,256h853.3v256h-853.3z" />
+    <path android:fillColor="#3a75c4" android:pathData="M0,384h853.3v128h-853.3z" />
+    <path android:fillColor="#3d8e33" android:pathData="M0,512l426.7-256l-426.7-256v512z" />
+    <path android:fillColor="#ffffff" android:pathData="M260.3,256c0,63.6-51.6,115.2-115.2,115.2c-63.7,0-115.2-51.6-115.2-115.2c0-63.6,51.5-115.2,115.2-115.2c63.6,0,115.2,51.6,115.2,115.2z" />
+    <path android:fillColor="#3d8e33" android:pathData="M311.5,256c0,63.6-51.6,115.2-115.2,115.2c-63.7,0-115.2-51.6-115.2-115.2c0-63.6,51.5-115.2,115.2-115.2c63.6,0,115.2,51.6,115.2,115.2z" />
+    <path android:fillColor="#ffffff" android:pathData="M150.4,167h15.5l4.8-14.8l4.8,14.8h15.5l-12.6,9.1l4.8,14.7l-12.5-9.1l-12.6,9.1l4.8-14.7l-12.5-9.1z" />
+    <path android:fillColor="#ffffff" android:pathData="M150.4,221.9h15.5l4.8-14.7l4.8,14.7h15.5l-12.6,9.1l4.8,14.8l-12.5-9.1l-12.6,9.1l4.8-14.8l-12.5-9.1z" />
+    <path android:fillColor="#ffffff" android:pathData="M150.4,276.9h15.5l4.8-14.7l4.8,14.7h15.5l-12.6,9.1l4.8,14.7l-12.5-9.1l-12.6,9.1l4.8-14.7l-12.5-9.1z" />
+    <path android:fillColor="#ffffff" android:pathData="M150.4,331.9h15.5l4.8-14.8l4.8,14.8h15.5l-12.6,9.1l4.8,14.7l-12.5-9.1l-12.6,9.1l4.8-14.7l-12.5-9.1z" />
+</vector>

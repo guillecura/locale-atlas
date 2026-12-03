@@ -1,0 +1,3 @@
+[
+  {"code": "UR", "numeric": null, "minorUnits": 2, "kind": "unit-of-account", "isoEquivalent": null, "name": {"en": "Unidad Reajustable", "es": "Unidad Reajustable"}, "nativeNames": [{"lang": "es", "name": "Unidad Reajustable"}], "symbol": "UR", "narrowSymbol": "UR", "symbolSource": "fixture", "issuer": "Banco Hipotecario del Uruguay.", "countries": ["UY"], "notes": "A fixture's note."}
+]

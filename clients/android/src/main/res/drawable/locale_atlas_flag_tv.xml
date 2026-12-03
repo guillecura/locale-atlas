@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- locale-atlas data/flags/TV.svg, made by scripts/platforms.py: edit the scripts, not this. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <path android:fillColor="#00247d" android:pathData="M-512,0h1024v512h-1024z" />
+    <path android:fillColor="#000000" android:strokeColor="#ffffff" android:strokeWidth="51.2" android:pathData="M-512,0l512,256M-512,256l512-256" />
+    <group>
+        <clip-path android:pathData="M-512,0v128h597.3v128h-85.3zM-512,256v85.3h256v-341.3h256z" />
+        <path android:fillColor="#000000" android:strokeColor="#cf142b" android:strokeWidth="34.13" android:pathData="M-512,0l512,256M-512,256l512-256" />
+    </group>
+    <path android:fillColor="#000000" android:strokeColor="#ffffff" android:strokeWidth="85.33" android:pathData="M-256,0v341.3M-512,128h597.3" />
+    <path android:fillColor="#000000" android:strokeColor="#cf142b" android:strokeWidth="51.2" android:pathData="M-256,0v341.3M-512,128h597.3" />
+    <path android:fillColor="#5b97b1" android:pathData="M-512,256h512v-256h512v512h-1024z" />
+    <path android:fillColor="#ffce00" android:pathData="M38.7,418.9l25.1,77.3l-65.8-47.8h81.3l-65.7,47.8z" />
+    <path android:fillColor="#ffce00" android:pathData="M185.6,395.9l-25.2,77.4l-25.1-77.4l65.8,47.8h-81.3z" />
+    <path android:fillColor="#ffce00" android:pathData="M185.6,291.9l-25.2,77.3l-25.1-77.3l65.8,47.7h-81.3z" />
+    <path android:fillColor="#ffce00" android:pathData="M293.1,369.6l-25.1,77.3l-25.1-77.3l65.7,47.8h-81.3z" />
+    <path android:fillColor="#ffce00" android:pathData="M293.1,143.2l-25.1,77.3l-25.1-77.3l65.7,47.7h-81.3z" />
+    <path android:fillColor="#ffce00" android:pathData="M338.3,290.1l25.1,77.3l-65.7-47.8h81.2l-65.7,47.8z" />
+    <path android:fillColor="#ffce00" android:pathData="M383.5,112.3l-25.2,77.3l-25.1-77.3l65.8,47.7h-81.3z" />
+    <path android:fillColor="#ffce00" android:pathData="M429.1,231.7l25.1,77.3l-65.8-47.8h81.3l-65.7,47.8z" />
+    <path android:fillColor="#ffce00" android:pathData="M429.1,31.9l25.1,77.3l-65.8-47.8h81.3l-65.7,47.8z" />
+</vector>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- South Sudan's flag since 2023, drawn in code from its specification, its square at the hoist: locale-atlas, scripts/flags.py. -->
+  <path d="M0,0h1024v512h-1024z" fill="#ffffff"/>
+  <path d="M0,0h1024v153.6h-1024z"/>
+  <path d="M0,179.2h1024v153.6h-1024z" fill="#e22028"/>
+  <path d="M0,358.4h1024v153.6h-1024z" fill="#00914c"/>
+  <path d="M0,0l443.4,256l-443.4,256z" fill="#00b6f2"/>
+  <path d="M147.8,174.1l18.4,56.6h59.5l-48.1,35l18.4,56.6l-48.2-35l-48.1,35l18.3-56.6l-48.1-35h59.5z" fill="#ffe51a"/>
+</svg>

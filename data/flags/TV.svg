@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- A public domain drawing (svg/TV.svg), its square at the fly: locale-atlas, scripts/flags.py. -->
+  <defs>
+    <clipPath id="flag-tv-c0"><path d="M-512,0v128h597.3v128h-85.3zM-512,256v85.3h256v-341.3h256z"/></clipPath>
+  </defs>
+  <path d="M-512,0h1024v512h-1024z" fill="#00247d"/>
+  <path d="M-512,0l512,256M-512,256l512-256" stroke="#ffffff" stroke-width="51.2"/>
+  <g clip-path="url(#flag-tv-c0)">
+    <path d="M-512,0l512,256M-512,256l512-256" stroke="#cf142b" stroke-width="34.13"/>
+  </g>
+  <path d="M-256,0v341.3M-512,128h597.3" stroke="#ffffff" stroke-width="85.33"/>
+  <path d="M-256,0v341.3M-512,128h597.3" stroke="#cf142b" stroke-width="51.2"/>
+  <path d="M-512,256h512v-256h512v512h-1024z" fill="#5b97b1"/>
+  <path d="M38.7,418.9l25.1,77.3l-65.8-47.8h81.3l-65.7,47.8z" fill="#ffce00"/>
+  <path d="M185.6,395.9l-25.2,77.4l-25.1-77.4l65.8,47.8h-81.3z" fill="#ffce00"/>
+  <path d="M185.6,291.9l-25.2,77.3l-25.1-77.3l65.8,47.7h-81.3z" fill="#ffce00"/>
+  <path d="M293.1,369.6l-25.1,77.3l-25.1-77.3l65.7,47.8h-81.3z" fill="#ffce00"/>
+  <path d="M293.1,143.2l-25.1,77.3l-25.1-77.3l65.7,47.7h-81.3z" fill="#ffce00"/>
+  <path d="M338.3,290.1l25.1,77.3l-65.7-47.8h81.2l-65.7,47.8z" fill="#ffce00"/>
+  <path d="M383.5,112.3l-25.2,77.3l-25.1-77.3l65.8,47.7h-81.3z" fill="#ffce00"/>
+  <path d="M429.1,231.7l25.1,77.3l-65.8-47.8h81.3l-65.7,47.8z" fill="#ffce00"/>
+  <path d="M429.1,31.9l25.1,77.3l-65.8-47.8h81.3l-65.7,47.8z" fill="#ffce00"/>
+</svg>

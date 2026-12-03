@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- A public domain drawing (svg/AU.svg), recoloured (#00008b to #001b69, #ff0000 to #e50027), its square at the hoist: locale-atlas, scripts/flags.py. -->
+  <defs>
+    <clipPath id="flag-au-c0"><path d="M0,0v128h597.3v128h-85.3zM512,0h-256v298.7h-256v-42.7z"/></clipPath>
+  </defs>
+  <path d="M0,0h1024v512h-1024z" fill="#001b69"/>
+  <path d="M0,0l512,256M512,0l-512,256" stroke="#ffffff" stroke-width="51.2"/>
+  <g clip-path="url(#flag-au-c0)">
+    <path d="M0,0l512,256M512,0l-512,256" stroke="#e50027" stroke-width="34.13"/>
+  </g>
+  <path d="M256,0v298.7M0,128h597.3" stroke="#ffffff" stroke-width="85.33"/>
+  <path d="M256,0v298.7M0,128h597.3" stroke="#e50027" stroke-width="51.2"/>
+  <path d="M0,256h512v-256h170.7v341.3h-682.7z" fill="#001b69"/>
+  <path d="M256,307.2l14.8,46l45.2-17.1l-26.7,40.3l41.6,24.7l-48.2,4.2l6.6,47.9l-33.3-35.1l-33.3,35.1l6.6-47.9l-48.2-4.2l41.6-24.7l-26.7-40.3l45.2,17.1z" fill="#ffffff"/>
+</svg>

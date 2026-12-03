@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- locale-atlas data/flags/BH.svg, made by scripts/platforms.py: edit the scripts, not this. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <path android:fillColor="#ffffff" android:pathData="M-170.7,0h853.4v512h-853.4" />
+    <path android:fillColor="#ce1126" android:pathData="M682.7,0h-642.9l130.9,51.2l-130.9,51.2l130.9,51.2l-130.9,51.2l130.9,51.2l-130.9,51.2l130.9,51.2l-130.9,51.2l130.9,51.2l-130.9,51.2h642.9" />
+</vector>

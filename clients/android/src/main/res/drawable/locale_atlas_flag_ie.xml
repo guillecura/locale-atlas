@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- locale-atlas data/flags/IE.svg, made by scripts/platforms.py: edit the scripts, not this. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <path android:fillColor="#009b48" android:pathData="M-256,0h341.3v512h-341.3z" />
+    <path android:fillColor="#ffffff" android:pathData="M85.3,0h341.4v512h-341.4z" />
+    <path android:fillColor="#ff7900" android:pathData="M426.7,0h341.3v512h-341.3z" />
+</vector>

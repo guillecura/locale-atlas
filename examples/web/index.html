@@ -1,0 +1,29 @@
+<!doctype html>
+<!--
+  A country picker in the user's language, for an app that serves every country but those the US sanctions.
+  From the repository's root: npm install (it builds dist/), python3 -m http.server 8000, and open
+  http://localhost:8000/examples/web/. The import map points "locale-atlas" at that build; in an app with a bundler,
+  leave it out and the same imports find the package in node_modules.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Country picker · locale-atlas</title>
+  <script type="importmap">
+    { "imports": { "locale-atlas": "../../dist/index.js", "locale-atlas/flags/": "../../flags/" } }
+  </script>
+  <style>
+    body { font: 16px system-ui, sans-serif; margin: 2rem; }
+    label { display: flex; align-items: center; gap: 0.5rem; }
+    img { border-radius: 50%; }
+  </style>
+</head>
+<body>
+  <label>
+    <img id="flag" alt="" width="24" height="24">
+    <select id="country" autocomplete="country"></select>
+  </label>
+  <script type="module" src="picker.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- locale-atlas data/flags/CH.svg, made by scripts/platforms.py: edit the scripts, not this. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <path android:fillColor="#ff0000" android:pathData="M0,0h512v512h-512z" />
+    <path android:fillColor="#ffffff" android:pathData="M96,208h320v96h-320z" />
+    <path android:fillColor="#ffffff" android:pathData="M208,96h96v320h-96z" />
+</vector>

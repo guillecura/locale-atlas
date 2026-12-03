@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 512 512">
+  <!-- A public domain drawing (svg/PA.svg), recoloured (#005293 to #072357, #d21034 to #da121a), its square centred: locale-atlas, scripts/flags.py. -->
+  <path d="M-128,0h768v512h-768z" fill="#ffffff"/>
+  <path d="M64,64l-19.8,60.9l30.5,9.9z" fill="#072357"/>
+  <path d="M64,64l19.8,60.9l-30.5,9.9z" fill="#072357"/>
+  <path d="M124.9,108.2h-64v32z" fill="#072357"/>
+  <path d="M124.9,108.2l-51.8,37.6l-18.8-25.8z" fill="#072357"/>
+  <path d="M101.6,179.8l-19.8-60.9l-30.4,9.9z" fill="#072357"/>
+  <path d="M101.6,179.8l-51.8-37.6l18.9-25.9z" fill="#072357"/>
+  <path d="M26.4,179.8l51.8-37.6l-18.9-25.9z" fill="#072357"/>
+  <path d="M26.4,179.8l19.8-60.9l30.4,9.9z" fill="#072357"/>
+  <path d="M3.1,108.2l51.8,37.6l18.8-25.8z" fill="#072357"/>
+  <path d="M3.1,108.2h64v32z" fill="#072357"/>
+  <path d="M-128,256h384v256h-384z" fill="#072357"/>
+  <path d="M256,0h384v256h-384z" fill="#da121a"/>
+  <path d="M448,320l-19.8,60.9l30.5,9.9z" fill="#da121a"/>
+  <path d="M448,320l19.8,60.9l-30.5,9.9z" fill="#da121a"/>
+  <path d="M508.9,364.2h-64v32z" fill="#da121a"/>
+  <path d="M508.9,364.2l-51.8,37.6l-18.8-25.8z" fill="#da121a"/>
+  <path d="M485.6,435.8l-19.8-60.9l-30.4,9.9z" fill="#da121a"/>
+  <path d="M485.6,435.8l-51.8-37.6l18.9-25.9z" fill="#da121a"/>
+  <path d="M410.4,435.8l51.8-37.6l-18.9-25.9z" fill="#da121a"/>
+  <path d="M410.4,435.8l19.8-60.9l30.4,9.9z" fill="#da121a"/>
+  <path d="M387.1,364.2l51.8,37.6l18.8-25.8z" fill="#da121a"/>
+  <path d="M387.1,364.2h64v32z" fill="#da121a"/>
+</svg>

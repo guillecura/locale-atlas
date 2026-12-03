@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- locale-atlas data/flags/FM.svg, made by scripts/platforms.py: edit the scripts, not this. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <path android:fillColor="#75b2dd" android:pathData="M-230.4,0h972.8v512h-972.8z" />
+    <path android:fillColor="#ffffff" android:pathData="M256,51.2l-15.8,48.7l24.3,7.9" />
+    <path android:fillColor="#ffffff" android:pathData="M256,51.2l15.8,48.7l-24.3,7.9" />
+    <path android:fillColor="#ffffff" android:pathData="M304.7,86.6h-51.2v25.6" />
+    <path android:fillColor="#ffffff" android:pathData="M304.7,86.6l-41.4,30.1l-15.1-20.7" />
+    <path android:fillColor="#ffffff" android:pathData="M286.1,143.8l-15.8-48.7l-24.4,7.9" />
+    <path android:fillColor="#ffffff" android:pathData="M286.1,143.8l-41.4-30.1l15-20.7" />
+    <path android:fillColor="#ffffff" android:pathData="M225.9,143.8l41.4-30.1l-15-20.7" />
+    <path android:fillColor="#ffffff" android:pathData="M225.9,143.8l15.8-48.7l24.4,7.9" />
+    <path android:fillColor="#ffffff" android:pathData="M207.3,86.6l41.4,30.1l15.1-20.7" />
+    <path android:fillColor="#ffffff" android:pathData="M207.3,86.6h51.2v25.6" />
+    <path android:fillColor="#ffffff" android:pathData="M460.8,256l-48.7-15.8l-7.9,24.3" />
+    <path android:fillColor="#ffffff" android:pathData="M460.8,256l-48.7,15.8l-7.9-24.3" />
+    <path android:fillColor="#ffffff" android:pathData="M425.4,304.7v-51.2h-25.6" />
+    <path android:fillColor="#ffffff" android:pathData="M425.4,304.7l-30.1-41.4l20.7-15.1" />
+    <path android:fillColor="#ffffff" android:pathData="M368.2,286.1l48.7-15.8l-7.9-24.4" />
+    <path android:fillColor="#ffffff" android:pathData="M368.2,286.1l30.1-41.4l20.7,15" />
+    <path android:fillColor="#ffffff" android:pathData="M368.2,225.9l30.1,41.4l20.7-15" />
+    <path android:fillColor="#ffffff" android:pathData="M368.2,225.9l48.7,15.8l-7.9,24.4" />
+    <path android:fillColor="#ffffff" android:pathData="M425.4,207.3l-30.1,41.4l20.7,15.1" />
+    <path android:fillColor="#ffffff" android:pathData="M425.4,207.3v51.2h-25.6" />
+    <path android:fillColor="#ffffff" android:pathData="M256,460.8l15.8-48.7l-24.3-7.9" />
+    <path android:fillColor="#ffffff" android:pathData="M256,460.8l-15.8-48.7l24.3-7.9" />
+    <path android:fillColor="#ffffff" android:pathData="M207.3,425.4h51.2v-25.6" />
+    <path android:fillColor="#ffffff" android:pathData="M207.3,425.4l41.4-30.1l15.1,20.7" />
+    <path android:fillColor="#ffffff" android:pathData="M225.9,368.2l15.8,48.7l24.4-7.9" />
+    <path android:fillColor="#ffffff" android:pathData="M225.9,368.2l41.4,30.1l-15,20.7" />
+    <path android:fillColor="#ffffff" android:pathData="M286.1,368.2l-41.4,30.1l15,20.7" />
+    <path android:fillColor="#ffffff" android:pathData="M286.1,368.2l-15.8,48.7l-24.4-7.9" />
+    <path android:fillColor="#ffffff" android:pathData="M304.7,425.4l-41.4-30.1l-15.1,20.7" />
+    <path android:fillColor="#ffffff" android:pathData="M304.7,425.4h-51.2v-25.6" />
+    <path android:fillColor="#ffffff" android:pathData="M51.2,256l48.7,15.8l7.9-24.3" />
+    <path android:fillColor="#ffffff" android:pathData="M51.2,256l48.7-15.8l7.9,24.3" />
+    <path android:fillColor="#ffffff" android:pathData="M86.6,207.3v51.2h25.6" />
+    <path android:fillColor="#ffffff" android:pathData="M86.6,207.3l30.1,41.4l-20.7,15.1" />
+    <path android:fillColor="#ffffff" android:pathData="M143.8,225.9l-48.7,15.8l7.9,24.4" />
+    <path android:fillColor="#ffffff" android:pathData="M143.8,225.9l-30.1,41.4l-20.7-15" />
+    <path android:fillColor="#ffffff" android:pathData="M143.8,286.1l-30.1-41.4l-20.7,15" />
+    <path android:fillColor="#ffffff" android:pathData="M143.8,286.1l-48.7-15.8l7.9-24.4" />
+    <path android:fillColor="#ffffff" android:pathData="M86.6,304.7l30.1-41.4l-20.7-15.1" />
+    <path android:fillColor="#ffffff" android:pathData="M86.6,304.7v-51.2h25.6" />
+</vector>

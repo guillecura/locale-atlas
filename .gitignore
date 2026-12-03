@@ -1,0 +1,17 @@
+node_modules
+dist
+coverage
+.DS_Store
+__pycache__/
+*.pyc
+.build/
+.swiftpm/
+Package.resolved
+clients/android/.gradle/
+clients/android/build/
+clients/android/.kotlin/
+clients/android/local.properties
+examples/compose/.gradle/
+examples/compose/build/
+examples/compose/.kotlin/
+examples/compose/local.properties

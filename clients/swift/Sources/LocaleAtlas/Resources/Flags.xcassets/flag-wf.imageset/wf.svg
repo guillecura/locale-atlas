@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 512 512">
+  <!-- A public domain drawing (svg/WF.svg), its square at the fly: locale-atlas, scripts/flags.py. -->
+  <path d="M-256,0h768v512h-768z" fill="#ed2939"/>
+  <path d="M-256,204.8h307.2v-204.8" fill="none" stroke="#ffffff" stroke-width="5.12"/>
+  <path d="M281.6,235.5l-61.4-61.4h122.8zM261.1,256l-61.4-61.4v122.8zM281.6,276.5l-61.4,61.4h122.8zM302.1,256l61.4-61.4v122.8z" fill="#ffffff"/>
+</svg>
