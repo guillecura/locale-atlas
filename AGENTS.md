@@ -16,9 +16,9 @@ from it at each release tag: keep it true whenever code or data changes.
   `test/golden.json`, the answers Swift and Kotlin must give too. `npm run data` runs both.
 - `scripts/flags.py`: the pinned flag drawings' checkout (README, Develop) → `data/flags/`, cropping each flag (`CROP`)
   and, where a drawing is not the flag in force, drawing it from its law (`DRAWN`) or setting its law's colours
-  (`RECOLOUR`), with Martinique as France's tricolour (`FLOWN`), and writing each a fifth smaller without moving a
-  point; `scripts/platforms.py`: `data/flags/` → `flags/`, the asset catalog, the drawables and the Kotlin flag map.
-  Python's standard library, run with `python3 -I`.
+  (`RECOLOUR`), with Martinique as France's tricolour (`FLOWN`), and writing them, all together, a fifth smaller than
+  1.0.0 without moving a point; `scripts/platforms.py`: `data/flags/` → `flags/`, the asset catalog, the drawables and
+  the Kotlin flag map. Python's standard library, run with `python3 -I`.
 - `src/`: the JavaScript API, one entry point per part; `src/data/` and `src/names/` are generated. `src/named.ts`
   (`locale-atlas/named`): a country by its name, by the key `src/name-key.ts` makes, which `scripts/data.ts` builds
   the index with, and Swift's and Kotlin's `nameKey` repeat step by step. `src/cli.ts`,
