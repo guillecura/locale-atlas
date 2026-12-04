@@ -4,5 +4,5 @@
 public enum LocaleAtlas {
     /// The package's version, package.json's: scripts/version.ts writes it here on each release (`npm version`), and
     /// `npm test` fails when it disagrees. Never edit it by hand.
-    public static let version = "1.0.0"
+    public static let version = "1.1.0"
 }

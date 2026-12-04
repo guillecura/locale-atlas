@@ -1,6 +1,6 @@
 {
   "name": "locale-atlas",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Locale data by country and currency, for the web, Swift, Android and AI agents: countries (ISO 3166-1, emoji, languages, currencies, calling codes, time zones), currencies (ISO 4217 and the market's, three symbols each), names in ten languages, collections of countries (regions, blocs, sanctions) and square, circle-ready flags. Zero dependencies.",
   "keywords": [
     "android",

@@ -38,7 +38,7 @@ supported({ include: ["latin-america"], exclude: ["sanctions-us-comprehensive"] 
 ```
 
 ```html
-<img src="https://cdn.jsdelivr.net/npm/locale-atlas@1.0.0/flags/UY.svg" alt="" width="32" height="32" style="border-radius: 50%">
+<img src="https://cdn.jsdelivr.net/npm/locale-atlas@1.1.0/flags/UY.svg" alt="" width="32" height="32" style="border-radius: 50%">
 ```
 
 No keys and no accounts. Only facts go in, each checked against the sources cited for it, and the flags' public domain (or copyright-exempt) drawings; no text or table is copied ([Credits](#credits)). The package is MIT.
@@ -84,7 +84,7 @@ This package is one list for all of them. What it does, and why:
 npm install locale-atlas
 ```
 
-Plain ESM: Node 22.13+, Deno (`npm:locale-atlas`), Bun, Workers and any bundler. With no install, jsDelivr serves the package as npm has it: each flag at `https://cdn.jsdelivr.net/npm/locale-atlas@1.0.0/flags/UY.svg`, the flag functions at `…/locale-atlas@1.0.0/dist/flags.js` (about 4 kB gzipped, no table), Spanish names at `…/locale-atlas@1.0.0/dist/names/es.js` (about 7 kB), and the whole module at `…/locale-atlas@1.0.0/dist/index.js`, which brings every table, the collections' with their notes and sources (about 95 kB gzipped, as jsDelivr serves the files, unminified): a page that shows only flags, or only names, imports their module rather than this one. Pin the version, as these do: a new release may redraw a flag or rename a country, and a floating URL would change it under a published page.
+Plain ESM: Node 22.13+, Deno (`npm:locale-atlas`), Bun, Workers and any bundler. With no install, jsDelivr serves the package as npm has it: each flag at `https://cdn.jsdelivr.net/npm/locale-atlas@1.1.0/flags/UY.svg`, the flag functions at `…/locale-atlas@1.1.0/dist/flags.js` (about 4 kB gzipped, no table), Spanish names at `…/locale-atlas@1.1.0/dist/names/es.js` (about 7 kB), and the whole module at `…/locale-atlas@1.1.0/dist/index.js`, which brings every table, the collections' with their notes and sources (about 95 kB gzipped, as jsDelivr serves the files, unminified): a page that shows only flags, or only names, imports their module rather than this one. Pin the version, as these do: a new release may redraw a flag or rename a country, and a floating URL would change it under a published page.
 
 ```ts
 import { collection, collections, COLLECTIONS_AS_OF, countries, country, currencies, currency, supported, TZDB_VERSION } from "locale-atlas";
@@ -170,7 +170,7 @@ A whole picker, the countries an app serves by name in the user's language, each
 In Xcode, **File › Add Package Dependencies…** with `https://github.com/guillecura/locale-atlas`; or in `Package.swift`:
 
 ```swift
-.package(url: "https://github.com/guillecura/locale-atlas", from: "1.0.0")
+.package(url: "https://github.com/guillecura/locale-atlas", from: "1.1.0")
 // and in the target's dependencies:
 .product(name: "LocaleAtlas", package: "locale-atlas")
 ```
@@ -233,7 +233,7 @@ The same picker in SwiftUI: [`examples/swiftui`](examples/swiftui) (`swift run` 
 dependencyResolutionManagement { repositories { google(); mavenCentral(); maven("https://jitpack.io") } }
 
 // the app's build.gradle.kts
-dependencies { implementation("com.github.guillecura:locale-atlas:v1.0.0") }
+dependencies { implementation("com.github.guillecura:locale-atlas:v1.1.0") }
 ```
 
 An AAR of vector drawables, the data as JSON and one Kotlin object, built by JitPack from this repository's tag; nothing else comes with it. `minSdk` 24 (some flags draw gradients) and Kotlin 2.1 or later. The drawables are prefixed `locale_atlas_`, so they never meet an app's own; the data needs no `Context`. The library runs in an app's local JVM unit tests too, with no extra dependency.

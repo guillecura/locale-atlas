@@ -5,4 +5,4 @@
  * Written by `scripts/version.ts`, which `npm version` runs, together with the Swift and Android copies and the
  * README's install lines; `npm test` fails when any of them disagrees with package.json.
  */
-export const VERSION = "1.0.0";
+export const VERSION = "1.1.0";

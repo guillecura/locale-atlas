@@ -1,6 +1,6 @@
 // swift-tools-version: 5.9
 // The Swift side of locale-atlas (clients/swift): add this repository in Xcode or as
-// .package(url: "https://github.com/guillecura/locale-atlas", from: "1.0.0").
+// .package(url: "https://github.com/guillecura/locale-atlas", from: "1.1.0").
 import PackageDescription
 
 let package = Package(
