@@ -1,16 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 512 512">
-  <!-- A public domain drawing (svg/ZA.svg), its square at the hoist: locale-atlas, scripts/flags.py. -->
-  <defs>
-    <clipPath id="flag-za-c0"><path d="M0,0h768v512h-768z"/></clipPath>
-    <clipPath id="flag-za-c1"><path d="M0,0l384,256l-384,256z"/></clipPath>
-  </defs>
-  <g clip-path="url(#flag-za-c0)">
-    <path d="M0,0v512h768v-512z" fill="#002395"/>
-    <path d="M0,0v256h768v-256z" fill="#de3831"/>
-    <path d="M0,0l384,256l-384,256M384,256h384" stroke="#ffffff" stroke-width="170.67"/>
-    <g clip-path="url(#flag-za-c1)">
-      <path d="M0,0l384,256l-384,256" stroke="#ffb612" stroke-width="170.67"/>
-    </g>
-    <path d="M0,0l384,256l-384,256M384,256h384" fill="none" stroke="#007a4d" stroke-width="102.4"/>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 512 512"><defs><clipPath id="flag-za-c0"><path d="M0,0h768v512h-768z"/></clipPath><clipPath id="flag-za-c1"><path d="M0,0l384,256-384,256z"/></clipPath></defs><g clip-path="url(#flag-za-c0)"><path d="M0,0v512h768v-512z" fill="#002395"/><path d="M0,0v256h768v-256z" fill="#de3831"/><path d="M0,0l384,256-384,256M384,256h384" stroke="#fff" stroke-width="170.67"/><g clip-path="url(#flag-za-c1)"><path d="M0,0l384,256-384,256" stroke="#ffb612" stroke-width="170.67"/></g><path d="M0,0l384,256-384,256M384,256h384" fill="none" stroke="#007a4d" stroke-width="102.4"/></g></svg>

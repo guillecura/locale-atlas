@@ -1,16 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
-  <!-- A public domain drawing (svg/CL.svg), its square at the hoist: locale-atlas, scripts/flags.py. -->
-  <path d="M768,512h-768v-512h768z" fill="#d52b1e"/>
-  <path d="M256,256h512v-256h-768z" fill="#ffffff"/>
-  <path d="M256,256h-256v-256h256z" fill="#0039a6"/>
-  <path d="M128,64l-19.8,60.9l30.5,9.9z" fill="#ffffff"/>
-  <path d="M128,64l19.8,60.9l-30.5,9.9z" fill="#ffffff"/>
-  <path d="M188.9,108.2h-64v32z" fill="#ffffff"/>
-  <path d="M188.9,108.2l-51.8,37.6l-18.8-25.8z" fill="#ffffff"/>
-  <path d="M67.1,108.2l51.8,37.6l18.8-25.8z" fill="#ffffff"/>
-  <path d="M67.1,108.2h64v32z" fill="#ffffff"/>
-  <path d="M165.6,179.8l-19.8-60.9l-30.4,9.9z" fill="#ffffff"/>
-  <path d="M165.6,179.8l-51.8-37.6l18.9-25.9z" fill="#ffffff"/>
-  <path d="M90.4,179.8l51.8-37.6l-18.9-25.9z" fill="#ffffff"/>
-  <path d="M90.4,179.8l19.8-60.9l30.4,9.9z" fill="#ffffff"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512"><path d="M768,512h-768v-512h768z" fill="#d52b1e"/><path d="M256,256h512v-256h-768z" fill="#fff"/><path d="M256,256h-256v-256h256z" fill="#0039a6"/><g fill="#fff"><path d="M128,64l-19.8,60.9,30.5,9.9z"/><path d="M128,64l19.8,60.9-30.5,9.9z"/><path d="M188.9,108.2h-64v32z"/><path d="M188.9,108.2l-51.8,37.6-18.8-25.8z"/><path d="M67.1,108.2l51.8,37.6,18.8-25.8z"/><path d="M67.1,108.2h64v32z"/><path d="M165.6,179.8l-19.8-60.9-30.4,9.9z"/><path d="M165.6,179.8l-51.8-37.6,18.9-25.9z"/><path d="M90.4,179.8l51.8-37.6-18.9-25.9z"/><path d="M90.4,179.8l19.8-60.9,30.4,9.9z"/></g></svg>

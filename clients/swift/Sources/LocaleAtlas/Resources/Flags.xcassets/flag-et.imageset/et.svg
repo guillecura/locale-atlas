@@ -1,17 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 512 512">
-  <!-- A public domain drawing (svg/ET.svg), its square centred: locale-atlas, scripts/flags.py. -->
-  <path d="M-256,0h1024v512h-1024z" fill="#da121a"/>
-  <path d="M-256,0h1024v341.3h-1024z" fill="#fcdd09"/>
-  <path d="M-256,0h1024v170.7h-1024z" fill="#078930"/>
-  <path d="M426.7,256c0,94.3-76.4,170.7-170.7,170.7c-94.3,0-170.7-76.4-170.7-170.7c0-94.3,76.4-170.7,170.7-170.7c94.3,0,170.7,76.4,170.7,170.7z" fill="#0f47af"/>
-  <path d="M256,119.5l-6,18.4l24.7,75.9h-32.9l-3.7,11.4h105.5l15.6-11.4h-72.5z" fill="#fcdd09"/>
-  <path d="M292.8,205.4l43.5-59.9" stroke="#fcdd09" stroke-width="5.69"/>
-  <path d="M385.9,213.8h-19.4l-64.6,46.9l-10.2-31.2h-11.9l32.6,100.3l15.6,11.3l-22.4-69z" fill="#fcdd09"/>
-  <path d="M315.5,275.3l70.4,22.9" stroke="#fcdd09" stroke-width="5.69"/>
-  <path d="M336.3,366.5l-6-18.5l-64.6-46.9l26.6-19.3l-3.7-11.4l-85.3,62l-6,18.4l58.7-42.6z" fill="#fcdd09"/>
-  <path d="M256,318.6v73.9" stroke="#fcdd09" stroke-width="5.69"/>
-  <path d="M175.7,366.5l15.7-11.4l24.7-76l26.6,19.4l9.7-7l-85.4-62h-19.3l58.7,42.6z" fill="#fcdd09"/>
-  <path d="M196.5,275.3l-70.4,22.9" stroke="#fcdd09" stroke-width="5.69"/>
-  <path d="M126.1,213.8l15.7,11.4h79.8l-10.1,31.3l9.7,7l32.6-100.3l-6-18.4l-22.5,69z" fill="#fcdd09"/>
-  <path d="M219.2,205.4l-43.5-59.9" stroke="#fcdd09" stroke-width="5.69"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 512 512"><path d="M-256,0h1024v512h-1024z" fill="#da121a"/><path d="M-256,0h1024v341.3h-1024z" fill="#fcdd09"/><path d="M-256,0h1024v170.7h-1024z" fill="#078930"/><path d="M426.7,256c0,94.3-76.4,170.7-170.7,170.7-94.3,0-170.7-76.4-170.7-170.7,0-94.3,76.4-170.7,170.7-170.7,94.3,0,170.7,76.4,170.7,170.7z" fill="#0f47af"/><path d="M256,119.5l-6,18.4,24.7,75.9h-32.9l-3.7,11.4h105.5l15.6-11.4h-72.5z" fill="#fcdd09"/><path d="M292.8,205.4l43.5-59.9" stroke="#fcdd09" stroke-width="5.69"/><path d="M385.9,213.8h-19.4l-64.6,46.9-10.2-31.2h-11.9l32.6,100.3,15.6,11.3-22.4-69z" fill="#fcdd09"/><path d="M315.5,275.3l70.4,22.9" stroke="#fcdd09" stroke-width="5.69"/><path d="M336.3,366.5l-6-18.5-64.6-46.9,26.6-19.3-3.7-11.4-85.3,62-6,18.4,58.7-42.6z" fill="#fcdd09"/><path d="M256,318.6v73.9" stroke="#fcdd09" stroke-width="5.69"/><path d="M175.7,366.5l15.7-11.4,24.7-76,26.6,19.4,9.7-7-85.4-62h-19.3l58.7,42.6z" fill="#fcdd09"/><path d="M196.5,275.3l-70.4,22.9" stroke="#fcdd09" stroke-width="5.69"/><path d="M126.1,213.8l15.7,11.4h79.8l-10.1,31.3,9.7,7,32.6-100.3-6-18.4-22.5,69z" fill="#fcdd09"/><path d="M219.2,205.4l-43.5-59.9" stroke="#fcdd09" stroke-width="5.69"/></svg>

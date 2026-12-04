@@ -1,12 +1,1 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- locale-atlas data/flags/NE.svg, made by scripts/platforms.py: edit the scripts, not this. -->
-<vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="48dp"
-    android:height="48dp"
-    android:viewportWidth="512"
-    android:viewportHeight="512">
-    <path android:fillColor="#0db02b" android:pathData="M-42.7,0h597.4v512h-597.4z" />
-    <path android:fillColor="#ffffff" android:pathData="M-42.7,0h597.4v341.3h-597.4z" />
-    <path android:fillColor="#e05206" android:pathData="M-42.7,0h597.4v170.7h-597.4z" />
-    <path android:fillColor="#e05206" android:pathData="M328.5,256c0,40.1-32.4,72.5-72.5,72.5c-40.1,0-72.5-32.4-72.5-72.5c0-40.1,32.4-72.5,72.5-72.5c40.1,0,72.5,32.4,72.5,72.5z" />
-</vector>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="48dp" android:height="48dp" android:viewportWidth="512" android:viewportHeight="512"><path android:fillColor="#0db02b" android:pathData="M-42.7,0h597.4v512h-597.4z"/><path android:fillColor="#fff" android:pathData="M-42.7,0h597.4v341.3h-597.4z"/><path android:fillColor="#e05206" android:pathData="M-42.7,0h597.4v170.7h-597.4z"/><path android:fillColor="#e05206" android:pathData="M328.5,256c0,40.1-32.4,72.5-72.5,72.5-40.1,0-72.5-32.4-72.5-72.5,0-40.1,32.4-72.5,72.5-72.5,40.1,0,72.5,32.4,72.5,72.5z"/></vector>

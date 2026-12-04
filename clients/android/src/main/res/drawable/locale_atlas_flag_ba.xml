@@ -1,18 +1,1 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- locale-atlas data/flags/BA.svg, made by scripts/platforms.py: edit the scripts, not this. -->
-<vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="48dp"
-    android:height="48dp"
-    android:viewportWidth="512"
-    android:viewportHeight="512">
-    <path android:fillColor="#002395" android:pathData="M-256,0h1024v512h-1024z" />
-    <path android:fillColor="#fecb00" android:pathData="M15.4,0h512v512z" />
-    <path android:fillColor="#ffffff" android:pathData="M-41.4,97.6l28.6-88l28.6,88l-74.9-54.4h92.6z" />
-    <path android:fillColor="#ffffff" android:pathData="M22.6,161.6l28.6-88l28.6,88l-74.9-54.4h92.6z" />
-    <path android:fillColor="#ffffff" android:pathData="M86.6,225.6l28.6-88l28.6,88l-74.9-54.4h92.6z" />
-    <path android:fillColor="#ffffff" android:pathData="M150.6,289.6l28.6-88l28.6,88l-74.9-54.4h92.6z" />
-    <path android:fillColor="#ffffff" android:pathData="M214.6,353.6l28.6-88l28.6,88l-74.9-54.4h92.6z" />
-    <path android:fillColor="#ffffff" android:pathData="M278.6,417.6l28.6-88l28.6,88l-74.9-54.4h92.6z" />
-    <path android:fillColor="#ffffff" android:pathData="M342.6,481.6l28.6-88l28.6,88l-74.9-54.4h92.6z" />
-    <path android:fillColor="#ffffff" android:pathData="M406.6,545.6l28.6-88l28.6,88l-74.9-54.4h92.6z" />
-</vector>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="48dp" android:height="48dp" android:viewportWidth="512" android:viewportHeight="512"><path android:fillColor="#002395" android:pathData="M-256,0h1024v512h-1024z"/><path android:fillColor="#fecb00" android:pathData="M15.4,0h512v512z"/><path android:fillColor="#fff" android:pathData="M-41.4,97.6l28.6-88,28.6,88-74.9-54.4h92.6z"/><path android:fillColor="#fff" android:pathData="M22.6,161.6l28.6-88,28.6,88-74.9-54.4h92.6z"/><path android:fillColor="#fff" android:pathData="M86.6,225.6l28.6-88,28.6,88-74.9-54.4h92.6z"/><path android:fillColor="#fff" android:pathData="M150.6,289.6l28.6-88,28.6,88-74.9-54.4h92.6z"/><path android:fillColor="#fff" android:pathData="M214.6,353.6l28.6-88,28.6,88-74.9-54.4h92.6z"/><path android:fillColor="#fff" android:pathData="M278.6,417.6l28.6-88,28.6,88-74.9-54.4h92.6z"/><path android:fillColor="#fff" android:pathData="M342.6,481.6l28.6-88,28.6,88-74.9-54.4h92.6z"/><path android:fillColor="#fff" android:pathData="M406.6,545.6l28.6-88,28.6,88-74.9-54.4h92.6z"/></vector>

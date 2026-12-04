@@ -1,10 +1,1 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- locale-atlas data/flags/GR.svg, made by scripts/platforms.py: edit the scripts, not this. -->
-<vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="48dp"
-    android:height="48dp"
-    android:viewportWidth="512"
-    android:viewportHeight="512">
-    <path android:fillColor="#0d5eaf" android:pathData="M0,0h768v512h-768z" />
-    <path android:strokeColor="#ffffff" android:strokeWidth="56.89" android:pathData="M142.2,0v312.9M0,142.2h284.4M284.4,85.3h483.6M284.4,199.1h483.6M0,312.9h768M0,426.7h768" />
-</vector>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="48dp" android:height="48dp" android:viewportWidth="512" android:viewportHeight="512"><path android:fillColor="#0d5eaf" android:pathData="M0,0h768v512h-768z"/><path android:strokeColor="#fff" android:strokeWidth="56.89" android:pathData="M142.2,0v312.9M0,142.2h284.4M284.4,85.3h483.6M284.4,199.1h483.6M0,312.9h768M0,426.7h768"/></vector>

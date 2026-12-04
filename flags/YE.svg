@@ -1,6 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
-  <!-- A public domain drawing (svg/YE.svg), its square centred: locale-atlas, scripts/flags.py. -->
-  <path d="M-128,0h768v512h-768z" fill="#ffffff"/>
-  <path d="M-128,0h768v170.7h-768z" fill="#ce1126"/>
-  <path d="M-128,341.3h768v170.7h-768z"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512"><path d="M-128,0h768v512h-768z" fill="#fff"/><path d="M-128,0h768v170.7h-768z" fill="#ce1126"/><path d="M-128,341.3h768v170.7h-768z"/></svg>

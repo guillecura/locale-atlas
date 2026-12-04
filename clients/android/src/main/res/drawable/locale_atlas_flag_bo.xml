@@ -1,11 +1,1 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- locale-atlas data/flags/BO.svg, made by scripts/platforms.py: edit the scripts, not this. -->
-<vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="48dp"
-    android:height="48dp"
-    android:viewportWidth="512"
-    android:viewportHeight="512">
-    <path android:fillColor="#007934" android:pathData="M-119.5,0h751v512h-751z" />
-    <path android:fillColor="#f9e300" android:pathData="M-119.5,0h751v341.3h-751z" />
-    <path android:fillColor="#d52b1e" android:pathData="M-119.5,0h751v170.7h-751z" />
-</vector>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="48dp" android:height="48dp" android:viewportWidth="512" android:viewportHeight="512"><path android:fillColor="#007934" android:pathData="M-119.5,0h751v512h-751z"/><path android:fillColor="#f9e300" android:pathData="M-119.5,0h751v341.3h-751z"/><path android:fillColor="#d52b1e" android:pathData="M-119.5,0h751v170.7h-751z"/></vector>

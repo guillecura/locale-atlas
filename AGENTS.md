@@ -14,8 +14,9 @@ from it at each release tag: keep it true whenever code or data changes.
   `test/golden.json`, the answers Swift and Kotlin must give too. `npm run data` runs both.
 - `scripts/flags.py`: the pinned flag drawings' checkout (README, Develop) → `data/flags/`, cropping each flag (`CROP`)
   and, where a drawing is not the flag in force, drawing it from its law (`DRAWN`) or setting its law's colours
-  (`RECOLOUR`), with Martinique as France's tricolour (`FLOWN`); `scripts/platforms.py`: `data/flags/` → `flags/`, the asset catalog,
-  the drawables and the Kotlin flag map. Python's standard library, run with `python3 -I`.
+  (`RECOLOUR`), with Martinique as France's tricolour (`FLOWN`), and writing each as small as it can be without moving a
+  point; `scripts/platforms.py`: `data/flags/` → `flags/`, the asset catalog, the drawables and the Kotlin flag map.
+  Python's standard library, run with `python3 -I`.
 - `src/`: the JavaScript API, one entry point per part; `src/data/` and `src/names/` are generated. `src/cli.ts`,
   `skill.ts`: `npx locale-atlas skill`. `clients/swift` (`Package.swift` at the root), `clients/android`
   (`jitpack.yml` at the root): the apps'.
@@ -35,6 +36,12 @@ from it at each release tag: keep it true whenever code or data changes.
   computed goes into `src/`, the Swift module and the Kotlin library together; `test/golden.json` catches the one left
   behind. A flag is drawn once, in `scripts/flags.py`, as a whole square; a crop that moves is checked in a circle
   (every ensign whose mark, its arms, stars or emblem, a centred square cuts at the circle's edge goes to the fly).
+  How a flag is written (`path_data`, `units` and `styled` in `scripts/flags.py`; `catalog` and `drawable` in
+  `scripts/platforms.py`) never changes a number or what any platform draws: `scripts/flags.py` reads each path back
+  and checks each path's style after grouping, and a change there, or a new kind of style on a group, is checked by
+  rendering every flag before and after in a browser, with CoreSVG and as a drawable (read by Android's path rules,
+  and by the Android tools' own renderer, which needs whitespace before a gradient), at several sizes, comparing every
+  pixel.
 - The version lives in several files; `npm version` writes them all (`scripts/version.ts`) and `npm test` fails when
   one disagrees. Never edit a copy by hand.
 - Public texts name only "Whitebear Studio SAS, Montevideo, Uruguay".

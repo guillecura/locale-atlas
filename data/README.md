@@ -100,9 +100,9 @@ import. A file with `"fixture": true` is a stand-in (test/fixtures), and a relea
 ## flags.json, flags/
 
 Made by `scripts/flags.py` from the drawings at the commit it pins (the README's Develop and Credits): the 512 × 512
-SVGs, and per region its `source` (the drawing's `svg/<CC>.svg`, another region's where it flies that one's flag,
-`svg/FR.svg` for MQ, or `scripts/flags.py <drawing>()` for a flag drawn from its law where the drawing is out of
-date), its `crop` (`center`, `hoist`, `fly`) and `notes` (exempt from copyright, drawn, recoloured, a background
-added, text left out, the owner's decision where a flag's currency is questioned, and a flag kept where another also
-stands for the place or the choice is disputed: EH, GF, GP, NC, YT). Every region a flag is drawn for
-is a key of countries.json.
+SVGs, each one line with no comment (where it comes from is this file's), and per region its `source` (the drawing's
+`svg/<CC>.svg`, another region's where it flies that one's flag, `svg/FR.svg` for MQ, or `scripts/flags.py
+<drawing>()` for a flag drawn from its law where the drawing is out of date), its `crop` (`center`, `hoist`, `fly`)
+and `notes` (exempt from copyright, drawn, recoloured, a background added, text left out, the owner's decision where a
+flag's currency is questioned, and a flag kept where another also stands for the place or the choice is disputed: EH,
+GF, GP, NC, YT). Every region a flag is drawn for is a key of countries.json.

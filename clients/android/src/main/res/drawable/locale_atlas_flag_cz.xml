@@ -1,11 +1,1 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- locale-atlas data/flags/CZ.svg, made by scripts/platforms.py: edit the scripts, not this. -->
-<vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="48dp"
-    android:height="48dp"
-    android:viewportWidth="512"
-    android:viewportHeight="512">
-    <path android:fillColor="#d7141a" android:pathData="M0,0h768v512h-768z" />
-    <path android:fillColor="#ffffff" android:pathData="M0,0h768v256h-768z" />
-    <path android:fillColor="#11457e" android:pathData="M384,256l-384-256v512z" />
-</vector>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="48dp" android:height="48dp" android:viewportWidth="512" android:viewportHeight="512"><path android:fillColor="#d7141a" android:pathData="M0,0h768v512h-768z"/><path android:fillColor="#fff" android:pathData="M0,0h768v256h-768z"/><path android:fillColor="#11457e" android:pathData="M384,256l-384-256v512z"/></vector>

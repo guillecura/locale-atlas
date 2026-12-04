@@ -30,7 +30,10 @@ paths, fills, strokes, clip paths and gradients, which a browser, CoreSVG and An
 gradient on a hairline stroke, which they don't, is drawn in its mean colour). Anything else a flag would need (images,
 masks, patterns, filters, dashes, text other than TEXT's) stops the script. Shapes wholly outside the square are
 dropped: the whole square is kept, not only what the inscribed circle shows. Ids are prefixed with the flag's code
-(flag-uy-c0), so several flags can sit inline in one page.
+(flag-uy-c0), so several flags can sit inline in one page. Each file is written as small as it can be without moving a
+point (path_data, styled): one line, no comment, the shortest path syntax with every number as it is, and consecutive
+paths' common style on a group; each path is read back, and its style checked after grouping, before it is written
+(written, as_drawn).
 
 data/flags.json says, per region: its code, its source (the checkout's file, or this script), the crop, and notes
 (exempt from copyright rather than public domain, per COPYING; drawn here; recoloured; a background added; text left
@@ -1090,42 +1093,78 @@ def num(x, places=2):
     return "0" if s in ("", "-0", "-") else s
 
 
-def join(values, places):
-    out = ""
-    for v in values:
-        s = num(v, places)
-        out += s if not out or s.startswith("-") else "," + s
-    return out
+# The files are written as small as they can be without moving a point: every coordinate is the same number, in the same
+# digits, read by the same command, from the same point as it always was, so every renderer builds each path bit for bit
+# as before. Nothing is clipped or left out of a path, not even what lies outside the square: a path's bounds decide how
+# a renderer rasterizes it (a rectangle cut to the square's edge changed its stripes' antialiasing in a browser).
 
 
-def path_data(path, places=1):
-    """Relative commands to a tenth of the 512 square (a hundredth of a point where the app draws flags largest), each
-    from the rounded point before it so no error builds up."""
-    out = []
-    cx = cy = sx = sy = 0.0
+def tenths(v):
+    """A coordinate to a tenth of the square (a hundredth of a point where an app draws flags largest), in tenths."""
+    return int(round(round(v, 1) * 10))
+
+
+def decimal(t):
+    """A number of tenths in its shortest decimal: 1034 is 103.4, 5 is .5, -5 is -.5, 20 is 2."""
+    whole, tenth = divmod(abs(t), 10)
+    digits = str(whole) if not tenth else (str(whole) if whole else "") + "." + str(tenth)
+    return "-" + digits if t < 0 else digits
+
+
+def path_data(path):
+    """The path as SVG path data: relative commands to a tenth, each from the rounded point before it (so no error
+    builds up), each subpath from an absolute M, a line along an axis as h or v. As short as the grammar allows without
+    changing a number: a command repeated is written once, and numbers are joined with no separator where a minus sign
+    or a second dot starts the next (1.5.5 is 1.5 and .5)."""
+    out, last, prev = [], None, ""
+    cx = cy = sx = sy = 0
     for seg in path:
+        pts = tuple(tenths(v) for v in seg[1:])
         if seg[0] == "Z":
-            out.append("z")
+            command, values = "z", ()
             cx, cy = sx, sy
-            continue
-        pts = [round(v, places) for v in seg[1:]]
-        if seg[0] == "M":
-            out.append("M" + join(pts, places))
+        elif seg[0] == "M":
+            command, values = "M", pts
             cx, cy = sx, sy = pts
-            continue
-        rel = [pts[i] - (cx if i % 2 == 0 else cy) for i in range(len(pts))]
-        if seg[0] == "L" and round(rel[1], places) == 0:
-            out.append("h" + join(rel[:1], places))
-        elif seg[0] == "L" and round(rel[0], places) == 0:
-            out.append("v" + join(rel[1:], places))
         else:
-            out.append(seg[0].lower() + join(rel, places))
-        cx, cy = pts[-2], pts[-1]
+            rel = tuple(p - (cx if i % 2 == 0 else cy) for i, p in enumerate(pts))
+            if seg[0] == "L" and rel[1] == 0:
+                command, values = "h", rel[:1]
+            elif seg[0] == "L" and rel[0] == 0:
+                command, values = "v", rel[1:]
+            else:
+                command, values = seg[0].lower(), rel
+            cx, cy = pts[-2], pts[-1]
+        if command != last or command not in "lhvcq":
+            out.append(command)
+            prev = ""
+        for v in values:
+            s = decimal(v)
+            if prev and not s.startswith("-") and not (s.startswith(".") and "." in prev):
+                out.append(",")
+            out.append(s)
+            prev = s
+        last = command
     return "".join(out)
+
+
+def written(path):
+    """path_data(path), read back before it is used: the same commands from the same points, every number the same
+    tenths, or the script stops (a number, a separator or a repeated command written wrong would draw another shape)."""
+    d = path_data(path)
+    if [(s[0], *map(tenths, s[1:])) for s in parse_path(d)] != [(s[0], *map(tenths, s[1:])) for s in path]:
+        raise Unsupported(f"path data that doesn't read back as its path: {d[:40]}")
+    return d
 
 
 def hex_color(rgb):
     return "#%02x%02x%02x" % rgb
+
+
+def short_color(rgb):
+    """#rrggbb, or #rgb where each pair is one digit twice."""
+    h = hex_color(rgb)
+    return "#" + h[1::2] if h[1] == h[2] and h[3] == h[4] and h[5] == h[6] else h
 
 
 def in_circle(box):
@@ -1141,33 +1180,37 @@ def in_square(box):
     return box is not None and box[2] >= 0 and box[3] >= 0 and box[0] <= SIZE and box[1] <= SIZE
 
 
-def svg(flag, code, mode, exempt=False, keep=in_square):
-    """The flag's square as SVG: plain paths, clip paths and gradients, those that reach into it (keep)."""
-    defs, body, open_clips, clip_ids = [], [], [], set()
+def svg(flag, code, keep=in_square):
+    """The flag's square as SVG: plain paths, clip paths and gradients, those that reach into it (keep), in one line
+    with no comment (data/flags.json says where each flag comes from and its crop). Consecutive paths' common style is
+    a group's (styled), and each path still has exactly the style it had."""
+    defs, clip_ids = [], set()
+    root = []
+    open_clips = [(None, root)]  # the clips over the paths written last, outermost first, with their groups' children
     gradients = 0
     prefix = f"flag-{code.lower()}-"
     for op in flag.ops:
         if not keep(op.box()):
             continue
-        while open_clips and tuple(open_clips) != op.clips[:len(open_clips)]:
-            body.append("  " * len(open_clips) + "</g>")
+        while len(open_clips) > 1 and tuple(c for c, _ in open_clips[1:]) != op.clips[:len(open_clips) - 1]:
             open_clips.pop()
-        for c in op.clips[len(open_clips):]:
+        for c in op.clips[len(open_clips) - 1:]:
             if c.n not in clip_ids:
                 clip_ids.add(c.n)
-                defs.append(f'<clipPath id="{prefix}c{c.n}"><path d="{path_data(c.path)}"/></clipPath>')
-            body.append("  " * (len(open_clips) + 1) + f'<g clip-path="url(#{prefix}c{c.n})">')
-            open_clips.append(c)
-        attrs = [f'd="{path_data(op.path)}"']
+                defs.append(f'<clipPath id="{prefix}c{c.n}"><path d="{written(c.path)}"/></clipPath>')
+            children = []
+            open_clips[-1][1].append(("g", ((("clip-path", f"url(#{prefix}c{c.n})"),),), children))
+            open_clips.append((c, children))
+        attrs = []
         if op.fill is None:
-            attrs.append('fill="none"')
+            attrs.append(("fill", "none"))
         elif op.fill[0] == "color":
             if op.fill[1] != (0, 0, 0):
-                attrs.append(f'fill="{hex_color(op.fill[1])}"')
+                attrs.append(("fill", short_color(op.fill[1])))
         else:
             gid = f"{prefix}g{gradients}"
             gradients += 1
-            stops = "".join(f'<stop offset="{num(o)}" stop-color="{hex_color(c)}"'
+            stops = "".join(f'<stop offset="{num(o)}" stop-color="{short_color(c)}"'
                             + (f' stop-opacity="{num(a)}"' if a < 1 else "") + "/>" for o, c, a in op.fill[-1])
             if op.fill[0] == "linear":
                 (x1, y1), (x2, y2) = op.fill[1], op.fill[2]
@@ -1177,44 +1220,138 @@ def svg(flag, code, mode, exempt=False, keep=in_square):
                 (cx, cy), r = op.fill[1], op.fill[2]
                 defs.append(f'<radialGradient id="{gid}" gradientUnits="userSpaceOnUse" cx="{num(cx)}" cy="{num(cy)}" '
                             f'r="{num(max(r, 0.01))}">{stops}</radialGradient>')
-            attrs.append(f'fill="url(#{gid})"')
+            attrs.append(("fill", f"url(#{gid})"))
         if op.fill and op.fill_alpha < 0.995:
-            attrs.append(f'fill-opacity="{num(op.fill_alpha)}"')
+            attrs.append(("fill-opacity", num(op.fill_alpha)))
         if op.fill and op.rule == "evenodd":
-            attrs.append('fill-rule="evenodd"')
+            attrs.append(("fill-rule", "evenodd"))
         if op.stroke:
-            attrs.append(f'stroke="{hex_color(op.stroke[1])}" stroke-width="{num(op.width)}"')
+            attrs.append(("stroke", short_color(op.stroke[1])))
+            if num(op.width) != "1":  # SVG's default width
+                attrs.append(("stroke-width", num(op.width)))
             if op.stroke_alpha < 0.995:
-                attrs.append(f'stroke-opacity="{num(op.stroke_alpha)}"')
+                attrs.append(("stroke-opacity", num(op.stroke_alpha)))
             if op.join != "miter":
-                attrs.append(f'stroke-linejoin="{op.join}"')
+                attrs.append(("stroke-linejoin", op.join))
             if op.cap != "butt":
-                attrs.append(f'stroke-linecap="{op.cap}"')
+                attrs.append(("stroke-linecap", op.cap))
             if op.join == "miter" and op.miter != 4:
-                attrs.append(f'stroke-miterlimit="{num(op.miter)}"')
-        body.append("  " * (len(open_clips) + 1) + "<path " + " ".join(attrs) + "/>")
-    while open_clips:
-        body.append("  " * len(open_clips) + "</g>")
-        open_clips.pop()
-    where = {"center": "centred", "hoist": "at the hoist", "fly": "at the fly"}[mode]
-    lines = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{SIZE}" height="{SIZE}" viewBox="0 0 {SIZE} {SIZE}">',
-             f"  <!-- {origin(code, exempt)}, its square {where}: locale-atlas, scripts/flags.py. -->"]
-    if defs:
-        lines += ["  <defs>"] + ["    " + d for d in defs] + ["  </defs>"]
-    return "\n".join(lines + body + ["</svg>", ""])
+                attrs.append(("stroke-miterlimit", num(op.miter)))
+        open_clips[-1][1].append(("path", written(op.path), units(attrs)))
+    body = styled(root)
+    as_drawn(body, as_drawn(root))
+    head = f'<svg xmlns="http://www.w3.org/2000/svg" width="{SIZE}" height="{SIZE}" viewBox="0 0 {SIZE} {SIZE}">'
+    return head + (f"<defs>{''.join(defs)}</defs>" if defs else "") + "".join(map(element, body)) + "</svg>\n"
 
 
-def origin(code, exempt=False):
-    """Where a flag comes from, for the comment in its file."""
-    if code in DRAWN:
-        return f"{DRAWN[code].__doc__.split(' (')[0]}, drawn in code from its specification"
-    status = "copyright-exempt" if exempt else "public domain"
-    source = f"A {status} drawing (svg/{FLOWN.get(code, code)}.svg)"
-    if code in FLOWN:
-        source += f", the flag {code} flies"
-    if code in RECOLOUR:
-        source += ", recoloured (" + ", ".join(f"{old} to {new}" for old, new in RECOLOUR[code].items()) + ")"
-    return source
+OPACITY = {"fill-opacity": "fill", "stroke-opacity": "stroke"}
+
+
+def units(attrs):
+    """A path's attributes as the units a group can take from it: each alone, but a paint with its opacity. CoreSVG
+    reads an opacity only on the element that sets its paint: a path's stroke-opacity under its group's stroke is drawn
+    opaque (South Georgia's arms, a level or four off). An opacity whose paint is SVG's default, set nowhere, stays on
+    its path."""
+    out = []
+    for k, v in attrs:
+        paint = [n for n, u in enumerate(out) if u[0][0] == OPACITY.get(k)]
+        if paint:
+            out[paint[0]] += ((k, v),)
+        else:
+            out.append(((k, v),))
+    return tuple(out)
+
+
+def attributes(units):
+    return "".join(f' {k}="{v}"' for unit in units for k, v in unit)
+
+
+def element(item):
+    """A ("path", d, attribute units) or ("g", attribute units, children) as SVG."""
+    if item[0] == "path":
+        return f'<path d="{item[1]}"{attributes(item[2])}/>'
+    return f"<g{attributes(item[1])}>" + "".join(map(element, item[2])) + "</g>"
+
+
+def styled(items):
+    """Items with the style that consecutive paths share moved to a group around them (<g fill="#fff">), wherever that
+    makes the file smaller: style is inherited, so each path is drawn with exactly the style it had, and the group
+    draws nothing of its own. Each run of paths is grouped as a dynamic program finds shortest, then each group's
+    paths the same way; a clip group whose paths are one group takes that group's style."""
+    out, run = [], []
+    for item in items + [None]:
+        if item is not None and item[0] == "path":
+            run.append(item)
+            continue
+        out += shortest(run)
+        run = []
+        if item is not None:
+            children = styled(item[2])
+            if len(children) == 1 and children[0][0] == "g" and children[0][1][0][0][0] != "clip-path":
+                out.append(("g", item[1] + children[0][1], children[0][2]))
+            else:
+                out.append(("g", item[1], children))
+    return out
+
+
+def as_drawn(items, before=None, inherited=(), clips=()):
+    """Each path of items as it is drawn, in order: its data, the style units it has from its groups, its own, its clip
+    groups. Given the paths as they were before (styled), it stops the script unless each path has exactly the units it
+    had, none of its properties set twice, and every opacity on the element that sets its paint, or on the path itself
+    where its paint is set nowhere (units)."""
+    out = []
+    for item in items:
+        if item[0] == "path":
+            out.append((item[1], inherited, item[2], clips))
+        else:
+            clip = tuple(u for u in item[1] if u[0][0] == "clip-path")
+            out += as_drawn(item[2], None, inherited + tuple(u for u in item[1] if u not in clip), clips + clip)
+    if before is not None:
+        if [(d, frozenset(i + o), c) for d, i, o, c in out] != [(d, frozenset(i + o), c) for d, i, o, c in before]:
+            raise Unsupported("a path whose style its groups changed")
+        for _, inherited, own, _ in out:
+            names = [k for unit in inherited + own for k, _ in unit]
+            if len(names) != len(set(names)):
+                raise Unsupported("a path with a property set twice")
+            for unit in inherited + own:
+                keys = [k for k, _ in unit]
+                for k in keys:
+                    if k in OPACITY and OPACITY[k] not in keys and (OPACITY[k] in names or unit in inherited):
+                        raise Unsupported("an opacity apart from its paint")
+    return out
+
+
+def shortest(run):
+    """Consecutive paths, grouped (styled): best[i] is the fewest characters the first i can be written in, a path
+    alone or the last ones in a group of the style units they all have."""
+    if len(run) < 2:
+        return run
+    size = [len(element(p)) for p in run]
+    best, choice = [0], [None]
+    for i in range(1, len(run) + 1):
+        best.append(best[i - 1] + size[i - 1])
+        choice.append((i - 1, None))
+        common, total = frozenset(u for u in run[i - 1][2] if u[0][0] not in OPACITY), size[i - 1]
+        for j in range(i - 2, -1, -1):
+            common = common & frozenset(run[j][2])
+            if not common:
+                break
+            total += size[j]
+            shared = len(attributes(common))
+            cost = best[j] + total - shared * (i - j) + len("<g>") + shared + len("</g>")
+            if cost < best[i]:
+                best[i], choice[i] = cost, (j, common)
+    out, i = [], len(run)
+    while i:
+        j, common = choice[i]
+        if common is None:
+            out.append(run[i - 1])
+        else:
+            group = tuple(a for a in run[j][2] if a in common)
+            out.append(("g", group, shortest([("path", p[1], tuple(a for a in p[2] if a not in common))
+                                               for p in run[j:i]])))
+        i = j
+    return out[::-1]
 
 
 def flatten(checkout, code):
@@ -1273,7 +1410,11 @@ def main(checkout, data=DATA):
         drawn = code in DRAWN
         file = FLOWN.get(code, code)
         mode = CROP.get(code, "center")
-        texts[code] = svg(flag, code, mode, exempt=file in exempt and not drawn)
+        try:
+            texts[code] = svg(flag, code)
+        except Unsupported as e:
+            failed.append(f"{code}: {e}")
+            continue
         notes = []
         if drawn:
             head, rest = DRAWN[code].__doc__.split(': ', 1)
@@ -1299,7 +1440,7 @@ def main(checkout, data=DATA):
     noted = sorted(set(DECISIONS) | set(FLOWN) | set(KEPT))
     failed += [f"{code}: in DECISIONS, FLOWN or KEPT, but no flag" for code in noted if code not in texts]
     if failed:
-        sys.exit("\n".join(["flags the script can't flatten:"] + failed))
+        sys.exit("\n".join(["flags the script can't flatten or write:"] + failed))
     out = os.path.join(data, "flags")
     os.makedirs(out, exist_ok=True)
     for old in os.listdir(out):

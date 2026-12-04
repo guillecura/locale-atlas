@@ -1,12 +1,1 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- locale-atlas data/flags/CU.svg, made by scripts/platforms.py: edit the scripts, not this. -->
-<vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="48dp"
-    android:height="48dp"
-    android:viewportWidth="512"
-    android:viewportHeight="512">
-    <path android:fillColor="#002a8f" android:pathData="M0,0h1024v512h-1024z" />
-    <path android:fillColor="#ffffff" android:pathData="M0,102.4h1024v102.4h-1024v102.4h1024v102.4h-1024z" />
-    <path android:fillColor="#cf142b" android:pathData="M443.4,256l-443.4-256v512z" />
-    <path android:fillColor="#ffffff" android:pathData="M147.8,179.2l45.3,138.9l-118.4-85.8h146.2l-118.4,85.8z" />
-</vector>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="48dp" android:height="48dp" android:viewportWidth="512" android:viewportHeight="512"><path android:fillColor="#002a8f" android:pathData="M0,0h1024v512h-1024z"/><path android:fillColor="#fff" android:pathData="M0,102.4h1024v102.4h-1024v102.4h1024v102.4h-1024z"/><path android:fillColor="#cf142b" android:pathData="M443.4,256l-443.4-256v512z"/><path android:fillColor="#fff" android:pathData="M147.8,179.2l45.3,138.9-118.4-85.8h146.2l-118.4,85.8z"/></vector>

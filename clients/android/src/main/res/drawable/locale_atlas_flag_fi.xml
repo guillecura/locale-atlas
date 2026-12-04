@@ -1,11 +1,1 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- locale-atlas data/flags/FI.svg, made by scripts/platforms.py: edit the scripts, not this. -->
-<vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="48dp"
-    android:height="48dp"
-    android:viewportWidth="512"
-    android:viewportHeight="512">
-    <path android:fillColor="#ffffff" android:pathData="M-162.9,0h837.8v512h-837.8z" />
-    <path android:fillColor="#18447e" android:pathData="M-162.9,186.2h837.8v139.6h-837.8z" />
-    <path android:fillColor="#18447e" android:pathData="M69.8,0h139.7v512h-139.7z" />
-</vector>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="48dp" android:height="48dp" android:viewportWidth="512" android:viewportHeight="512"><path android:fillColor="#fff" android:pathData="M-162.9,0h837.8v512h-837.8z"/><path android:fillColor="#18447e" android:pathData="M-162.9,186.2h837.8v139.6h-837.8z"/><path android:fillColor="#18447e" android:pathData="M69.8,0h139.7v512h-139.7z"/></vector>

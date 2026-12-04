@@ -1,12 +1,1 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- locale-atlas data/flags/TZ.svg, made by scripts/platforms.py: edit the scripts, not this. -->
-<vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="48dp"
-    android:height="48dp"
-    android:viewportWidth="512"
-    android:viewportHeight="512">
-    <path android:fillColor="#1eb53a" android:pathData="M-128,512v-512h768z" />
-    <path android:fillColor="#00a3dd" android:pathData="M-128,512h768v-512z" />
-    <path android:fillColor="#000000" android:strokeColor="#fcd116" android:strokeWidth="202.67" android:pathData="M-128,512l768-512" />
-    <path android:fillColor="#000000" android:strokeColor="#000000" android:strokeWidth="138.67" android:pathData="M-128,512l768-512" />
-</vector>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="48dp" android:height="48dp" android:viewportWidth="512" android:viewportHeight="512"><path android:fillColor="#1eb53a" android:pathData="M-128,512v-512h768z"/><path android:fillColor="#00a3dd" android:pathData="M-128,512h768v-512z"/><path android:fillColor="#000" android:strokeColor="#fcd116" android:strokeWidth="202.67" android:pathData="M-128,512l768-512"/><path android:fillColor="#000" android:strokeColor="#000" android:strokeWidth="138.67" android:pathData="M-128,512l768-512"/></vector>

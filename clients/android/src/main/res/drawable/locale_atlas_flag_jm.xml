@@ -1,10 +1,1 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- locale-atlas data/flags/JM.svg, made by scripts/platforms.py: edit the scripts, not this. -->
-<vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="48dp"
-    android:height="48dp"
-    android:viewportWidth="512"
-    android:viewportHeight="512">
-    <path android:fillColor="#009b3a" android:pathData="M-256,0h1024v512h-1024" />
-    <path android:fillColor="#000000" android:strokeColor="#fed100" android:strokeWidth="85.33" android:pathData="M-768,768l2048-1024v1024l-2048-1024" />
-</vector>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="48dp" android:height="48dp" android:viewportWidth="512" android:viewportHeight="512"><path android:fillColor="#009b3a" android:pathData="M-256,0h1024v512h-1024"/><path android:fillColor="#000" android:strokeColor="#fed100" android:strokeWidth="85.33" android:pathData="M-768,768l2048-1024v1024l-2048-1024"/></vector>

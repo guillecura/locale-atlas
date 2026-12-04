@@ -225,15 +225,48 @@ test("data/flags.json: one entry per flag, sorted, saying its source, crop and n
   assert.equal(flags.MQ?.source, "svg/FR.svg");
 });
 
-test("data/flags: square 512 SVGs of plain paths, clip paths and gradients, their ids their own", () => {
+test("data/flags: square 512 SVGs of plain paths, clip paths and gradients, their ids their own, in one line", () => {
   for (const code of svgs) {
     const text = read(`data/flags/${code}.svg`);
-    assert.ok(text.startsWith('<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">\n'), code);
+    assert.ok(text.startsWith('<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512"><'), code);
+    // Written small (scripts/flags.py): no comment, no whitespace between elements; where each flag comes from is data/flags.json's.
+    assert.ok(text.endsWith("</svg>\n") && !text.includes("<!--") && !/>\s+</.test(text), code);
     const tags = new Set([...text.matchAll(/<([a-zA-Z]+)/g)].map((m) => m[1]));
     for (const tag of tags) assert.ok(["svg", "defs", "clipPath", "linearGradient", "radialGradient", "stop", "g", "path"].includes(tag!), `${code}: <${tag}>`);
     for (const [, id] of text.matchAll(/id="([^"]+)"/g)) assert.ok(id!.startsWith(`flag-${code.toLowerCase()}-`), `${code}: id ${id}`);
   }
 });
+/** The asset catalog's copy of a data/flags SVG, as scripts/platforms.py's catalog() writes it: 48 points, the same defs
+ * and path data, each path with its groups' style and its own on itself, only clip groups left. */
+const catalogCopy = (svg: string): string => {
+  const ORDER = ["fill", "fill-opacity", "fill-rule", "stroke", "stroke-width", "stroke-opacity", "stroke-linejoin", "stroke-linecap", "stroke-miterlimit"];
+  const open = svg.indexOf(">") + 1;
+  const head = svg.slice(0, open).replace('width="512" height="512"', 'width="48" height="48"');
+  let rest = svg.slice(open);
+  const defs = rest.startsWith("<defs>") ? rest.slice(0, rest.indexOf("</defs>") + "</defs>".length) : "";
+  rest = rest.slice(defs.length);
+  const styles: Record<string, string>[] = [{}];
+  const clips: boolean[] = [];
+  let out = "";
+  for (const [tag] of rest.matchAll(/<[^>]+>/g)) {
+    const attrs: Record<string, string> = Object.fromEntries([...tag.matchAll(/([a-z-]+)="([^"]*)"/g)].map((m) => [m[1]!, m[2]!]));
+    if (tag.startsWith("<g")) {
+      const { "clip-path": clip, ...style } = attrs;
+      styles.push({ ...styles.at(-1), ...style });
+      clips.push(clip !== undefined);
+      if (clip !== undefined) out += `<g clip-path="${clip}">`;
+    } else if (tag === "</g>") {
+      styles.pop();
+      if (clips.pop()) out += "</g>";
+    } else if (tag.startsWith("<path")) {
+      const { d, ...own } = attrs;
+      const style: Record<string, string> = { ...styles.at(-1), ...own };
+      out += `<path d="${d}"` + ORDER.filter((k) => k in style).map((k) => ` ${k}="${style[k]}"`).join("") + "/>";
+    }
+  }
+  return `${head}${defs}${out}</svg>\n`;
+};
+
 test("every platform's copy is there and current (scripts/platforms.py --check says the same, byte for byte)", () => {
   const xcassets = "clients/swift/Sources/LocaleAtlas/Resources/Flags.xcassets";
   const drawables = "clients/android/src/main/res/drawable";
@@ -250,7 +283,10 @@ test("every platform's copy is there and current (scripts/platforms.py --check s
     const cc = code.toLowerCase();
     const svg = read(`data/flags/${code}.svg`);
     assert.equal(read(`flags/${code}.svg`), svg, `flags/${code}.svg`);
-    assert.equal(read(`${xcassets}/flag-${cc}.imageset/${cc}.svg`), svg.replace('width="512" height="512"', 'width="48" height="48"'), cc);
+    const copy = read(`${xcassets}/flag-${cc}.imageset/${cc}.svg`);
+    assert.equal(copy, catalogCopy(svg), cc);
+    // CoreSVG is asked to inherit nothing (scripts/platforms.py): a group in the catalog's copy only clips.
+    assert.ok([...copy.matchAll(/<g [^>]*>/g)].every(([g]) => /^<g clip-path="[^"]+">$/.test(g)), cc);
     const contents = json<{ images: { filename: string }[]; properties: Record<string, unknown> }>(`${xcassets}/flag-${cc}.imageset/Contents.json`);
     assert.equal(contents.images[0]?.filename, `${cc}.svg`);
     assert.equal(contents.properties["preserves-vector-representation"], true);
@@ -259,4 +295,18 @@ test("every platform's copy is there and current (scripts/platforms.py --check s
     assert.equal(xml.match(/<path /g)?.length, svg.match(/<path /g)!.length - (svg.match(/<clipPath /g)?.length ?? 0), cc);
   }
   assert.ok(existsSync(new URL(`${xcassets}/Contents.json`, ROOT)));
+});
+
+test("the drawables put whitespace before each <aapt:attr> and <gradient>, which the Android tools' renderer needs", () => {
+  // It reads a gradient as its path's second node and the <gradient> as the <aapt:attr>'s, after a text node; with
+  // none, it draws the path unfilled (scripts/platforms.py drawable()).
+  const drawables = "clients/android/src/main/res/drawable";
+  let gradients = 0;
+  for (const file of readdirSync(new URL(`${drawables}/`, ROOT)).filter((f) => f.startsWith("locale_atlas_flag_"))) {
+    const xml = read(`${drawables}/${file}`);
+    gradients += xml.match(/<aapt:attr\b/g)?.length ?? 0;
+    assert.equal(xml.match(/<aapt:attr\b/g)?.length ?? 0, xml.match(/<gradient\b/g)?.length ?? 0, file);
+    assert.ok(!/\S<(?:aapt:attr|gradient)\b/.test(xml), file);
+  }
+  assert.ok(gradients > 0);
 });

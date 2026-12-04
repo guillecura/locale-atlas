@@ -1,11 +1,1 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- locale-atlas data/flags/DK.svg, made by scripts/platforms.py: edit the scripts, not this. -->
-<vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="48dp"
-    android:height="48dp"
-    android:viewportWidth="512"
-    android:viewportHeight="512">
-    <path android:fillColor="#c60c30" android:pathData="M-82.3,0h676.6v512h-676.6z" />
-    <path android:fillColor="#ffffff" android:pathData="M137.1,0h73.2v512h-73.2z" />
-    <path android:fillColor="#ffffff" android:pathData="M-82.3,219.4h676.6v73.2h-676.6z" />
-</vector>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="48dp" android:height="48dp" android:viewportWidth="512" android:viewportHeight="512"><path android:fillColor="#c60c30" android:pathData="M-82.3,0h676.6v512h-676.6z"/><path android:fillColor="#fff" android:pathData="M137.1,0h73.2v512h-73.2z"/><path android:fillColor="#fff" android:pathData="M-82.3,219.4h676.6v73.2h-676.6z"/></vector>

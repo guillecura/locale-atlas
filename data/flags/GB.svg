@@ -1,13 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
-  <!-- A public domain drawing (svg/GB.svg), its square centred: locale-atlas, scripts/flags.py. -->
-  <defs>
-    <clipPath id="flag-gb-c0"><path d="M256,256h512v256zv256h-512zh-512v-256zv-256h512z"/></clipPath>
-  </defs>
-  <path d="M-256,0v512h1024v-512z" fill="#00247d"/>
-  <path d="M-256,0l1024,512M768,0l-1024,512" stroke="#ffffff" stroke-width="102.4"/>
-  <g clip-path="url(#flag-gb-c0)">
-    <path d="M-256,0l1024,512M768,0l-1024,512" stroke="#cf142b" stroke-width="68.27"/>
-  </g>
-  <path d="M256,0v512M-256,256h1024" stroke="#ffffff" stroke-width="170.67"/>
-  <path d="M256,0v512M-256,256h1024" stroke="#cf142b" stroke-width="102.4"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512"><defs><clipPath id="flag-gb-c0"><path d="M256,256h512v256zv256h-512zh-512v-256zv-256h512z"/></clipPath></defs><path d="M-256,0v512h1024v-512z" fill="#00247d"/><path d="M-256,0l1024,512M768,0l-1024,512" stroke="#fff" stroke-width="102.4"/><g clip-path="url(#flag-gb-c0)"><path d="M-256,0l1024,512M768,0l-1024,512" stroke="#cf142b" stroke-width="68.27"/></g><path d="M256,0v512M-256,256h1024" stroke="#fff" stroke-width="170.67"/><path d="M256,0v512M-256,256h1024" stroke="#cf142b" stroke-width="102.4"/></svg>

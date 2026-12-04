@@ -27,8 +27,8 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
     lint {
-        // The flags' paths are their drawing, already flattened and rounded by scripts/flags.py: 59 of the 258
-        // drawables have a path longer than lint's 800 characters (290 paths in all).
+        // The flags' paths are their drawing, already flattened, rounded and written short by scripts/flags.py: 59 of
+        // the 258 drawables have a path longer than lint's 800 characters (263 paths in all).
         disable += "VectorPath"
     }
     publishing {

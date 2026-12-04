@@ -1,9 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
-  <!-- A public domain drawing (svg/GG.svg), its square centred: locale-atlas, scripts/flags.py. -->
-  <path d="M-128,0h768v512h-768z" fill="#ffffff"/>
-  <path d="M256,0v512M-128,256h768" fill="none" stroke="#e8112d" stroke-width="128"/>
-  <path d="M64,298.7l21.3-21.4h192v-42.6h-192l-21.3-21.4z" fill="#f9dd16"/>
-  <path d="M213.3,64l21.4,21.3v192h42.6v-192l21.4-21.3z" fill="#f9dd16"/>
-  <path d="M298.7,448l-21.4-21.3v-192h-42.6v192l-21.4,21.3z" fill="#f9dd16"/>
-  <path d="M448,213.3l-21.3,21.4h-192v42.6h192l21.3,21.4z" fill="#f9dd16"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512"><path d="M-128,0h768v512h-768z" fill="#fff"/><path d="M256,0v512M-128,256h768" fill="none" stroke="#e8112d" stroke-width="128"/><g fill="#f9dd16"><path d="M64,298.7l21.3-21.4h192v-42.6h-192l-21.3-21.4z"/><path d="M213.3,64l21.4,21.3v192h42.6v-192l21.4-21.3z"/><path d="M298.7,448l-21.4-21.3v-192h-42.6v192l-21.4,21.3z"/><path d="M448,213.3l-21.3,21.4h-192v42.6h192l21.3,21.4z"/></g></svg>
