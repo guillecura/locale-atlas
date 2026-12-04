@@ -21,7 +21,7 @@
 
 **Locale data by country and currency, the same on every platform.** For the web, Swift, Android and AI agents, with zero dependencies on each:
 
-- **Countries**: every ISO 3166-1 code (249), Kosovo (`XK`) and the codes ISO reserves for places and bodies that are not countries (`EU`, `UN`, `AC`, `CP`, `DG`, `EA`, `IC`, `TA`): alpha-2, alpha-3 and numeric codes, status, emoji flag, official languages, currencies, calling codes, internet domain, continent, IANA time zones and native names.
+- **Countries**: every ISO 3166-1 code (249), Kosovo (`XK`) and the codes ISO reserves for places and bodies that are not countries (`EU`, `UN`, `AC`, `CP`, `DG`, `EA`, `IC`, `TA`): alpha-2, alpha-3 and numeric codes, status, emoji flag, official languages, currencies, calling codes, internet domain, continent, IANA time zones and native names; and a country by its name in any of the ten languages below, in its own languages or by an alias.
 - **Currencies**: ISO 4217's in use, the market's own (`CNH`, `GGP`, `FOK`…), the units of account (`UI`, `UP`, `UR`…) and the withdrawn codes the market still quotes: numeric code, minor units, three symbols (`USD`, `US$`, `$`), the countries that use each and the region whose flag stands for it.
 - **Names** of every country and currency in ten languages: English, Spanish, Brazilian Portuguese, French, Italian, German, Russian, Arabic, and Chinese (simplified and traditional), each its own file, so an app carries the ones it shows; and of every collection, in English and Spanish.
 - **Collections** of countries, so an app can serve some and leave others out: regions (`southern-cone`, `latin-america`…), blocs and currency areas (`mercosur`, `eu`, `eurozone`…) and each authority's sanctions, by the threshold each one's definition states.
@@ -47,7 +47,7 @@ No keys and no accounts. Only facts go in, each checked against the sources cite
 | --- | --- | --- | --- |
 | The web, Node 22.13+, Deno, Bun, Workers | npm `locale-atlas` (ESM), or jsDelivr with no install | ES modules, one per part and per language | SVG files: `locale-atlas/flags/UY.svg` |
 | iOS 15+, macOS 12+, tvOS 15+, watchOS 8+, visionOS | Swift Package Manager, from this repository | JSON in the module's bundle, decoded on first use | An asset catalog: `flag-uy` |
-| Android 7.0+ (API 24) | JitPack, from this repository | JSON in the library, read with the platform's `org.json` on first use | Vector drawables: `io.localeatlas.R.drawable.locale_atlas_flag_uy` |
+| Android 7.0+ (API 24) | JitPack, from this repository | JSON in the library, read on first use | Vector drawables: `io.localeatlas.R.drawable.locale_atlas_flag_uy` |
 | AI agents | `npx locale-atlas skill` | Whichever the project uses: the skill knows each | |
 
 ## Contents
@@ -55,7 +55,7 @@ No keys and no accounts. Only facts go in, each checked against the sources cite
 - [Why one atlas](#why-one-atlas)
 - [Quick start](#quick-start): [the web](#on-the-web) · [Swift](#in-swift) · [Android](#on-android)
 - [Codes and languages](#codes-and-languages)
-- [The countries](#the-countries)
+- [The countries](#the-countries): [by name](#by-name)
 - [The currencies](#the-currencies)
 - [The names](#the-names)
 - [The collections](#the-collections)
@@ -84,7 +84,7 @@ This package is one list for all of them. What it does, and why:
 npm install locale-atlas
 ```
 
-Plain ESM: Node 22.13+, Deno (`npm:locale-atlas`), Bun, Workers and any bundler. With no install, jsDelivr serves the package as npm has it: each flag at `https://cdn.jsdelivr.net/npm/locale-atlas@1.0.0/flags/UY.svg`, the flag functions at `…/locale-atlas@1.0.0/dist/flags.js` (about 4 kB gzipped, no table), Spanish names at `…/locale-atlas@1.0.0/dist/names/es.js` (about 7 kB), and the whole module at `…/locale-atlas@1.0.0/dist/index.js`, which brings every table, the collections' with their notes and sources (about 76 kB gzipped, as jsDelivr serves the files, unminified): a page that shows only flags, or only names, imports their module rather than this one. Pin the version, as these do: a new release may redraw a flag or rename a country, and a floating URL would change it under a published page.
+Plain ESM: Node 22.13+, Deno (`npm:locale-atlas`), Bun, Workers and any bundler. With no install, jsDelivr serves the package as npm has it: each flag at `https://cdn.jsdelivr.net/npm/locale-atlas@1.0.0/flags/UY.svg`, the flag functions at `…/locale-atlas@1.0.0/dist/flags.js` (about 4 kB gzipped, no table), Spanish names at `…/locale-atlas@1.0.0/dist/names/es.js` (about 7 kB), and the whole module at `…/locale-atlas@1.0.0/dist/index.js`, which brings every table, the collections' with their notes and sources (about 95 kB gzipped, as jsDelivr serves the files, unminified): a page that shows only flags, or only names, imports their module rather than this one. Pin the version, as these do: a new release may redraw a flag or rename a country, and a floating URL would change it under a published page.
 
 ```ts
 import { collection, collections, COLLECTIONS_AS_OF, countries, country, currencies, currency, supported, TZDB_VERSION } from "locale-atlas";
@@ -108,6 +108,18 @@ collection("mercosur")?.countries; // the same, as country() gives them
 collections();                     // every collection, with its definition, sources and asOf (COLLECTIONS_AS_OF: the latest)
 supported({ include: ["latin-america"], exclude: ["sanctions-us-comprehensive"] });   // Country[], sorted
 supported({ include: [] });        // []: an empty include serves none; leave include out to start from every country
+```
+
+A country by its name, in any of the package's languages, in its own languages or by an alias, comes from its own module ([by name](#by-name)):
+
+```ts
+import { countryNamed } from "locale-atlas/named";   // or from "locale-atlas"
+
+countryNamed("Alemania")?.code;          // "DE"; and "Deutschland", "Германия", "德国"
+countryNamed("cote d'ivoire")?.code;     // "CI"; and "Ivory Coast"
+countryNamed("U.S.A.")?.code;            // "US"
+countryNamed("Congo (Kinshasa)")?.code;  // "CD"
+countryNamed("UY");                      // null: a code, not a name
 ```
 
 Names come one language at a time. When the page knows its language, import it; when the user's languages decide, `names` picks the best the package has and loads only that one:
@@ -149,7 +161,7 @@ flagUrl("UY", { cdn: "https://unpkg.com/" });   // another npm mirror; { version
 
 Everything is typed (`Country`, `Currency`, `Collection`, `Names`, unions of every `CountryCode`, `CurrencyCode` and `CollectionId`, so an editor completes them, and of every `CurrencyKind`, `CollectionKind`, `Status` and `Continent`, so a `switch` is exhaustive) and frozen.
 
-Each part is its own module, `locale-atlas/countries`, `/currencies`, `/collections`, `/names`, `/flags`, each language `/names/<tag>`, and the package has no side effects, so a bundler keeps the modules a page uses and drops the rest. What a module brings is its whole table, not one record. Minified and gzipped, as a bundler makes them: the flag functions under 2 kB, with no table at all; `country()` every country's (about 15 kB, a third of it their native names); `currency()` every currency's (about 8 kB); a language's names about 5 kB; `supported()` the countries' table and each collection's members (about 17 kB in all), and none of the collections' definitions, notes and sources, which only `collection()` and `collections()` bring (about 40 kB more: the sanctions' are long, and [`data/collections.json`](data/collections.json) ships them too); and the whole main module, with every table, about 67 kB. No language's names come with the main module. `names()` loads only the language it picks where the bundler splits code (Rollup, Vite, webpack, esbuild with `--splitting`); a single-file build (esbuild without splitting, a Worker bundled into one file) inlines all ten, so there, and wherever the language is known at build time, import it (`locale-atlas/names/es`). A bundler takes a flag as a file (`import uy from "locale-atlas/flags/UY.svg"`); a server or a build step finds it with `import.meta.resolve("locale-atlas/" + flagPath("UY"))`. The data itself ships too, as `data/*.json` ([its shapes](data/README.md)): `import countries from "locale-atlas/data/countries.json" with { type: "json" }`.
+Each part is its own module, `locale-atlas/countries`, `/named`, `/currencies`, `/collections`, `/names`, `/flags`, each language `/names/<tag>`, and the package has no side effects, so a bundler keeps the modules a page uses and drops the rest. What a module brings is its whole table, not one record. Minified and gzipped, as a bundler makes them: the flag functions under 2 kB, with no table at all; `country()` every country's (about 15 kB, a third of it their native names); `countryNamed()` the countries' table and every name's key (about 32 kB in all); `currency()` every currency's (about 8 kB); a language's names about 5 kB; `supported()` the countries' table and each collection's members (about 17 kB in all), and none of the collections' definitions, notes and sources, which only `collection()` and `collections()` bring (about 40 kB more: the sanctions' are long, and [`data/collections.json`](data/collections.json) ships them too); and the whole main module, with every table, about 86 kB. No language's names come with the main module. `names()` loads only the language it picks where the bundler splits code (Rollup, Vite, webpack, esbuild with `--splitting`); a single-file build (esbuild without splitting, a Worker bundled into one file) inlines all ten, so there, and wherever the language is known at build time, import it (`locale-atlas/names/es`). A bundler takes a flag as a file (`import uy from "locale-atlas/flags/UY.svg"`); a server or a build step finds it with `import.meta.resolve("locale-atlas/" + flagPath("UY"))`. The data itself ships too, as `data/*.json` ([its shapes](data/README.md)): `import countries from "locale-atlas/data/countries.json" with { type: "json" }`.
 
 A whole picker, the countries an app serves by name in the user's language, each with its flag: [`examples/web`](examples/web).
 
@@ -175,6 +187,7 @@ uy?.emoji                                   // "🇺🇾"
 uy?.callingCodes                            // ["+598"]
 uy?.timeZones                               // [TimeZone]; uy?.timeZoneIdentifiers: ["America/Montevideo"]
 LocaleAtlas.Country.all                     // every country, sorted by code
+LocaleAtlas.Country(named: "Alemania")      // Germany: by its name in any of the ten languages, a native name or an alias; nil for none
 LocaleAtlas.tzdbVersion                     // "2026f": the tzdb release the time zones are from
 
 let uyu = LocaleAtlas.Currency("UYU")
@@ -209,7 +222,7 @@ Flag.all                                    // every flag, by region code
 LocaleAtlas.version                         // the package's version, as on npm
 ```
 
-`Country`, `Currency` and `Collection` are `Hashable`, `Sendable` and `Identifiable` (by code or id), so a list can iterate `Country.all`. The fields are the data's, in Swift's spelling: `isISO` for `iso`, `flagRegion` for a currency's `flag`, `timeZoneIdentifiers` for `timezones`, and enums for `kind`, `status` and `continent`. `supported` throws `LocaleAtlas.UnknownCollection` (a `LocalizedError`) for an id it doesn't have; `include` left out starts from every country, an empty one from none. The data is JSON in the module's bundle, each file decoded with Foundation the first time something asks for it, once (the countries' table in a few milliseconds: an app that shows a list at launch can ask for `Country.all` off the main thread first), and each language's names only when that language is asked for; a flag reads only a small index. UIKit has `flag.uiImage`, AppKit `flag.nsImage`; the asset catalog is the module's own (`flag-uy`), so the flags never mix with the app's assets. If the app has a `Flag` of its own, write `LocaleAtlas.Flag`; and write `LocaleAtlas.Collection` always, since inside an `extension LocaleAtlas` a bare `Collection` is this type, not Swift's protocol.
+`Country`, `Currency` and `Collection` are `Hashable`, `Sendable` and `Identifiable` (by code or id), so a list can iterate `Country.all`. The fields are the data's, in Swift's spelling: `isISO` for `iso`, `flagRegion` for a currency's `flag`, `timeZoneIdentifiers` for `timezones`, and enums for `kind`, `status` and `continent`. `supported` throws `LocaleAtlas.UnknownCollection` (a `LocalizedError`) for an id it doesn't have; `include` left out starts from every country, an empty one from none. The data is JSON in the module's bundle, each file decoded with Foundation the first time something asks for it, once (the countries' table in a few milliseconds: an app that shows a list at launch can ask for `Country.all` off the main thread first), and each language's names only when that language is asked for, and the names' index only when a country is asked for by name; a flag reads only a small index. UIKit has `flag.uiImage`, AppKit `flag.nsImage`; the asset catalog is the module's own (`flag-uy`), so the flags never mix with the app's assets. If the app has a `Flag` of its own, write `LocaleAtlas.Flag`; and write `LocaleAtlas.Collection` always, since inside an `extension LocaleAtlas` a bare `Collection` is this type, not Swift's protocol.
 
 The same picker in SwiftUI: [`examples/swiftui`](examples/swiftui) (`swift run` there, on a Mac).
 
@@ -223,7 +236,7 @@ dependencyResolutionManagement { repositories { google(); mavenCentral(); maven(
 dependencies { implementation("com.github.guillecura:locale-atlas:v1.0.0") }
 ```
 
-An AAR of vector drawables, the data as JSON and one Kotlin object, built by JitPack from this repository's tag; nothing else comes with it. `minSdk` 24 (some flags draw gradients) and Kotlin 2.1 or later. The drawables are prefixed `locale_atlas_`, so they never meet an app's own; the data needs no `Context`.
+An AAR of vector drawables, the data as JSON and one Kotlin object, built by JitPack from this repository's tag; nothing else comes with it. `minSdk` 24 (some flags draw gradients) and Kotlin 2.1 or later. The drawables are prefixed `locale_atlas_`, so they never meet an app's own; the data needs no `Context`. The library runs in an app's local JVM unit tests too, with no extra dependency.
 
 ```kotlin
 import io.localeatlas.LocaleAtlas
@@ -236,6 +249,7 @@ uy?.callingCodes                            // ["+598"]
 uy?.timezones                               // ["America/Montevideo"], from the tzdb release LocaleAtlas.tzdbVersion
 uy?.flag                                    // io.localeatlas.R.drawable.locale_atlas_flag_uy, or null
 LocaleAtlas.countries                       // every country, sorted by code
+LocaleAtlas.countryNamed("Alemania")        // Germany: by its name in any of the ten languages, a native name or an alias; null for none
 
 val uyu = LocaleAtlas.currency("UYU")
 uyu?.symbols?.local                         // "$"
@@ -261,7 +275,7 @@ LocaleAtlas.currencyRegion("EUR")           // "EU"; null for "XAF", "UI", …
 LocaleAtlas.VERSION                         // the package's version, as on npm
 ```
 
-The fields are the data's, in Kotlin's spelling: `isIso` for `iso`, `flagRegion` for a currency's `flag` (and `flag` for its drawable, as a country's), and enums for `kind`, `status` and `continent`. `supported` throws `IllegalArgumentException` for an id it doesn't have; `include` left out starts from every country, an empty one from none. Write `LocaleAtlas.Collection` rather than importing it: imported bare, it hides Kotlin's `Collection` in that file. The data is JSON among the library's Java resources, read with the platform's own `org.json` the first time something asks for it, and each language's names only when that language is asked for; a flag reads only a small index, and nothing needs a `Context`. The drawables are whole 48 dp squares, neither clipped nor ringed: round them where they are drawn. In Compose:
+The fields are the data's, in Kotlin's spelling: `isIso` for `iso`, `flagRegion` for a currency's `flag` (and `flag` for its drawable, as a country's), and enums for `kind`, `status` and `continent`. `supported` throws `IllegalArgumentException` for an id it doesn't have; `include` left out starts from every country, an empty one from none. Write `LocaleAtlas.Collection` rather than importing it: imported bare, it hides Kotlin's `Collection` in that file. The data is JSON among the library's Java resources, read by the library itself the first time something asks for it, and each language's names only when that language is asked for, and the names' index only when a country is asked for by name; a flag reads only a small index, and nothing needs a `Context`. The drawables are whole 48 dp squares, neither clipped nor ringed: round them where they are drawn. In Compose:
 
 ```kotlin
 LocaleAtlas.currencyFlag(code)?.let { flag ->
@@ -275,7 +289,7 @@ The same picker in Compose: [`examples/compose`](examples/compose), an app that 
 
 ## Codes and languages
 
-Codes are ISO's, in any case. A country is found by any of its ISO 3166-1 codes (`UY`, `URY` or `858`; `EU` for the European Union); its name and its flag by its alpha-2 (`UY`, `EU`), which `country(code)?.code` gives for the others. A currency is its ISO 4217 alphabetic code (`UYU`) or the market's where ISO has none (`CNH`, `UI`); its numeric code is a field (`numeric`), not a key. Every platform answers the same, and a code it does not take gives null (`nil`), never an error, so a list of codes maps straight to records, names and flags and leaves a gap where one has none. The one exception is a collection id that does not exist: `supported` throws for it, so that a typo never silently serves a sanctioned country.
+Codes are ISO's, in any case. A country is found by any of its ISO 3166-1 codes (`UY`, `URY` or `858`; `EU` for the European Union); its name and its flag by its alpha-2 (`UY`, `EU`), which `country(code)?.code` gives for the others. A currency is its ISO 4217 alphabetic code (`UYU`) or the market's where ISO has none (`CNH`, `UI`); its numeric code is a field (`numeric`), not a key. A country's name finds it too, through `countryNamed` ([by name](#by-name)), which takes names and no code. Every platform answers the same, and a code it does not take gives null (`nil`), never an error, so a list of codes maps straight to records, names and flags and leaves a gap where one has none. The one exception is a collection id that does not exist: `supported` throws for it, so that a typo never silently serves a sanctioned country.
 
 Names come in the user's language unless the code asks for another: the first of the user's languages, in order, the package has (`navigator.languages` on the web, `Locale.preferredLanguages` in Swift, `LocaleList.getDefault()` on Android), English if none. An app that shows its own language rather than the user's passes it in: `document.documentElement.lang`, `Bundle.main.preferredLocalizations`, AppCompat's application locales.
 
@@ -294,6 +308,12 @@ Names come in the user's language unless the code asks for another: the first of
 | `tld` | `".uy"`, or null for a place without its own |
 | `timezones` | the IANA tz database's zones for the region, as its `zone.tab` lists them (the most populous first where geography allows), at the release `TZDB_VERSION` names (Swift: `timeZoneIdentifiers`, and `timeZones` as Foundation's); `zone.tab` lists neither Kosovo nor the exceptionally reserved codes, so theirs are the package's own (`XK`: `Europe/Belgrade`) |
 | `nativeNames` | its names in its own official languages |
+
+### By name
+
+`countryNamed` (`Country(named:)` in Swift, `LocaleAtlas.countryNamed` on Android) finds a country by a name of it: its name in any of the ten languages of [the names](#the-names), one of its `nativeNames`, or one of its aliases in [`data/aliases.json`](data/aliases.json), the names no language or native name has: a former name still met (Turkey, Swaziland, Ivory Coast), the official name (Czech Republic, Republic of Korea, Syrian Arab Republic), its short name in the form of ISO 3166-1's list, inverted or with its qualifier in brackets (Korea, Republic of; Iran (Islamic Republic of); Netherlands (Kingdom of the)) common short forms (UAE, USA, Great Britain, Congo (Kinshasa), Falklands, Malvinas) and short names as the UN writes them in English and Spanish (China, Hong Kong Special Administrative Region; Irán (República Islámica del)). It matches without regard to case, accents, apostrophes or full stops (`U.S.A.` is `USA`, `Cote d'Ivoire` and `Côte d’Ivoire` are `Côte d'Ivoire`, `O'zbekiston` is `Oʻzbekiston`), with fullwidth letters as plain ones, the zero-width joiners (U+200C, U+200D) left out, any run of spaces and punctuation as one space, `&` as "and", "St" and "Ste" as "Saint" and "Sainte", and without "the". Each platform makes the same key of a name, in the steps `src/name-key.ts` lists, and looks it up in one index made of every name, so the three answer alike.
+
+A name that names two countries names neither, and gives null, as does any name the package doesn't have, a part of one (`Korea`, `America`) and a code (`UY`: `country()` takes codes), but where a name is written as one (`US` and `USA` are the United States', as U.S. and USA). [`data/ambiguous-names.json`](data/ambiguous-names.json) lists the names of two countries or more the index leaves out, each with the countries and the names that share it. `Taiwan (Province of China)` is left out by the package's own choice, as a name that takes a side, and gives null too. Every country, `EU`, `UN` and the other reserved codes included, has a name that finds it.
 
 ## The currencies
 
@@ -374,7 +394,7 @@ Each platform scales the vector to the size it is drawn at, so the declared size
 
 ## With an AI agent
 
-The package ships a [skill for coding agents](skills/locale-atlas/SKILL.md): when to reach for it (flags, a country picker, names in the user's language, a currency's symbol, the countries an app serves), which module for where the code runs on the web, in Swift and on Android, the calls, and the rules (names fall back to English, the data is dated, a sanctions collection follows one authority's regimes, by the threshold its definition states, and is not legal advice). Put it in the project and Claude Code reads it when the task calls for it:
+The package ships a [skill for coding agents](skills/locale-atlas/SKILL.md): when to reach for it (flags, a country from what a user or a file wrote, a country picker, names in the user's language, a currency's symbol, the countries an app serves), which module for where the code runs on the web, in Swift and on Android, the calls, and the rules (names fall back to English, the data is dated, a sanctions collection follows one authority's regimes, by the threshold its definition states, and is not legal advice). Put it in the project and Claude Code reads it when the task calls for it:
 
 ```sh
 npx locale-atlas skill                       # into .claude/skills/locale-atlas
@@ -406,18 +426,18 @@ cd clients/android && ./gradlew assembleRelease testDebugUnitTest lint   # the A
 
 ```sh
 node scripts/import.ts <research>…             # the researchers' files → data/: only the parts they hold change
-npm run data                                   # checks data/, writes src/data/, src/names/, the Swift and Android JSON, and test/golden.json
+npm run data                                   # checks data/, writes src/data/, src/names/, the Swift and Android JSON, data/ambiguous-names.json and test/golden.json
 git clone https://github.com/google/region-flags ../region-flags
 git -C ../region-flags checkout 0e84c211b1aa531d829867aab35bed35822796ff   # scripts/flags.py's REGION_FLAGS_COMMIT
 python3 -I scripts/flags.py ../region-flags    # data/flags/<CC>.svg and data/flags.json
 python3 -I scripts/platforms.py                # flags/, the asset catalog, the drawables, the Kotlin flag map
 ```
 
-`scripts/import.ts` keeps what the research does not decide (each currency's flag, the withdrawn currencies, the exceptionally reserved codes, any name its files leave out) and changes only the files its directories feed: a directory with only `collections.json` changes the collections and their names. `node scripts/data.ts` checks every rule [`data/README.md`](data/README.md) lists before it writes: every field of its type, codes well formed and sorted, every reference resolved (a country's currencies, a currency's countries and flag, a collection's members, every name and time zone a known code's), a country's currencies and a currency's countries in agreement, English naming every code. [`test/golden.json`](test/golden.json) is what the JavaScript API answers to a sample of questions (every kind of code, in any case, and codes that are none; every language's names; language matching; every collection, and lookups by id; `supported`, with `include` left out and empty); the Swift and Kotlin tests ask their own API the same and must answer alike, and `npm test` fails when the file is stale. A new language is a file in `data/names/`; a new collection an entry in `data/collections.json` and its name in `data/names/en.json` (and in any other language that has one); each lands on every platform with `npm run data`. Each flag is drawn once, in `scripts/flags.py`, for every platform; a crop that moves (`CROP`) is checked by looking at the flag in a circle.
+`scripts/import.ts` keeps what the research does not decide (each currency's flag, the withdrawn currencies, the exceptionally reserved codes, any name its files leave out) and changes only the files its directories feed: a directory with only `collections.json` changes the collections and their names. `node scripts/data.ts` checks every rule [`data/README.md`](data/README.md) lists before it writes: every field of its type, codes well formed and sorted, every reference resolved (a country's currencies, a currency's countries and flag, a collection's members, every name and time zone a known code's), a country's currencies and a currency's countries in agreement, English naming every code, and no alias that names another country, repeats a name of its own country or is another country's code, nor one of the package's own whose note does not say so. [`test/golden.json`](test/golden.json) is what the JavaScript API answers to a sample of questions (every kind of code, in any case, and codes that are none; every language's names; language matching; every collection, and lookups by id; `supported`, with `include` left out and empty; countries by name, written every way, and every name the index is made of, each with its key); the Swift and Kotlin tests ask their own API the same and must answer alike, and `npm test` fails when the file is stale. A new language is a file in `data/names/`; a new collection an entry in `data/collections.json` and its name in `data/names/en.json` (and in any other language that has one); a name of a country that no language has, an alias in `data/aliases.json`, with its source; each lands on every platform with `npm run data`. Each flag is drawn once, in `scripts/flags.py`, for every platform; a crop that moves (`CROP`) is checked by looking at the flag in a circle.
 
 The examples run on this checkout, each as its first lines say: [`examples/web`](examples/web) from any static server at the root after `npm install`, [`examples/swiftui`](examples/swiftui) with `swift run`, [`examples/compose`](examples/compose) with `../../clients/android/gradlew installDebug`. They are not in the npm package.
 
-A release is one number. `npm version minor` (or `patch`) bumps `package.json`, and its `version` script ([`scripts/version.ts`](scripts/version.ts)) writes the new one everywhere else it is kept: [`src/version.ts`](src/version.ts), the Swift module's `Version.swift`, Android's `gradle.properties`, `Package.swift`, this README's install lines and jsDelivr URLs, and the Compose example's dependency; `npm test` fails when a copy disagrees. `git push --follow-tags` pushes the tag `v<version>`, and [the release workflow](.github/workflows/release.yml) stages it on npm with provenance (trusted publishing: no token kept anywhere), for the owner to approve on npmjs.com (or `npm stage approve` with 2FA), when the tag is `package.json`'s version and npm does not have it yet; before it does, `node scripts/data.ts --release` refuses a fixture in `data/`, a collection without sources and a region without a flag. Swift Package Manager and JitPack read the tag themselves, and jsDelivr serves what npm has. The trusted publisher is set on npmjs.com for `release.yml`, stage publish only (one no publish has used yet expires: set it again before the tag if so): nothing is published by hand, and a tag is enough.
+A release is one number. `npm version minor` (or `patch`) bumps `package.json`, and its `version` script ([`scripts/version.ts`](scripts/version.ts)) writes the new one everywhere else it is kept: [`src/version.ts`](src/version.ts), the Swift module's `Version.swift`, Android's `gradle.properties`, `Package.swift`, this README's install lines and jsDelivr URLs, and the Compose example's dependency; `npm test` fails when a copy disagrees. `git push --follow-tags` pushes the tag `v<version>`, and [the release workflow](.github/workflows/release.yml) stages it on npm with provenance (trusted publishing: no token kept anywhere), for the owner to approve on npmjs.com (or `npm stage approve` with 2FA), when the tag is `package.json`'s version and npm does not have it yet; before it does, `node scripts/data.ts --release` refuses a fixture in `data/`, a collection without sources, a region without a flag and an alias whose source is pending. Swift Package Manager and JitPack read the tag themselves, and jsDelivr serves what npm has. The trusted publisher is set on npmjs.com for `release.yml`, stage publish only (one no publish has used yet expires: set it again before the tag if so): nothing is published by hand, and a tag is enough.
 
 Planned, by the same rules: number and date separators.
 
@@ -425,8 +445,8 @@ Planned, by the same rules: number and date separators.
 
 From these sources only facts are taken, each checked against those its record cites, and from the flag drawings the drawings themselves, cropped and flattened, some recoloured to their law; no text or table is copied from any of them. Where no source settles a fact, the package's own choice says so where it is kept.
 
-- The authorities and issuers: ISO's public code lists (ISO 3166-1, ISO 4217), the central banks and monetary authorities, and, for the collections, the lists each one's `sources` cite (a bloc's own members, the Council of the EU's, OFAC's, the UN Security Council's, the UN's M49 regions, and dictionaries for the regions' names).
-- [Wikidata](https://www.wikidata.org) (CC0): the countries, the currencies and their names.
+- The authorities and issuers: ISO's public code lists (ISO 3166-1, ISO 4217), the central banks and monetary authorities, the UN's M49 list for the English and Spanish names some aliases cite, and, for the collections, the lists each one's `sources` cite (a bloc's own members, the Council of the EU's, OFAC's, the UN Security Council's, the UN's M49 regions, and dictionaries for the regions' names).
+- [Wikidata](https://www.wikidata.org) (CC0): the countries, the currencies, their names and the countries' aliases.
 - [Wikipedia](https://www.wikipedia.org), where a currency's notes cite it (its symbols, some of the places that use it), and its flag articles, with [Flags of the World](https://www.crwflags.com/fotw/flags/)'s pages, where `scripts/flags.py` cites them for a colour or a measure a flag's law gives only as Pantone or CIE, or leaves out.
 - The [IANA time zone database](https://www.iana.org/time-zones) (public domain), release 2026f (`TZDB_VERSION`).
 - [google/region-flags](https://github.com/google/region-flags)' drawings at [`0e84c21`](https://github.com/google/region-flags/tree/0e84c211b1aa531d829867aab35bed35822796ff), Wikimedia Commons' own, each public domain or, for nine here (Armenia, Azerbaijan, Jersey, Kazakhstan, Moldova, Mexico, Malaysia, Serbia, Mayotte), exempt from copyright under its nation's law, as its [COPYING](https://github.com/google/region-flags/blob/gh-pages/COPYING) says; `data/flags.json` links each of the nine to its Commons page. Copyright aside, some countries restrict how their flag or arms may be used (in a trademark, say).

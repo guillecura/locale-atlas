@@ -50,6 +50,21 @@ final class AtlasTests: XCTestCase {
         XCTAssertEqual(LocaleAtlas.tzdbVersion, Self.golden["tzdb"] as? String)
     }
 
+    func testCountriesByNameAsTheWebAnswers() throws {
+        // Entry by entry, as written: names that differ only as Swift's == doesn't tell (Côte composed and decomposed)
+        // are each asked.
+        let golden = try XCTUnwrap(Self.golden["named"] as? [[String: Any]])
+        XCTAssertGreaterThan(golden.count, 2000)
+        for row in golden {
+            let name = try XCTUnwrap(row["name"] as? String)
+            let key = try XCTUnwrap(row["key"] as? String)
+            XCTAssertEqual(Array(LocaleAtlas.nameKey(name).unicodeScalars), Array(key.unicodeScalars), "key of \(name)")
+            assertSame(LocaleAtlas.Country(named: name)?.code, row["code"], name)
+        }
+        XCTAssertEqual(LocaleAtlas.Country(named: "Uruguay"), LocaleAtlas.Country("UY"))
+        XCTAssertNil(LocaleAtlas.Country(named: "UY"))
+    }
+
     func testCurrenciesAsTheWebAnswers() throws {
         let golden = try XCTUnwrap(Self.golden["currencies"] as? [String: Any])
         for (query, expected) in golden { assertSame(json(LocaleAtlas.Currency(query)), expected, query) }

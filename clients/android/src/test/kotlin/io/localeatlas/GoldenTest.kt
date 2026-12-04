@@ -1,8 +1,6 @@
 package io.localeatlas
 
 import java.io.File
-import org.json.JSONArray
-import org.json.JSONObject
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertThrows
@@ -10,17 +8,15 @@ import org.junit.Assert.assertTrue
 import org.junit.Test
 
 // The Kotlin API answers what test/golden.json says the JavaScript one answers (scripts/golden.ts writes it, and npm
-// test checks it is current): the same countries, currencies, names, languages, collections and flags.
+// test checks it is current): the same countries, currencies, names, languages, collections and flags. Read with the
+// library's own reader, which gives plain Kotlin: maps, lists, strings, numbers, booleans and nulls.
 class GoldenTest {
-    private val golden = JSONObject(File("../../test/golden.json").readText())
+    private val golden = Json.obj(Json.parse(File("../../test/golden.json").readText(), "test/golden.json"))
 
-    /** A JSON value as plain Kotlin: maps, lists, strings, numbers, booleans and nulls. */
-    private fun plain(v: Any?): Any? = when (v) {
-        null, JSONObject.NULL -> null
-        is JSONObject -> v.keys().asSequence().associateWith { plain(v.get(it)) }
-        is JSONArray -> List(v.length()) { plain(v.get(it)) }
-        else -> v
-    }
+    private fun Map<String, Any?>.obj(key: String) = Json.obj(getValue(key))
+    private fun Map<String, Any?>.array(key: String) = Json.array(getValue(key))
+    private fun Map<String, Any?>.string(key: String) = Json.string(getValue(key))
+    private fun Map<String, Any?>.strings(key: String) = array(key).map(Json::string)
 
     private fun natives(list: List<LocaleAtlas.NativeName>) = list.map { mapOf("lang" to it.lang, "name" to it.name) }
 
@@ -43,34 +39,43 @@ class GoldenTest {
 
     @Test
     fun countriesAsTheWebAnswers() {
-        val queries = golden.getJSONObject("countries")
-        for (q in queries.keys()) assertEquals(q, plain(queries.get(q)), json(LocaleAtlas.country(q)))
-        assertEquals(golden.getJSONObject("counts").getInt("countries"), LocaleAtlas.countries.size)
+        for ((q, expected) in golden.obj("countries")) assertEquals(q, expected, json(LocaleAtlas.country(q)))
+        assertEquals(Json.int(golden.obj("counts").getValue("countries")), LocaleAtlas.countries.size)
         assertEquals(LocaleAtlas.countries.map { it.code }.sorted(), LocaleAtlas.countries.map { it.code })
-        assertEquals(golden.getString("tzdb"), LocaleAtlas.tzdbVersion)
+        assertEquals(golden.string("tzdb"), LocaleAtlas.tzdbVersion)
+    }
+
+    @Test
+    fun countriesByNameAsTheWebAnswers() {
+        val rows = golden.array("named").map(Json::obj)
+        assertTrue(rows.size > 2000)
+        for (row in rows) {
+            val name = row.string("name")
+            assertEquals("key of $name", row.string("key"), LocaleAtlas.nameKey(name))
+            assertEquals(name, row.getValue("code"), LocaleAtlas.countryNamed(name)?.code)
+        }
+        assertEquals(LocaleAtlas.country("UY"), LocaleAtlas.countryNamed("Uruguay"))
+        assertEquals(null, LocaleAtlas.countryNamed("UY"))
     }
 
     @Test
     fun currenciesAsTheWebAnswers() {
-        val queries = golden.getJSONObject("currencies")
-        for (q in queries.keys()) assertEquals(q, plain(queries.get(q)), json(LocaleAtlas.currency(q)))
-        assertEquals(golden.getJSONObject("counts").getInt("currencies"), LocaleAtlas.currencies.size)
+        for ((q, expected) in golden.obj("currencies")) assertEquals(q, expected, json(LocaleAtlas.currency(q)))
+        assertEquals(Json.int(golden.obj("counts").getValue("currencies")), LocaleAtlas.currencies.size)
     }
 
     @Test
     fun namesAsTheWebAnswers() {
-        assertEquals(plain(golden.getJSONArray("languages")), LocaleAtlas.languages)
-        val all = golden.getJSONObject("names")
-        assertEquals(LocaleAtlas.languages.toSet(), all.keys().asSequence().toSet())
-        for (language in all.keys()) {
+        assertEquals(golden.strings("languages"), LocaleAtlas.languages)
+        val all = golden.obj("names")
+        assertEquals(LocaleAtlas.languages.toSet(), all.keys)
+        for (language in all.keys) {
             val names = LocaleAtlas.names(language)
             assertEquals(language, names.language)
-            val countries = all.getJSONObject(language).getJSONObject("countries")
-            for (q in countries.keys()) assertEquals("$language $q", plain(countries.get(q)), names.country(q))
-            val currencies = all.getJSONObject(language).getJSONObject("currencies")
-            for (q in currencies.keys()) assertEquals("$language $q", plain(currencies.get(q)), names.currency(q))
-            val collections = all.getJSONObject(language).getJSONObject("collections")
-            for (q in collections.keys()) assertEquals("$language $q", plain(collections.get(q)), names.collection(q))
+            val expected = all.obj(language)
+            for ((q, name) in expected.obj("countries")) assertEquals("$language $q", name, names.country(q))
+            for ((q, name) in expected.obj("currencies")) assertEquals("$language $q", name, names.currency(q))
+            for ((q, name) in expected.obj("collections")) assertEquals("$language $q", name, names.collection(q))
             // Every language names every code.
             for (c in LocaleAtlas.countries) assertNotNull("$language ${c.code}", names.country(c.code))
             for (c in LocaleAtlas.currencies) assertNotNull("$language ${c.code}", names.currency(c.code))
@@ -82,20 +87,18 @@ class GoldenTest {
 
     @Test
     fun languagesAsTheWebNegotiates() {
-        val rows = golden.getJSONArray("language")
-        assertTrue(rows.length() > 0)
-        for (i in 0 until rows.length()) {
-            val row = rows.getJSONObject(i)
-            @Suppress("UNCHECKED_CAST")
-            val preferred = plain(row.getJSONArray("preferred")) as List<String>
-            assertEquals(preferred.toString(), row.getString("language"), LocaleAtlas.language(preferred))
+        val rows = golden.array("language").map(Json::obj)
+        assertTrue(rows.isNotEmpty())
+        for (row in rows) {
+            val preferred = row.strings("preferred")
+            assertEquals(preferred.toString(), row.string("language"), LocaleAtlas.language(preferred))
         }
         assertEquals("zh-Hant", LocaleAtlas.names(listOf("ja", "zh-TW")).language)
     }
 
     @Test
     fun collectionsAsTheWebHasThem() {
-        val expected = plain(golden.getJSONArray("collections"))
+        val expected = golden.array("collections")
         val mine = LocaleAtlas.collections.map {
             mapOf(
                 "id" to it.id, "kind" to it.kind.id, "definition" to it.definition, "members" to it.members,
@@ -104,35 +107,32 @@ class GoldenTest {
             )
         }
         assertEquals(expected, mine)
-        val lookups = golden.getJSONObject("collection")
-        for (q in lookups.keys()) assertEquals(q, plain(lookups.get(q)), LocaleAtlas.collection(q)?.id)
-        assertEquals(golden.getString("collectionsAsOf"), LocaleAtlas.collectionsAsOf)
+        for ((q, id) in golden.obj("collection")) assertEquals(q, id, LocaleAtlas.collection(q)?.id)
+        assertEquals(golden.string("collectionsAsOf"), LocaleAtlas.collectionsAsOf)
     }
 
     @Test
     fun supportedAsTheWebAnswers() {
-        val rows = golden.getJSONArray("supported")
-        for (i in 0 until rows.length()) {
-            val row = rows.getJSONObject(i)
+        val rows = golden.array("supported").map(Json::obj)
+        assertTrue(rows.isNotEmpty())
+        for (row in rows) {
             // `include: null` is include left out.
-            @Suppress("UNCHECKED_CAST")
-            val include = plain(row.get("include")) as List<String>?
-            @Suppress("UNCHECKED_CAST")
-            val exclude = plain(row.getJSONArray("exclude")) as List<String>
-            if (row.isNull("codes")) {
+            val include = row.getValue("include")?.let { Json.array(it).map(Json::string) }
+            val exclude = row.strings("exclude")
+            if (row.getValue("codes") == null) {
                 assertThrows(IllegalArgumentException::class.java) { LocaleAtlas.supported(include, exclude) }
             } else {
-                assertEquals("$include $exclude", plain(row.getJSONArray("codes")), LocaleAtlas.supported(include, exclude).map { it.code })
+                assertEquals("$include $exclude", row.strings("codes"), LocaleAtlas.supported(include, exclude).map { it.code })
             }
         }
     }
 
     @Test
     fun flagsAsTheWebAnswers() {
-        val regions = golden.getJSONObject("currencyRegion")
-        assertEquals(LocaleAtlas.currencies.size, regions.length())
-        for (code in regions.keys()) assertEquals(code, plain(regions.get(code)), LocaleAtlas.currencyRegion(code))
-        assertEquals(plain(golden.getJSONArray("hasFlag")), LocaleAtlas.countries.filter { it.flag != null }.map { it.code })
+        val regions = golden.obj("currencyRegion")
+        assertEquals(LocaleAtlas.currencies.size, regions.size)
+        for ((code, region) in regions) assertEquals(code, region, LocaleAtlas.currencyRegion(code))
+        assertEquals(golden.strings("hasFlag"), LocaleAtlas.countries.filter { it.flag != null }.map { it.code })
     }
 
     @Test

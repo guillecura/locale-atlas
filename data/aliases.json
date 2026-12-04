@@ -1,0 +1,1389 @@
+{
+  "AD": [
+    { "name": "Principality of Andorra", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "Principado de Andorra", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "AE": [
+    { "name": "Emirates", "lang": "en", "kind": "short", "source": "WD en alias" },
+    { "name": "UAE", "lang": "en", "kind": "short", "source": "WD en P1813" },
+    { "name": "EAU", "lang": "es", "kind": "short", "source": "WD es P1813" }
+  ],
+  "AF": [
+    {
+      "name": "Islamic Emirate of Afghanistan",
+      "lang": "en",
+      "kind": "official",
+      "source": "WD en P1448",
+      "note": "the name the de facto authorities have used since August 2021; the package draws the Islamic Republic's flag, the one flown at the United Nations (data/flags.json)"
+    },
+    {
+      "name": "Islamic Republic of Afghanistan",
+      "lang": "en",
+      "kind": "official",
+      "source": "own",
+      "note": "the package's own choice: the state's name until August 2021, whose flag the package draws, the one flown at the United Nations (data/flags.json); Wikidata's Afghanistan (Q889) carries only the Islamic Emirate (WD en P1448)"
+    },
+    {
+      "name": "República Islámica de Afganistán",
+      "lang": "es",
+      "kind": "official",
+      "source": "own",
+      "note": "the package's own choice: Islamic Republic of Afghanistan in Spanish, as for the English name; Wikidata's Afghanistan (Q889) has no Spanish alias"
+    }
+  ],
+  "AL": [
+    { "name": "Republic of Albania", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República de Albania", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "AM": [
+    { "name": "Republic of Armenia", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República de Armenia", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "AO": [
+    { "name": "Republic of Angola", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República de Angola", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "AQ": [
+    { "name": "Antártica", "lang": "es", "kind": "short", "source": "WD es alias" }
+  ],
+  "AR": [
+    { "name": "Argentine Republic", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "Republic of Argentina", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "Nación Argentina", "lang": "es", "kind": "official", "source": "WD es alias" },
+    { "name": "República Argentina", "lang": "es", "kind": "official", "source": "WD es P1448" }
+  ],
+  "AS": [
+    { "name": "Territory of American Samoa", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "Samoa Estadounidense", "lang": "es", "kind": "short", "source": "WD es alias" }
+  ],
+  "AT": [
+    { "name": "Republic of Austria", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República de Austria", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "AU": [
+    { "name": "Commonwealth of Australia", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "Mancomunidad de Australia", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "AX": [
+    { "name": "Åland Islands", "lang": "en", "kind": "iso", "source": "WD en alias" },
+    { "name": "Islas Åland", "lang": "es", "kind": "short", "source": "WD es alias" }
+  ],
+  "AZ": [
+    { "name": "Republic of Azerbaijan", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República de Azerbaiyán", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "BA": [
+    { "name": "B&H", "lang": "en", "kind": "short", "source": "WD en P1813" },
+    { "name": "Bosnia-Herzegovina", "lang": "en", "kind": "short", "source": "WD en alias" }
+  ],
+  "BD": [
+    { "name": "People's Republic of Bangladesh", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República Popular de Bangladés", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "BE": [
+    { "name": "Kingdom of Belgium", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "Reino de Bélgica", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "BG": [
+    { "name": "Republic of Bulgaria", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República de Bulgaria", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "BH": [
+    { "name": "Kingdom of Bahrain", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "Reino de Baréin", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "BI": [
+    { "name": "Republic of Burundi", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República de Burundi", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "BJ": [
+    { "name": "Republic of Benin", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República de Benín", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "BL": [
+    { "name": "Collectivity of Saint Barthélemy", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "Saint Barth", "lang": "en", "kind": "short", "source": "WD en alias" },
+    { "name": "St. Barths", "lang": "en", "kind": "short", "source": "WD en alias" },
+    { "name": "St. Barts", "lang": "en", "kind": "short", "source": "WD en alias" },
+    { "name": "San Barthélemy", "lang": "es", "kind": "short", "source": "UN M49 es" }
+  ],
+  "BN": [
+    { "name": "Brunei Darussalam", "lang": "en", "kind": "iso", "source": "UN M49" }
+  ],
+  "BO": [
+    { "name": "Bolivia (Plurinational State of)", "lang": "en", "kind": "iso", "source": "WD en alias" },
+    { "name": "Plurinational State of Bolivia", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "Republic of Bolivia", "lang": "en", "kind": "former", "source": "WD en alias" },
+    { "name": "Bolivia (Estado Plurinacional de)", "lang": "es", "kind": "short", "source": "UN M49 es" },
+    { "name": "Estado Plurinacional de Bolivia", "lang": "es", "kind": "official", "source": "WD es P1448" },
+    { "name": "República de Bolivia", "lang": "es", "kind": "former", "source": "WD es alias" }
+  ],
+  "BQ": [
+    { "name": "BES Islands", "lang": "en", "kind": "short", "source": "WD en alias" },
+    { "name": "Bonaire, Sint Eustatius and Saba", "lang": "en", "kind": "iso", "source": "UN M49" },
+    { "name": "Bonaire, San Eustaquio y Saba", "lang": "es", "kind": "short", "source": "UN M49 es" },
+    { "name": "Islas BES", "lang": "es", "kind": "short", "source": "WD es alias" }
+  ],
+  "BR": [
+    { "name": "Federative Republic of Brazil", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República Federativa de Brasil", "lang": "es", "kind": "official", "source": "WD es alias" },
+    { "name": "República Federativa del Brasil", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "BS": [
+    { "name": "Commonwealth of The Bahamas", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "Mancomunidad de las Bahamas", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "BT": [
+    { "name": "Kingdom of Bhutan", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "Reino de Bután", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "BW": [
+    { "name": "Republic of Botswana", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República de Botsuana", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "BY": [
+    { "name": "Belorussia", "lang": "en", "kind": "former", "source": "WD en alias" },
+    { "name": "Byelorussia", "lang": "en", "kind": "former", "source": "WD en alias" },
+    { "name": "Republic of Belarus", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República de Belarús", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "CC": [
+    { "name": "Cocos Islands", "lang": "en", "kind": "short", "source": "WD en P1448" },
+    {
+      "name": "Territory of the Cocos (Keeling) Islands",
+      "lang": "en",
+      "kind": "official",
+      "source": "WD en alias"
+    },
+    { "name": "Islas Cocos (Keeling)", "lang": "es", "kind": "short", "source": "UN M49 es" }
+  ],
+  "CD": [
+    { "name": "Congo (Kinshasa)", "lang": "en", "kind": "short", "source": "WD en alias" },
+    {
+      "name": "Congo (the Democratic Republic of the)",
+      "lang": "en",
+      "kind": "iso",
+      "source": "own",
+      "note": "the package's own choice, for lists that write ISO 3166-1's short names: its short name in that form, not checked against ISO's own list; Wikidata does not carry it"
+    },
+    { "name": "DR Congo", "lang": "en", "kind": "short", "source": "WD en alias" },
+    { "name": "DRC", "lang": "en", "kind": "short", "source": "WD en P1813" },
+    {
+      "name": "Zaire",
+      "lang": "en",
+      "kind": "former",
+      "source": "own",
+      "note": "the package's own choice: its name from 1971 to 1997, still met; not among the country's names in Wikidata"
+    },
+    {
+      "name": "Congo (RD)",
+      "lang": "es",
+      "kind": "short",
+      "source": "own",
+      "note": "the package's own choice: the Spanish order of WD en alias DR Congo (RD, República Democrática), as WD es writes RDC"
+    },
+    { "name": "RDC", "lang": "es", "kind": "short", "source": "WD es P1813" }
+  ],
+  "CF": [
+    { "name": "CAR", "lang": "en", "kind": "short", "source": "WD en P1813" },
+    { "name": "RCA", "lang": "es", "kind": "short", "source": "WD es P1813" }
+  ],
+  "CG": [
+    { "name": "Congo", "lang": "en", "kind": "iso", "source": "WD en P1813" },
+    { "name": "Congo (Brazzaville)", "lang": "en", "kind": "short", "source": "WD en alias" }
+  ],
+  "CH": [
+    { "name": "Swiss Confederation", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "Confederación Helvética", "lang": "es", "kind": "official", "source": "WD es alias" },
+    { "name": "Confederación Suiza", "lang": "es", "kind": "official", "source": "WD es P1448" }
+  ],
+  "CI": [
+    { "name": "Ivory Coast", "lang": "en", "kind": "former", "source": "WD en label" },
+    { "name": "Republic of Côte d'Ivoire", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República de Costa de Marfil", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "CL": [
+    { "name": "Republic of Chile", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República de Chile", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "CM": [
+    { "name": "Republic of Cameroon", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República de Camerún", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "CN": [
+    { "name": "PR China", "lang": "en", "kind": "short", "source": "WD en alias" },
+    { "name": "PRC", "lang": "en", "kind": "short", "source": "WD en P1813" },
+    { "name": "People's Republic of China", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "RPC", "lang": "es", "kind": "short", "source": "WD es P1813" },
+    { "name": "República Popular China", "lang": "es", "kind": "official", "source": "WD es P1448" },
+    { "name": "República Popular de China", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "CO": [
+    { "name": "Republic of Colombia", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República de Colombia", "lang": "es", "kind": "official", "source": "WD es P1448" }
+  ],
+  "CP": [
+    {
+      "name": "Clipperton",
+      "lang": "en",
+      "kind": "short",
+      "source": "own",
+      "note": "the package's own choice: the island's name without Island, as the README writes it; Wikidata's Clipperton Island (Q161258) does not carry it"
+    }
+  ],
+  "CR": [
+    { "name": "Republic of Costa Rica", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República de Costa Rica", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "CU": [
+    { "name": "Republic of Cuba", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República de Cuba", "lang": "es", "kind": "official", "source": "WD es P1448" }
+  ],
+  "CV": [
+    { "name": "Cape Verde", "lang": "en", "kind": "former", "source": "WD en label" },
+    { "name": "Republic of Cabo Verde", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República de Cabo Verde", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "CX": [
+    { "name": "Territory of Christmas Island", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "Isla Christmas", "lang": "es", "kind": "short", "source": "WD es alias" }
+  ],
+  "CY": [
+    { "name": "Republic of Cyprus", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República de Chipre", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "CZ": [
+    { "name": "Czech Republic", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República Checa", "lang": "es", "kind": "official", "source": "WD es P1448" }
+  ],
+  "DE": [
+    { "name": "FRG", "lang": "en", "kind": "short", "source": "WD en alias" },
+    { "name": "Federal Republic of Germany", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República Federal de Alemania", "lang": "es", "kind": "official", "source": "WD es P1448" }
+  ],
+  "DJ": [
+    { "name": "Republic of Djibouti", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República de Yibuti", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "DK": [
+    {
+      "name": "Kingdom of Denmark",
+      "lang": "en",
+      "kind": "official",
+      "source": "own",
+      "note": "the package's own choice: the name of the realm DK is part of, with Greenland and the Faroe Islands, still written for it, as Kingdom of the Netherlands is for NL; Wikidata's Denmark (Q35) does not carry it"
+    },
+    {
+      "name": "Reino de Dinamarca",
+      "lang": "es",
+      "kind": "official",
+      "source": "own",
+      "note": "the package's own choice: Kingdom of Denmark in Spanish, still written for DK; Wikidata's Denmark (Q35) does not carry it"
+    }
+  ],
+  "DM": [
+    { "name": "Commonwealth of Dominica", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "Mancomunidad de Dominica", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "DZ": [
+    {
+      "name": "People's Democratic Republic of Algeria",
+      "lang": "en",
+      "kind": "official",
+      "source": "WD en P1448"
+    },
+    {
+      "name": "República Argelina Democrática y Popular",
+      "lang": "es",
+      "kind": "official",
+      "source": "WD es alias"
+    }
+  ],
+  "EC": [
+    { "name": "Republic of Ecuador", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República del Ecuador", "lang": "es", "kind": "official", "source": "WD es P1448" }
+  ],
+  "EE": [
+    { "name": "Republic of Estonia", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República de Estonia", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "EG": [
+    { "name": "Arab Republic of Egypt", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República Árabe de Egipto", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "ER": [
+    { "name": "State of Eritrea", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "Estado de Eritrea", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "ES": [
+    { "name": "Kingdom of Spain", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "Reino de España", "lang": "es", "kind": "official", "source": "WD es P1448" }
+  ],
+  "ET": [
+    {
+      "name": "Federal Democratic Republic of Ethiopia",
+      "lang": "en",
+      "kind": "official",
+      "source": "WD en alias"
+    },
+    {
+      "name": "República Democrática Federal de Etiopía",
+      "lang": "es",
+      "kind": "official",
+      "source": "WD es alias"
+    }
+  ],
+  "FI": [
+    { "name": "Republic of Finland", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República de Finlandia", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "FJ": [
+    { "name": "Republic of Fiji", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República de Fiyi", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "FK": [
+    {
+      "name": "Falkland Islands (the) [Malvinas]",
+      "lang": "en",
+      "kind": "iso",
+      "source": "own",
+      "note": "the package's own choice, for lists that write ISO 3166-1's short names: its short name in that form, not checked against ISO's own list; Wikidata does not carry it"
+    },
+    { "name": "Falklands", "lang": "en", "kind": "short", "source": "WD en alias" },
+    { "name": "Malvinas Islands", "lang": "en", "kind": "short", "source": "WD en alias" },
+    { "name": "Islas Malvinas (Falkland)", "lang": "es", "kind": "short", "source": "UN M49 es" },
+    {
+      "name": "Malvinas",
+      "lang": "es",
+      "kind": "short",
+      "source": "own",
+      "note": "the package's own choice: the Spanish short form, as Falklands (WD en alias) is the English one; Wikidata's Spanish names are Islas Malvinas and Islas Falklands"
+    }
+  ],
+  "FM": [
+    { "name": "Micronesia (Federated States of)", "lang": "en", "kind": "iso", "source": "UN M49" },
+    { "name": "Micronesia (Estados Federados de)", "lang": "es", "kind": "short", "source": "UN M49 es" }
+  ],
+  "FO": [
+    { "name": "Faroes", "lang": "en", "kind": "short", "source": "WD en alias" }
+  ],
+  "FR": [
+    { "name": "French Republic", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República Francesa", "lang": "es", "kind": "official", "source": "WD es P1448" }
+  ],
+  "GA": [
+    { "name": "Gabonese Republic", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República Gabonesa", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "GB": [
+    { "name": "Britain", "lang": "en", "kind": "short", "source": "WD en P1813" },
+    { "name": "Great Britain", "lang": "en", "kind": "short", "source": "WD en alias" },
+    {
+      "name": "UK",
+      "lang": "en",
+      "kind": "short",
+      "source": "WD en alias",
+      "note": "WD writes it 'the UK'; the key leaves the article out"
+    },
+    {
+      "name": "United Kingdom of Great Britain and Northern Ireland",
+      "lang": "en",
+      "kind": "official",
+      "source": "WD en P1448"
+    },
+    {
+      "name": "Gran Bretaña",
+      "lang": "es",
+      "kind": "short",
+      "source": "own",
+      "note": "the package's own choice: Great Britain (WD en alias) in Spanish, which uses it for the whole state too; WD es does not carry it"
+    },
+    {
+      "name": "Reino Unido de Gran Bretaña e Irlanda del Norte",
+      "lang": "es",
+      "kind": "official",
+      "source": "WD es P1448"
+    }
+  ],
+  "GE": [
+    { "name": "Republic of Georgia", "lang": "en", "kind": "former", "source": "WD en alias" },
+    { "name": "República de Georgia", "lang": "es", "kind": "former", "source": "WD es alias" }
+  ],
+  "GG": [
+    { "name": "Bailiwick of Guernsey", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "Bailía de Guernsey", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "GH": [
+    {
+      "name": "Republic of Ghana",
+      "lang": "en",
+      "kind": "official",
+      "source": "own",
+      "note": "the package's own choice: its official name, as in Spanish (República de Ghana, WD es alias); Wikidata's official name in English (WD en P1448) is Ghana alone"
+    },
+    { "name": "República de Ghana", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "GM": [
+    { "name": "Republic of The Gambia", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República de Gambia", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "GN": [
+    { "name": "Guinea-Conakry", "lang": "en", "kind": "short", "source": "WD en alias" },
+    { "name": "Republic of Guinea", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "Guinea-Conakri", "lang": "es", "kind": "short", "source": "WD es alias" },
+    { "name": "República de Guinea", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "GQ": [
+    { "name": "Republic of Equatorial Guinea", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República de Guinea Ecuatorial", "lang": "es", "kind": "official", "source": "WD es P1448" }
+  ],
+  "GR": [
+    { "name": "Hellenic Republic", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República Helénica", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "GS": [
+    {
+      "name": "Georgia del Sur y las Islas Sandwich del Sur",
+      "lang": "es",
+      "kind": "short",
+      "source": "WD es alias"
+    }
+  ],
+  "GT": [
+    { "name": "Republic of Guatemala", "lang": "en", "kind": "official", "source": "WD en alias" },
+    {
+      "name": "República de Guatemala",
+      "lang": "es",
+      "kind": "official",
+      "source": "own",
+      "note": "the package's own choice: its official name, as in English (Republic of Guatemala, WD en alias); Wikidata's official name in Spanish (WD es P1448) is Guatemala alone"
+    }
+  ],
+  "GW": [
+    { "name": "Republic of Guinea-Bissau", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República de Guinea-Bisáu", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "GY": [
+    { "name": "Co-operative Republic of Guyana", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República Cooperativa de Guyana", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "HK": [
+    {
+      "name": "China, Hong Kong Special Administrative Region",
+      "lang": "en",
+      "kind": "short",
+      "source": "UN M49"
+    },
+    { "name": "HKSAR", "lang": "en", "kind": "short", "source": "WD en P1813" },
+    { "name": "Hong Kong SAR", "lang": "en", "kind": "short", "source": "WD en alias" },
+    {
+      "name": "Hong Kong Special Administrative Region of the People's Republic of China",
+      "lang": "en",
+      "kind": "official",
+      "source": "WD en P1448"
+    },
+    { "name": "Hong Kong, China", "lang": "en", "kind": "short", "source": "WD en alias" },
+    {
+      "name": "China, región administrativa especial de Hong Kong",
+      "lang": "es",
+      "kind": "short",
+      "source": "UN M49 es"
+    }
+  ],
+  "HM": [
+    {
+      "name": "Territory of Heard Island and McDonald Islands",
+      "lang": "en",
+      "kind": "official",
+      "source": "WD en alias"
+    }
+  ],
+  "HN": [
+    { "name": "Republic of Honduras", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República de Honduras", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "HR": [
+    { "name": "Republic of Croatia", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República de Croacia", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "HT": [
+    { "name": "Republic of Haiti", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República de Haití", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "IC": [
+    { "name": "Canaries", "lang": "en", "kind": "short", "source": "WD en alias" },
+    { "name": "Islas Canarias", "lang": "es", "kind": "official", "source": "WD es P1448" }
+  ],
+  "ID": [
+    { "name": "Republic of Indonesia", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República de Indonesia", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "IE": [
+    {
+      "name": "Republic of Ireland",
+      "lang": "en",
+      "kind": "short",
+      "source": "WD en alias",
+      "note": "the state's description under the Republic of Ireland Act 1948; its name is Ireland"
+    },
+    {
+      "name": "República de Irlanda",
+      "lang": "es",
+      "kind": "short",
+      "source": "WD es alias",
+      "note": "the state's description under the Republic of Ireland Act 1948; its name is Ireland"
+    }
+  ],
+  "IL": [
+    { "name": "State of Israel", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "Estado de Israel", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "IN": [
+    { "name": "Republic of India", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República de la India", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "IO": [
+    { "name": "Islas Chagos", "lang": "es", "kind": "short", "source": "WD es alias" }
+  ],
+  "IQ": [
+    { "name": "Republic of Iraq", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República de Irak", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "IR": [
+    { "name": "Iran (Islamic Republic of)", "lang": "en", "kind": "iso", "source": "UN M49" },
+    { "name": "Islamic Republic of Iran", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "Irán (República Islámica del)", "lang": "es", "kind": "short", "source": "UN M49 es" },
+    { "name": "República Islámica de Irán", "lang": "es", "kind": "official", "source": "WD es alias" },
+    { "name": "República Islámica del Irán", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "IS": [
+    { "name": "Republic of Iceland", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República de Islandia", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "IT": [
+    { "name": "Italian Republic", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República Italiana", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "JE": [
+    { "name": "Bailía de Jersey", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "JO": [
+    { "name": "Hashemite Kingdom of Jordan", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "Reino Hachemita de Jordania", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "KE": [
+    { "name": "Republic of Kenya", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República de Kenia", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "KG": [
+    { "name": "Kyrgyz Republic", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República Kirguisa", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "KH": [
+    { "name": "Kampuchea", "lang": "en", "kind": "former", "source": "WD en alias" },
+    { "name": "Kingdom of Cambodia", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "Reino de Camboya", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "KI": [
+    { "name": "Republic of Kiribati", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República de Kiribati", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "KM": [
+    { "name": "Union of the Comoros", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "Unión de las Comoras", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "KN": [
+    {
+      "name": "Federation of Saint Kitts and Nevis",
+      "lang": "en",
+      "kind": "official",
+      "source": "WD en alias"
+    },
+    { "name": "Saint Christopher and Nevis", "lang": "en", "kind": "official", "source": "WD en alias" },
+    {
+      "name": "Federación de San Cristóbal y Nieves",
+      "lang": "es",
+      "kind": "official",
+      "source": "WD es alias"
+    },
+    { "name": "Saint Kitts y Nevis", "lang": "es", "kind": "short", "source": "UN M49 es" }
+  ],
+  "KP": [
+    { "name": "DPR Korea", "lang": "en", "kind": "short", "source": "WD en alias" },
+    { "name": "DPRK", "lang": "en", "kind": "short", "source": "WD en P1813" },
+    {
+      "name": "Democratic People's Republic of Korea",
+      "lang": "en",
+      "kind": "official",
+      "source": "WD en P1448"
+    },
+    {
+      "name": "Korea (the Democratic People's Republic of)",
+      "lang": "en",
+      "kind": "iso",
+      "source": "own",
+      "note": "the package's own choice, for lists that write ISO 3166-1's short names: its short name in that form, not checked against ISO's own list; Wikidata does not carry it"
+    },
+    { "name": "N. Korea", "lang": "en", "kind": "short", "source": "WD en alias" },
+    { "name": "Norcorea", "lang": "es", "kind": "short", "source": "WD es alias" },
+    { "name": "RPDC", "lang": "es", "kind": "short", "source": "WD es P1813" },
+    {
+      "name": "República Popular Democrática de Corea",
+      "lang": "es",
+      "kind": "official",
+      "source": "WD es P1448"
+    }
+  ],
+  "KR": [
+    {
+      "name": "Korea, Republic of",
+      "lang": "en",
+      "kind": "iso",
+      "source": "own",
+      "note": "the package's own choice, for lists that write ISO 3166-1's short names: WD en P1448 Republic of Korea, inverted, not checked against ISO's own list"
+    },
+    { "name": "ROK", "lang": "en", "kind": "short", "source": "WD en P1813" },
+    { "name": "Republic of Korea", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "S. Korea", "lang": "en", "kind": "short", "source": "WD en alias" },
+    { "name": "República de Corea", "lang": "es", "kind": "official", "source": "WD es alias" },
+    { "name": "Surcorea", "lang": "es", "kind": "short", "source": "WD es alias" }
+  ],
+  "KW": [
+    { "name": "State of Kuwait", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "Estado de Kuwait", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "KY": [
+    { "name": "Caymans", "lang": "en", "kind": "short", "source": "WD en alias" }
+  ],
+  "KZ": [
+    { "name": "Republic of Kazakhstan", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "Kazajstán", "lang": "es", "kind": "short", "source": "UN M49 es" },
+    { "name": "República de Kazajistán", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "LA": [
+    { "name": "Lao PDR", "lang": "en", "kind": "short", "source": "WD en alias" },
+    { "name": "Lao People's Democratic Republic", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República Democrática Popular Lao", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "LB": [
+    { "name": "Lebanese Republic", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República Libanesa", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "LI": [
+    { "name": "Principality of Liechtenstein", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "Principado de Liechtenstein", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "LK": [
+    {
+      "name": "Ceylon",
+      "lang": "en",
+      "kind": "former",
+      "source": "own",
+      "note": "the package's own choice: its name until 1972, still met, as Spanish has Ceilán (WD es alias); WD en does not carry it"
+    },
+    {
+      "name": "Democratic Socialist Republic of Sri Lanka",
+      "lang": "en",
+      "kind": "official",
+      "source": "WD en alias"
+    },
+    { "name": "Ceilán", "lang": "es", "kind": "former", "source": "WD es alias" },
+    {
+      "name": "República Democrática Socialista de Sri Lanka",
+      "lang": "es",
+      "kind": "official",
+      "source": "WD es alias"
+    }
+  ],
+  "LR": [
+    { "name": "Republic of Liberia", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República de Liberia", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "LS": [
+    { "name": "Kingdom of Lesotho", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "Reino de Lesoto", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "LT": [
+    { "name": "Republic of Lithuania", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República de Lituania", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "LU": [
+    { "name": "Grand Duchy of Luxembourg", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "Gran Ducado de Luxemburgo", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "LV": [
+    { "name": "Republic of Latvia", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República de Letonia", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "LY": [
+    { "name": "State of Libya", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "Estado de Libia", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "MA": [
+    { "name": "Kingdom of Morocco", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "Reino de Marruecos", "lang": "es", "kind": "official", "source": "WD es P1448" }
+  ],
+  "MC": [
+    { "name": "Principality of Monaco", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "Principado de Mónaco", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "MD": [
+    {
+      "name": "Moldova, Republic of",
+      "lang": "en",
+      "kind": "iso",
+      "source": "own",
+      "note": "the package's own choice, for lists that write ISO 3166-1's short names: WD en alias Republic of Moldova, inverted, not checked against ISO's own list"
+    },
+    { "name": "Republic of Moldova", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República de Moldova", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "MF": [
+    { "name": "Collectivity of Saint Martin", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "Saint Martin (French part)", "lang": "en", "kind": "iso", "source": "WD en alias" },
+    { "name": "Colectividad de San Martín", "lang": "es", "kind": "official", "source": "WD es alias" },
+    { "name": "San Martín (parte francesa)", "lang": "es", "kind": "short", "source": "UN M49 es" }
+  ],
+  "MG": [
+    { "name": "Republic of Madagascar", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República de Madagascar", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "MH": [
+    { "name": "Republic of the Marshall Islands", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República de las Islas Marshall", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "MK": [
+    { "name": "FYR Macedonia", "lang": "en", "kind": "former", "source": "WD en alias" },
+    {
+      "name": "Former Yugoslav Republic of Macedonia",
+      "lang": "en",
+      "kind": "former",
+      "source": "WD en alias"
+    },
+    { "name": "Macedonia", "lang": "en", "kind": "former", "source": "WD en alias" },
+    {
+      "name": "Macedonia (the former Yugoslav Republic of)",
+      "lang": "en",
+      "kind": "iso",
+      "source": "own",
+      "note": "the package's own choice, for lists that write ISO 3166-1's short names from before the country became North Macedonia in 2019: its short name in that form, not checked against ISO's own list; Wikidata does not carry it"
+    },
+    { "name": "Republic of Macedonia", "lang": "en", "kind": "former", "source": "WD en alias" },
+    { "name": "Republic of North Macedonia", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "Ex República Yugoslava de Macedonia", "lang": "es", "kind": "former", "source": "WD es alias" },
+    { "name": "República de Macedonia", "lang": "es", "kind": "former", "source": "WD es alias" },
+    { "name": "República de Macedonia del Norte", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "ML": [
+    { "name": "Republic of Mali", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República de Malí", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "MM": [
+    { "name": "Burma", "lang": "en", "kind": "former", "source": "WD en P1813 ended 1989" },
+    { "name": "Republic of the Union of Myanmar", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República de la Unión de Myanmar", "lang": "es", "kind": "official", "source": "WD es P1448" }
+  ],
+  "MO": [
+    {
+      "name": "China, Macao Special Administrative Region",
+      "lang": "en",
+      "kind": "short",
+      "source": "UN M49"
+    },
+    { "name": "Macao SAR", "lang": "en", "kind": "short", "source": "WD en alias" },
+    {
+      "name": "Macao Special Administrative Region of the People's Republic of China",
+      "lang": "en",
+      "kind": "official",
+      "source": "WD en alias"
+    },
+    { "name": "Macau SAR", "lang": "en", "kind": "short", "source": "WD en alias" },
+    {
+      "name": "China, región administrativa especial de Macao",
+      "lang": "es",
+      "kind": "short",
+      "source": "UN M49 es"
+    }
+  ],
+  "MP": [
+    { "name": "CNMI", "lang": "en", "kind": "short", "source": "WD en P1813" },
+    {
+      "name": "Commonwealth of the Northern Mariana Islands",
+      "lang": "en",
+      "kind": "official",
+      "source": "WD en P1448"
+    },
+    { "name": "Northern Marianas", "lang": "en", "kind": "short", "source": "WD en alias" },
+    { "name": "Islas Marianas Septentrionales", "lang": "es", "kind": "short", "source": "WD es alias" }
+  ],
+  "MR": [
+    { "name": "Islamic Republic of Mauritania", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República Islámica de Mauritania", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "MT": [
+    { "name": "Republic of Malta", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República de Malta", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "MU": [
+    { "name": "Republic of Mauritius", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República de Mauricio", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "MV": [
+    { "name": "Republic of Maldives", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República de Maldivas", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "MW": [
+    { "name": "Republic of Malawi", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República de Malaui", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "MX": [
+    { "name": "United Mexican States", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "Estados Unidos Mexicanos", "lang": "es", "kind": "official", "source": "WD es P1448" },
+    { "name": "República Mexicana", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "MZ": [
+    { "name": "Republic of Mozambique", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República de Mozambique", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "NA": [
+    { "name": "Republic of Namibia", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República de Namibia", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "NE": [
+    { "name": "Republic of the Niger", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República del Níger", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "NF": [
+    { "name": "Territory of Norfolk Island", "lang": "en", "kind": "official", "source": "WD en P1448" }
+  ],
+  "NG": [
+    { "name": "Federal Republic of Nigeria", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República Federal de Nigeria", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "NI": [
+    { "name": "Republic of Nicaragua", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República de Nicaragua", "lang": "es", "kind": "official", "source": "WD es P1448" }
+  ],
+  "NL": [
+    {
+      "name": "Holland",
+      "lang": "en",
+      "kind": "short",
+      "source": "own",
+      "note": "the package's own choice: Holland is two of its provinces, but English uses the name for the whole country too, as Spanish does Holanda (WD es alias); WD en does not carry it"
+    },
+    {
+      "name": "Kingdom of the Netherlands",
+      "lang": "en",
+      "kind": "official",
+      "source": "own",
+      "note": "the package's own choice: the name of the state NL is part of, still written for it; Wikidata gives it to the Kingdom (Q29999), not to the Netherlands (Q55)"
+    },
+    { "name": "Netherlands (Kingdom of the)", "lang": "en", "kind": "iso", "source": "UN M49" },
+    {
+      "name": "Holanda",
+      "lang": "es",
+      "kind": "short",
+      "source": "WD es alias",
+      "note": "Holland is two of its provinces, but Spanish uses the name for the whole country"
+    },
+    { "name": "Países Bajos (Reino de los)", "lang": "es", "kind": "short", "source": "UN M49 es" },
+    {
+      "name": "Reino de los Países Bajos",
+      "lang": "es",
+      "kind": "official",
+      "source": "own",
+      "note": "the package's own choice: Kingdom of the Netherlands in Spanish, still written for NL; Wikidata gives it to the Kingdom (Q29999), not to the Netherlands (Q55)"
+    }
+  ],
+  "NO": [
+    { "name": "Kingdom of Norway", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "Reino de Noruega", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "NP": [
+    {
+      "name": "Federal Democratic Republic of Nepal",
+      "lang": "en",
+      "kind": "official",
+      "source": "WD en alias"
+    },
+    {
+      "name": "República Federal Democrática de Nepal",
+      "lang": "es",
+      "kind": "official",
+      "source": "WD es alias"
+    }
+  ],
+  "NR": [
+    { "name": "Republic of Naoero", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "Republic of Nauru", "lang": "en", "kind": "former", "source": "WD en P1448 ended 2026" },
+    { "name": "República de Naoero", "lang": "es", "kind": "official", "source": "WD es alias" },
+    { "name": "República de Nauru", "lang": "es", "kind": "former", "source": "WD es alias" }
+  ],
+  "NZ": [
+    { "name": "Nueva Zelandia", "lang": "es", "kind": "short", "source": "WD es alias" }
+  ],
+  "OM": [
+    { "name": "Sultanate of Oman", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "Sultanato de Omán", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "PA": [
+    { "name": "Republic of Panama", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República de Panamá", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "PE": [
+    { "name": "Republic of Peru", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República del Perú", "lang": "es", "kind": "official", "source": "WD es P1448" }
+  ],
+  "PG": [
+    {
+      "name": "Independent State of Papua New Guinea",
+      "lang": "en",
+      "kind": "official",
+      "source": "WD en alias"
+    },
+    {
+      "name": "Estado Independiente de Papúa Nueva Guinea",
+      "lang": "es",
+      "kind": "official",
+      "source": "WD es alias"
+    }
+  ],
+  "PH": [
+    { "name": "Republic of the Philippines", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República de Filipinas", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "PK": [
+    { "name": "Islamic Republic of Pakistan", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República Islámica del Pakistán", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "PL": [
+    { "name": "Republic of Poland", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República de Polonia", "lang": "es", "kind": "official", "source": "WD es P1448" }
+  ],
+  "PM": [
+    {
+      "name": "Territorial Collectivity of Saint Pierre and Miquelon",
+      "lang": "en",
+      "kind": "official",
+      "source": "WD en alias"
+    }
+  ],
+  "PN": [
+    { "name": "Pitcairn", "lang": "en", "kind": "iso", "source": "WD en P1448" },
+    {
+      "name": "Pitcairn, Henderson, Ducie and Oeno Islands",
+      "lang": "en",
+      "kind": "official",
+      "source": "WD en alias"
+    }
+  ],
+  "PR": [
+    { "name": "Commonwealth of Puerto Rico", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    {
+      "name": "Estado Libre Asociado de Puerto Rico",
+      "lang": "es",
+      "kind": "official",
+      "source": "WD es P1448"
+    }
+  ],
+  "PS": [
+    {
+      "name": "Palestine, State of",
+      "lang": "en",
+      "kind": "iso",
+      "source": "own",
+      "note": "the package's own choice, for lists that write ISO 3166-1's short names: WD en alias State of Palestine, inverted, not checked against ISO's own list"
+    },
+    { "name": "State of Palestine", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "Estado de Palestina", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "PT": [
+    { "name": "Portuguese Republic", "lang": "en", "kind": "official", "source": "WD en alias" },
+    {
+      "name": "República Portuguesa",
+      "lang": "es",
+      "kind": "official",
+      "source": "own",
+      "note": "the package's own choice: its official name, written in Spanish as in Portuguese, as in English (Portuguese Republic, WD en alias); Wikidata's Spanish alias is República de Portugal, not the official form"
+    }
+  ],
+  "PW": [
+    { "name": "Republic of Palau", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República de Palaos", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "PY": [
+    { "name": "Republic of Paraguay", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República de Paraguay", "lang": "es", "kind": "official", "source": "WD es alias" },
+    { "name": "República del Paraguay", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "QA": [
+    { "name": "State of Qatar", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "Estado de Catar", "lang": "es", "kind": "official", "source": "WD es alias" },
+    { "name": "Estado de Qatar", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "RE": [
+    { "name": "Reunion Island", "lang": "en", "kind": "short", "source": "WD en alias" }
+  ],
+  "RS": [
+    { "name": "Republic of Serbia", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República de Serbia", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "RU": [
+    { "name": "Russian Federation", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "Federación Rusa", "lang": "es", "kind": "official", "source": "WD es alias" },
+    { "name": "Federación de Rusia", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "RW": [
+    { "name": "Republic of Rwanda", "lang": "en", "kind": "official", "source": "WD en P1448" }
+  ],
+  "SA": [
+    { "name": "Kingdom of Saudi Arabia", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "Saudi", "lang": "en", "kind": "short", "source": "WD en alias" },
+    { "name": "Reino de Arabia Saudita", "lang": "es", "kind": "official", "source": "WD es alias" },
+    { "name": "Reino de Arabia Saudí", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "SC": [
+    { "name": "Republic of Seychelles", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República de las Seychelles", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "SD": [
+    { "name": "Republic of the Sudan", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República de Sudán", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "SE": [
+    { "name": "Kingdom of Sweden", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "Reino de Suecia", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "SG": [
+    { "name": "Republic of Singapore", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República de Singapur", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "SH": [
+    { "name": "St Helena", "lang": "en", "kind": "short", "source": "WD en P1813" },
+    { "name": "Santa Elena", "lang": "es", "kind": "short", "source": "WD es alias" }
+  ],
+  "SI": [
+    { "name": "Republic of Slovenia", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República de Eslovenia", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "SJ": [
+    { "name": "Svalbard and Jan Mayen Islands", "lang": "en", "kind": "short", "source": "UN M49" },
+    { "name": "Islas Svalbard y Jan Mayen", "lang": "es", "kind": "short", "source": "UN M49 es" }
+  ],
+  "SK": [
+    { "name": "Slovak Republic", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República Eslovaca", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "SL": [
+    { "name": "Republic of Sierra Leone", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República de Sierra Leona", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "SM": [
+    {
+      "name": "Most Serene Republic of San Marino",
+      "lang": "en",
+      "kind": "official",
+      "source": "WD en alias"
+    },
+    {
+      "name": "Republic of San Marino",
+      "lang": "en",
+      "kind": "official",
+      "source": "own",
+      "note": "the package's own choice: its official name, Repubblica di San Marino, in English, as in Spanish (República de San Marino, WD es alias); Wikidata's English aliases have only the traditional Most Serene Republic of San Marino"
+    },
+    { "name": "República de San Marino", "lang": "es", "kind": "official", "source": "WD es alias" },
+    {
+      "name": "Serenísima República de San Marino",
+      "lang": "es",
+      "kind": "official",
+      "source": "WD es alias"
+    }
+  ],
+  "SN": [
+    { "name": "Republic of Senegal", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República de Senegal", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "SO": [
+    { "name": "Federal Republic of Somalia", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República Federal de Somalia", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "SR": [
+    { "name": "Republic of Suriname", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República de Surinam", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "SS": [
+    { "name": "Republic of South Sudan", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República de Sudán del Sur", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "ST": [
+    {
+      "name": "Democratic Republic of São Tomé and Príncipe",
+      "lang": "en",
+      "kind": "official",
+      "source": "WD en alias"
+    },
+    {
+      "name": "República Democrática de Santo Tomé y Príncipe",
+      "lang": "es",
+      "kind": "official",
+      "source": "WD es alias"
+    }
+  ],
+  "SV": [
+    { "name": "Republic of El Salvador", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República de El Salvador", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "SX": [
+    { "name": "Sint Maarten (Dutch part)", "lang": "en", "kind": "iso", "source": "WD en alias" },
+    { "name": "San Martín (parte Holandesa)", "lang": "es", "kind": "short", "source": "UN M49 es" }
+  ],
+  "SY": [
+    { "name": "Syrian Arab Republic", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República Árabe Siria", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "SZ": [
+    { "name": "Kingdom of Eswatini", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "Kingdom of Swaziland", "lang": "en", "kind": "former", "source": "WD en alias" },
+    {
+      "name": "Swaziland",
+      "lang": "en",
+      "kind": "former",
+      "source": "own",
+      "note": "the package's own choice: its English name before it became Eswatini in 2018, still met; Wikidata carries only Kingdom of Swaziland (WD en alias)"
+    },
+    { "name": "Reino de Esuatini", "lang": "es", "kind": "official", "source": "WD es alias" },
+    { "name": "Reino de Suazilandia", "lang": "es", "kind": "former", "source": "WD es alias" },
+    { "name": "Suazilandia", "lang": "es", "kind": "former", "source": "WD es label" }
+  ],
+  "TC": [
+    { "name": "Turks and Caicos", "lang": "en", "kind": "short", "source": "WD en alias" }
+  ],
+  "TD": [
+    { "name": "Republic of Chad", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República de Chad", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "TF": [
+    { "name": "French Southern Territories", "lang": "en", "kind": "iso", "source": "WD en alias" },
+    {
+      "name": "Territorio de las Tierras Australes Francesas",
+      "lang": "es",
+      "kind": "short",
+      "source": "UN M49 es"
+    },
+    { "name": "Territorios Australes Franceses", "lang": "es", "kind": "short", "source": "WD es alias" }
+  ],
+  "TG": [
+    { "name": "Togolese Republic", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República Togolesa", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "TH": [
+    { "name": "Kingdom of Thailand", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "Reino de Tailandia", "lang": "es", "kind": "official", "source": "WD es P1448" }
+  ],
+  "TJ": [
+    { "name": "Republic of Tajikistan", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República de Tayikistán", "lang": "es", "kind": "official", "source": "WD es P1448" }
+  ],
+  "TL": [
+    {
+      "name": "Democratic Republic of Timor-Leste",
+      "lang": "en",
+      "kind": "official",
+      "source": "WD en alias"
+    },
+    { "name": "East Timor", "lang": "en", "kind": "former", "source": "WD en alias" },
+    {
+      "name": "República Democrática de Timor Oriental",
+      "lang": "es",
+      "kind": "official",
+      "source": "WD es alias"
+    }
+  ],
+  "TN": [
+    { "name": "Republic of Tunisia", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "Tunisian Republic", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República Tunecina", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "TO": [
+    { "name": "Kingdom of Tonga", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "Reino de Tonga", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "TR": [
+    { "name": "Republic of Turkey", "lang": "en", "kind": "former", "source": "WD en alias" },
+    { "name": "Republic of Türkiye", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "Turkey", "lang": "en", "kind": "former", "source": "WD en label" },
+    { "name": "República de Turquía", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "TT": [
+    { "name": "Republic of Trinidad and Tobago", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República de Trinidad y Tobago", "lang": "es", "kind": "official", "source": "WD es alias" },
+    { "name": "Trinidad y Tabago", "lang": "es", "kind": "short", "source": "WD es alias" }
+  ],
+  "TW": [
+    { "name": "Chinese Taipei", "lang": "en", "kind": "short", "source": "WD en alias" },
+    { "name": "ROC", "lang": "en", "kind": "short", "source": "WD en P1813" },
+    { "name": "Republic of China", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "China Taipéi", "lang": "es", "kind": "short", "source": "WD es alias" },
+    { "name": "República de China", "lang": "es", "kind": "official", "source": "WD es label" }
+  ],
+  "TZ": [
+    { "name": "Tanzania, United Republic of", "lang": "en", "kind": "iso", "source": "WD en alias" },
+    { "name": "United Republic of Tanzania", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República Unida de Tanzania", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "UG": [
+    { "name": "Republic of Uganda", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República de Uganda", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "UM": [
+    { "name": "U.S. Minor Outlying Islands", "lang": "en", "kind": "short", "source": "WD en alias" },
+    {
+      "name": "Islas menores alejadas de Estados Unidos",
+      "lang": "es",
+      "kind": "short",
+      "source": "UN M49 es"
+    },
+    { "name": "Islas ultramarinas de Estados Unidos", "lang": "es", "kind": "short", "source": "WD es label" }
+  ],
+  "UN": [
+    { "name": "NN. UU.", "lang": "es", "kind": "short", "source": "WD es alias" },
+    { "name": "ONU", "lang": "es", "kind": "short", "source": "WD es P1813" },
+    {
+      "name": "Organización de las Naciones Unidas",
+      "lang": "es",
+      "kind": "official",
+      "source": "WD es P1448"
+    }
+  ],
+  "US": [
+    { "name": "U.S.", "lang": "en", "kind": "short", "source": "WD en P1813" },
+    { "name": "USA", "lang": "en", "kind": "short", "source": "WD en P1813" },
+    { "name": "United States of America", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    {
+      "name": "EE. UU.",
+      "lang": "es",
+      "kind": "short",
+      "source": "own",
+      "note": "the package's own choice: WD es P1813 EE.UU. with a space after the first full stop, as it is also written, which makes another key"
+    },
+    { "name": "EE.UU.", "lang": "es", "kind": "short", "source": "WD es P1813" },
+    { "name": "Estados Unidos de América", "lang": "es", "kind": "official", "source": "WD es P1448" }
+  ],
+  "UY": [
+    { "name": "Eastern Republic of Uruguay", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "Oriental Republic of Uruguay", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República Oriental de Uruguay", "lang": "es", "kind": "official", "source": "WD es alias" },
+    {
+      "name": "República Oriental del Uruguay",
+      "lang": "es",
+      "kind": "official",
+      "source": "WD es P1448",
+      "note": "WD writes it 'Repúbilca', a typo"
+    }
+  ],
+  "UZ": [
+    { "name": "Republic of Uzbekistan", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República de Uzbekistán", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "VA": [
+    { "name": "Holy See", "lang": "en", "kind": "iso", "source": "WD en alias" },
+    {
+      "name": "Holy See (Vatican City State)",
+      "lang": "en",
+      "kind": "iso",
+      "source": "own",
+      "note": "the package's own choice, for lists that write ISO 3166-1's short names in an older form: WD en aliases Holy See and Vatican City State, together, not checked against ISO's own list"
+    },
+    { "name": "Vatican City State", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "Estado de la Ciudad del Vaticano", "lang": "es", "kind": "official", "source": "WD es alias" },
+    {
+      "name": "Santa Sede",
+      "lang": "es",
+      "kind": "short",
+      "source": "WD es alias",
+      "note": "the Holy See in Spanish"
+    }
+  ],
+  "VE": [
+    { "name": "Bolivarian Republic of Venezuela", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "Republic of Venezuela", "lang": "en", "kind": "former", "source": "WD en alias" },
+    { "name": "Venezuela (Bolivarian Republic of)", "lang": "en", "kind": "iso", "source": "UN M49" },
+    {
+      "name": "República Bolivariana de Venezuela",
+      "lang": "es",
+      "kind": "official",
+      "source": "WD es P1448"
+    },
+    { "name": "República de Venezuela", "lang": "es", "kind": "former", "source": "WD es alias" },
+    { "name": "Venezuela (República Bolivariana de)", "lang": "es", "kind": "short", "source": "UN M49 es" }
+  ],
+  "VG": [
+    { "name": "B.V.I.", "lang": "en", "kind": "short", "source": "WD en alias" },
+    {
+      "name": "Virgin Islands (British)",
+      "lang": "en",
+      "kind": "iso",
+      "source": "own",
+      "note": "the package's own choice, for lists that write ISO 3166-1's short names: its short name in that form, not checked against ISO's own list; Wikidata does not carry it"
+    }
+  ],
+  "VI": [
+    { "name": "U.S. Virgin Islands", "lang": "en", "kind": "short", "source": "WD en P1448" },
+    { "name": "USVI", "lang": "en", "kind": "short", "source": "WD en P1813" },
+    {
+      "name": "Virgin Islands (U.S.)",
+      "lang": "en",
+      "kind": "iso",
+      "source": "own",
+      "note": "the package's own choice, for lists that write ISO 3166-1's short names: its short name in that form, not checked against ISO's own list; Wikidata does not carry it"
+    },
+    {
+      "name": "Virgin Islands of the United States",
+      "lang": "en",
+      "kind": "official",
+      "source": "WD en alias"
+    },
+    { "name": "Islas Vírgenes Estadounidenses", "lang": "es", "kind": "short", "source": "WD es alias" }
+  ],
+  "VN": [
+    { "name": "Socialist Republic of Viet Nam", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "Socialist Republic of Vietnam", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República Socialista de Vietnam", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "VU": [
+    { "name": "Republic of Vanuatu", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República de Vanuatu", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "WF": [
+    { "name": "Wallis and Futuna Islands", "lang": "en", "kind": "short", "source": "WD en alias" },
+    { "name": "Islas Wallis y Futuna", "lang": "es", "kind": "short", "source": "WD es alias" }
+  ],
+  "WS": [
+    { "name": "Independent State of Samoa", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "Western Samoa", "lang": "en", "kind": "former", "source": "WD en P1448 ended 1997" },
+    { "name": "Estado Independiente de Samoa", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "XK": [
+    { "name": "Republic of Kosovo", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República de Kosovo", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "YE": [
+    { "name": "Republic of Yemen", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República de Yemen", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "ZA": [
+    { "name": "RSA", "lang": "en", "kind": "short", "source": "WD en P1813" },
+    { "name": "Republic of South Africa", "lang": "en", "kind": "official", "source": "WD en P1448" },
+    { "name": "República de Sudáfrica", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "ZM": [
+    { "name": "Republic of Zambia", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República de Zambia", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ],
+  "ZW": [
+    { "name": "Republic of Zimbabwe", "lang": "en", "kind": "official", "source": "WD en alias" },
+    { "name": "República de Zimbabue", "lang": "es", "kind": "official", "source": "WD es alias" }
+  ]
+}

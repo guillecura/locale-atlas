@@ -6,7 +6,8 @@
  *   node scripts/data.ts              # after changing data/: checks it, then writes what changed
  *   node scripts/data.ts --check      # changes nothing; fails, naming the files, if data/ breaks a rule or a copy is stale
  *   node scripts/data.ts --release    # --check, and what a release needs besides: no fixture, sources for every
- *                                     # collection, a flag for every region, no currency note with an open DOUBT
+ *                                     # collection, a flag for every region, no currency note with an open DOUBT, no
+ *                                     # alias whose source is pending
  *
  * The rules (data/README.md says each file's shape): every field has its type, every code is well formed and sorted;
  * every reference resolves (a country's currencies, a currency's countries and flag, a collection's members, every name
@@ -15,11 +16,15 @@
  * several places share but the euro, and the flag of a place that uses it); no two currencies with one international
  * symbol unless one is the other's market code; English names every country, currency and collection, each country as
  * it asked (ENGLISH_REQUESTED) and none starting with "The"; each language's copy is whole, English where it has no
- * name; and no file in data/ names what FORBIDDEN lists, nor the flag drawings' repository (CREDITS_ONLY).
+ * name; every alias well formed and sorted (an own one's note saying so, and an own ISO form's that ISO's list did not
+ * check it), none the name of another country, nor one its own country already has, nor another country's code, and
+ * every country reachable by a name (`namedIndex`); and no file in data/ names what FORBIDDEN lists, nor the flag
+ * drawings' repository (CREDITS_ONLY).
  */
 import { existsSync, readFileSync, readdirSync, writeFileSync, mkdirSync, rmSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { nameKey } from "../src/name-key.ts";
 
 const ROOT = fileURLToPath(new URL("../", import.meta.url));
 
@@ -41,6 +46,25 @@ export interface NativeName {
   lang: string;
   name: string;
 }
+
+/** What an alias is: data/README.md says each. */
+export const ALIAS_KINDS = ["former", "official", "iso", "short"] as const;
+/** How the note of an alias whose source is "own" starts, and what that of an `iso` one says besides. */
+export const OWN_NOTE = "the package's own choice";
+export const NOT_ISO_CHECKED = "not checked against ISO's own list";
+
+/** One of a country's aliases in data/aliases.json: a name of it that no names file and no native name has. */
+export interface AliasRecord {
+  name: string;
+  lang: string;
+  kind: (typeof ALIAS_KINDS)[number];
+  /** Where it was checked, in the notes' abbreviations (WD en alias, UN M49…); "own" with a note, or "pending" before a release. */
+  source: string;
+  note?: string;
+}
+
+/** The fields an alias has, and nothing else. */
+const ALIAS_FIELDS = ["name", "lang", "kind", "source", "note"];
 
 /** data/countries.json: code → this. */
 export interface CountryRecord {
@@ -112,9 +136,11 @@ export interface Data {
   names: Record<string, NamesFile>;
   timezones: TimezonesFile;
   collections: CollectionsFile;
+  /** data/aliases.json: code → its aliases. */
+  aliases: Record<string, AliasRecord[]>;
   /** The regions data/flags.json has a flag of. */
   flags: string[];
-  /** Every other file in data/ (README.md, flags.json, flags/<CC>.svg), by path from data/, as text. */
+  /** Every other file in data/ (README.md, flags.json, flags/<CC>.svg) but the list this writes, by path from data/, as text. */
   others: Record<string, string>;
 }
 
@@ -196,7 +222,10 @@ export function load(root = ROOT): Data {
   for (const f of readdirSync(join(root, "data/names")).filter((f) => f.endsWith(".json")).sort()) {
     names[f.slice(0, -5)] = readJson<NamesFile>(`data/names/${f}`, root);
   }
-  const parsed = new Set(["countries.json", "currencies.json", "timezones.json", "collections.json", ...Object.keys(names).map((t) => `names/${t}.json`)]);
+  const parsed = new Set([
+    "countries.json", "currencies.json", "timezones.json", "collections.json", "aliases.json", AMBIGUOUS.slice("data/".length),
+    ...Object.keys(names).map((t) => `names/${t}.json`),
+  ]);
   const others: Record<string, string> = {};
   for (const f of readdirSync(join(root, "data"), { recursive: true, withFileTypes: true })) {
     if (!f.isFile() || f.name === ".DS_Store") continue;
@@ -209,6 +238,7 @@ export function load(root = ROOT): Data {
     names,
     timezones: readJson("data/timezones.json", root),
     collections: readJson("data/collections.json", root),
+    aliases: readJson("data/aliases.json", root),
     flags: Object.keys(readJson<Record<string, unknown>>("data/flags.json", root)).sort(),
     others: Object.fromEntries(Object.entries(others).sort(([a], [b]) => (a < b ? -1 : 1))),
   };
@@ -438,9 +468,53 @@ export function validate(d: Data, { release = false } = {}): string[] {
 
   for (const r of d.flags) if (!isCountry(r)) err("flags.json", `${r}, which data/countries.json does not have`);
 
+  // The aliases: well formed and sorted here; what they and the names may name, in namedIndex.
+  const al = d.aliases as unknown;
+  if (!isObject(al)) err("aliases.json", "not an object of codes");
+  else {
+    const f = "aliases.json";
+    if (!sorted(Object.keys(al))) err(f, "not sorted by code");
+    for (const [code, list] of Object.entries(al)) {
+      if (!isCountry(code)) err(f, `${code}, which data/countries.json does not have`);
+      if (!Array.isArray(list) || !list.length) {
+        err(f, `${code}: not a list of aliases`);
+        continue;
+      }
+      let previous: [string, string] | null = null;
+      for (const a of list as unknown[]) {
+        if (!isObject(a)) {
+          err(f, `${code}: alias ${JSON.stringify(a)} is not an object`);
+          continue;
+        }
+        const label = `${code}: ${JSON.stringify(a.name)}`;
+        for (const field of Object.keys(a)) if (!ALIAS_FIELDS.includes(field)) err(f, `${label}: ${field}, not a field of an alias (${ALIAS_FIELDS.join(", ")})`);
+        if (!isText(a.name)) err(f, `${label}: no name`);
+        if (typeof a.lang !== "string" || !SPOKEN.test(a.lang)) err(f, `${label}: lang ${JSON.stringify(a.lang)}`);
+        if (!(ALIAS_KINDS as readonly unknown[]).includes(a.kind)) err(f, `${label}: kind ${JSON.stringify(a.kind)}, not one of ${ALIAS_KINDS.join(", ")}`);
+        if (!isText(a.source)) err(f, `${label}: no source`);
+        if (a.note !== undefined && !isText(a.note)) err(f, `${label}: note ${JSON.stringify(a.note)}`);
+        if (a.source === "own" && a.note === undefined) err(f, `${label}: the package's own (source "own"), with no note saying why`);
+        else if (a.source === "own" && isText(a.note)) {
+          if (!a.note.startsWith(OWN_NOTE)) err(f, `${label}: the package's own (source "own"), its note not starting "${OWN_NOTE}: "`);
+          if (a.kind === "iso" && !a.note.includes(NOT_ISO_CHECKED)) err(f, `${label}: ISO's form with no source, its note not saying it was ${NOT_ISO_CHECKED}`);
+        }
+        if (release && a.source === "pending") err(f, `${label}: source pending: settle it before a release`);
+        if (typeof a.lang === "string" && typeof a.name === "string") {
+          const here: [string, string] = [a.lang, a.name];
+          if (previous && !(previous[0] < here[0] || (previous[0] === here[0] && previous[1] < here[1]))) {
+            err(f, `${label}: not sorted by lang, then name (after ${JSON.stringify(previous[1])})`);
+          }
+          previous = here;
+        }
+      }
+    }
+  }
+  if (!errors.length) errors.push(...namedIndex(d).errors);
+
   // Nothing in data/ names what FORBIDDEN or CREDITS_ONLY lists: each file, as parsed or as text.
   const texts: [string, unknown][] = [
     ["countries.json", d.countries], ["currencies.json", d.currencies], ["timezones.json", d.timezones], ["collections.json", d.collections],
+    ["aliases.json", d.aliases],
     ...Object.entries(d.names).map(([tag, n]) => [`names/${tag}.json`, n] as [string, unknown]),
     ...Object.entries(isObject(d.others) ? d.others : {}),
   ];
@@ -458,6 +532,100 @@ export function validate(d: Data, { release = false } = {}): string[] {
     if (missing.length) err("flags/", `no flag for ${missing.join(" ")}`);
   }
   return errors;
+}
+
+// ---- Countries by name ----------------------------------------------------------------------------------------
+
+/** The list of the names that name two countries or more, which the index leaves out: this script writes it. */
+export const AMBIGUOUS = "data/ambiguous-names.json";
+
+/** What `countryNamed` looks names up in, and what it leaves out. */
+export interface NamedIndex {
+  /** Each name's key (`nameKey`) → the country it names, sorted by key. */
+  index: Record<string, string>;
+  /** Each key the names give to two countries or more → each of those countries → the names that give it, sorted. */
+  ambiguous: Record<string, Record<string, string[]>>;
+  /** Every rule the aliases and names break, as lines naming the file and the code. */
+  errors: string[];
+}
+
+/**
+ * The index `countryNamed` reads on every platform, from two tiers of names. The first: every country's name in every
+ * language (data/names/<tag>.json) and its native names (data/countries.json); a key it gives to two countries or more
+ * names neither, and is left out (AMBIGUOUS lists them). The second: data/aliases.json, each alias a key of its own
+ * country's, so an alias fails whose key is one the first tier or another alias gives another country, or one its own
+ * country already has, and one that is, case aside, another country's alpha-2 or alpha-3 code (as written, or as its
+ * key). Every country is reached by a name.
+ */
+export function namedIndex(d: Data): NamedIndex {
+  const errors: string[] = [];
+  const err = (file: string, msg: string) => errors.push(`data/${file}: ${msg}`);
+  // key → code → the names that give it.
+  const tier1 = new Map<string, Map<string, Set<string>>>();
+  const give = (file: string, code: string, name: unknown) => {
+    if (typeof name !== "string") return;
+    const key = nameKey(name);
+    if (key === "") return err(file, `${code}: ${JSON.stringify(name)} has no letter or number to be found by`);
+    let codes = tier1.get(key);
+    if (!codes) tier1.set(key, (codes = new Map()));
+    codes.set(code, (codes.get(code) ?? new Set()).add(name));
+  };
+  for (const [tag, file] of Object.entries(d.names)) {
+    if (isObject(file) && isObject(file.countries)) for (const [code, name] of Object.entries(file.countries)) give(`names/${tag}.json`, code, name);
+  }
+  for (const [code, c] of Object.entries(d.countries)) {
+    if (isObject(c) && Array.isArray(c.nativeNames)) for (const n of c.nativeNames as unknown[]) if (isObject(n)) give("countries.json", code, n.name);
+  }
+
+  const index = new Map<string, string>();
+  const ambiguous: Record<string, Record<string, string[]>> = {};
+  for (const [key, codes] of tier1) {
+    if (codes.size === 1) index.set(key, [...codes.keys()][0]!);
+    else ambiguous[key] = Object.fromEntries([...codes].sort(([a], [b]) => (a < b ? -1 : 1)).map(([c, names]) => [c, [...names].sort()]));
+  }
+
+  const codeOf = new Map<string, string>();
+  for (const [code, c] of Object.entries(d.countries)) {
+    codeOf.set(code, code);
+    if (isObject(c) && typeof c.alpha3 === "string") codeOf.set(c.alpha3, code);
+  }
+  const aliasOf = new Map<string, string>();
+  for (const [code, list] of Object.entries(isObject(d.aliases) ? d.aliases : {})) {
+    if (!Array.isArray(list)) continue;
+    for (const a of list as unknown[]) {
+      if (!isObject(a) || typeof a.name !== "string") continue;
+      const label = `${code}: ${JSON.stringify(a.name)}`;
+      const key = nameKey(a.name);
+      if (key === "") {
+        err("aliases.json", `${label} has no letter or number to be found by`);
+        continue;
+      }
+      const theirs = tier1.get(key);
+      const others = theirs ? [...theirs.keys()].filter((c) => c !== code) : [];
+      const named = (c: string) => [...theirs!.get(c)!].map((n) => JSON.stringify(n)).join(", ");
+      if (others.length) err("aliases.json", `${label}: its key "${key}" is ${others.map((c) => `${c}'s (${named(c)})`).join(" and ")}`);
+      else if (theirs) err("aliases.json", `${label}: ${code} has its key "${key}" already (${named(code)})`);
+      const alias = aliasOf.get(key);
+      if (alias !== undefined) err("aliases.json", `${label}: its key "${key}" is ${alias === code ? `another alias of ${code}'s` : `${alias}'s alias's`}`);
+      else aliasOf.set(key, code);
+      for (const form of new Set([a.name.toUpperCase(), key.toUpperCase()])) {
+        const other = codeOf.get(form);
+        if (other !== undefined && other !== code) err("aliases.json", `${label}: ${form} is ${other}'s code, not a name of ${code}`);
+      }
+      if (!others.length && !theirs && alias === undefined) index.set(key, code);
+    }
+  }
+
+  const reached = new Set(index.values());
+  for (const code of Object.keys(d.countries)) {
+    if (!reached.has(code)) err("names/", `${code}: no name finds it, every one naming another country too (${AMBIGUOUS})`);
+  }
+  const keys = [...index.keys()].sort();
+  return {
+    index: Object.fromEntries(keys.map((k) => [k, index.get(k)!])),
+    ambiguous: Object.fromEntries(Object.keys(ambiguous).sort().map((k) => [k, ambiguous[k]!])),
+    errors,
+  };
 }
 
 // ---- Every platform's copy -------------------------------------------------------------------------------------
@@ -577,12 +745,15 @@ export function outputs(d: Data = load()): Map<string, string> {
   // What every lookup but a record's needs, small enough to read first: the flags and each currency's, without
   // decoding the countries' or currencies' tables.
   const index = { tzdb: d.timezones.version, collectionsAsOf: d.collections.asOf, languages: tags, flags: d.flags, currencyFlags: currencyFlags(d) };
+  const named = namedIndex(d);
+  files.set(AMBIGUOUS, format(named.ambiguous));
 
   for (const base of [SWIFT, ANDROID]) {
     files.set(`${base}/countries.json`, lines(countries));
     files.set(`${base}/currencies.json`, lines(currencies));
     files.set(`${base}/collections.json`, lines(collections));
     files.set(`${base}/index.json`, `${JSON.stringify(index)}\n`);
+    files.set(`${base}/named.json`, lines(named.index));
     for (const tag of tags) {
       const n = namesCopy(d, tag);
       files.set(
@@ -636,6 +807,20 @@ ${record(currencies)}
   );
   // The collections in two modules: their members, all `supported` needs, and the rest (definitions, notes, sources),
   // which only `collection` and `collections` bring, so a bundle that filters countries leaves the long texts out.
+  files.set(
+    "src/data/named.ts",
+    `${HEAD("data/names/, data/countries.json and data/aliases.json")}import type { CountryCode } from "./countries.ts";
+
+/**
+ * Each country's keys (../name-key.ts), joined by "|": the keys of its names in every language, of its native names and
+ * of its aliases, but those that name two countries or more (data/ambiguous-names.json). Swift and Android read the
+ * same index as key → code (named.json).
+ */
+export const NAMED: Readonly<Record<CountryCode, string>> = {
+${Object.keys(d.countries).map((c) => `  ${c}: ${JSON.stringify(Object.keys(named.index).filter((k) => named.index[k] === c).join("|"))},`).join("\n")}
+};
+`,
+  );
   files.set(
     "src/data/collections.ts",
     `${HEAD("data/collections.json")}import type { CountryCode } from "./countries.ts";

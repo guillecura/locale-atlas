@@ -8,23 +8,29 @@ from it at each release tag: keep it true whenever code or data changes.
 ## Layout
 
 - `data/`: the source of truth, its shapes and rules in `data/README.md`; `data/flags/` and `data/flags.json` are
-  `scripts/flags.py`'s, and the exceptionally reserved codes in `countries.json` are edited by hand.
+  `scripts/flags.py`'s, `data/ambiguous-names.json` is `scripts/data.ts`'s, and the exceptionally reserved codes in
+  `countries.json` and the countries' aliases (`data/aliases.json`, which `countryNamed` finds them by too) are edited
+  by hand.
 - `scripts/import.ts`: the researchers' files → `data/`. `scripts/data.ts`: checks `data/` (`--release`: no fixture,
-  sources for every collection, a flag for every country) and writes every platform's copy; `scripts/golden.ts`:
+  sources for every collection and every alias, a flag for every country) and writes every platform's copy; `scripts/golden.ts`:
   `test/golden.json`, the answers Swift and Kotlin must give too. `npm run data` runs both.
 - `scripts/flags.py`: the pinned flag drawings' checkout (README, Develop) → `data/flags/`, cropping each flag (`CROP`)
   and, where a drawing is not the flag in force, drawing it from its law (`DRAWN`) or setting its law's colours
   (`RECOLOUR`), with Martinique as France's tricolour (`FLOWN`), and writing each as small as it can be without moving a
   point; `scripts/platforms.py`: `data/flags/` → `flags/`, the asset catalog, the drawables and the Kotlin flag map.
   Python's standard library, run with `python3 -I`.
-- `src/`: the JavaScript API, one entry point per part; `src/data/` and `src/names/` are generated. `src/cli.ts`,
+- `src/`: the JavaScript API, one entry point per part; `src/data/` and `src/names/` are generated. `src/named.ts`
+  (`locale-atlas/named`): a country by its name, by the key `src/name-key.ts` makes, which `scripts/data.ts` builds
+  the index with, and Swift's and Kotlin's `nameKey` repeat step by step. `src/cli.ts`,
   `skill.ts`: `npx locale-atlas skill`. `clients/swift` (`Package.swift` at the root), `clients/android`
   (`jitpack.yml` at the root): the apps'.
 - `examples/`: a picker on the web, in SwiftUI and in Compose. `skills/locale-atlas/SKILL.md`: the skill users copy.
 
 ## Rules
 
-- Zero runtime dependencies on every platform; Node 22.13+, Deno, Bun, Workers, iOS 15+, Android API 24+.
+- Zero runtime dependencies on every platform; Node 22.13+, Deno, Bun, Workers, iOS 15+, Android API 24+. The
+  Kotlin library reads its JSON with its own reader (`Json.kt`), nothing of the platform's, so an app's local JVM unit
+  tests need no dependency added; `JsonTest` fails if a parser reaches the tests' classpath.
 - Only facts go in, each checked against the sources cited for it, and the flags' public domain (or copyright-exempt)
   drawings; no text or table is copied from them; where no source settles a fact, the note beside it says it is the package's own choice. A new source is one the README's
   Credits can name as a primary source, and goes there. Public texts (the README, this file, `data/README.md`, the

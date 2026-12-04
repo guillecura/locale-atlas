@@ -2,17 +2,19 @@ package io.localeatlas
 
 import android.os.LocaleList
 import androidx.annotation.DrawableRes
+import java.text.Normalizer
 import java.util.Locale
 
 /**
  * locale-atlas on Android: countries (ISO 3166-1, with their emoji, languages, currencies, calling codes, domains,
  * continents, time zones and native names), currencies (ISO 4217 and the market's own, with three symbols each), names
  * in ten languages, collections of countries (regions, blocs, sanctions), and each region's flag as a vector drawable,
- * a whole 48 dp square. The data is JSON inside the library, read with the platform's org.json the first time it is
- * asked for; no Context is needed.
+ * a whole 48 dp square. The data is JSON inside the library, read by the library itself the first time it is asked
+ * for, so it runs on a plain JVM too (an app's local unit tests); no Context is needed.
  *
  * ```kotlin
  * LocaleAtlas.country("UY")?.callingCodes                 // ["+598"]
+ * LocaleAtlas.countryNamed("Alemania")?.code              // "DE": by its name in any of the ten languages, a native name or an alias
  * LocaleAtlas.currency("UYU")?.symbols?.local             // "$"
  * LocaleAtlas.names("es").country("BR")                   // "Brasil"
  * LocaleAtlas.supported(include = listOf("mercosur"))     // [Argentina, …, Uruguay]
@@ -52,6 +54,14 @@ object LocaleAtlas {
 
     /** A country by its ISO 3166-1 code, alpha-2 ("UY"), alpha-3 ("URY") or numeric ("858"), in any case; null if unknown. */
     fun country(code: String): Country? = Store.country(code)
+
+    /**
+     * A country by a name of it: its name in any of the package's languages, one of its native names, or an alias
+     * (Turkey, Czech Republic, UAE, "Korea, Republic of"), matched in any case, without accents, apostrophes or full
+     * stops, with "St" for "Saint", "&" for "and", and without "the". Null for a name the package doesn't have, for a
+     * name of two countries, and for a code: `country` takes codes. `countryNamed("Alemania")?.code` is "DE".
+     */
+    fun countryNamed(name: String): Country? = Store.countryNamed(name)
 
     /** Every country the package knows, sorted by code: the 249 of ISO 3166-1, XK, and the exceptionally reserved codes. */
     val countries: List<Country> get() = Store.countries
@@ -323,6 +333,62 @@ object LocaleAtlas {
         /** A collection's name by its id in any case ("mercosur" → "Mercosur"); null for any other string. */
         fun collection(id: String): String? = collections[id.lowercase(Locale.ROOT)]
     }
+
+    /**
+     * What a country's name is matched by: `countryNamed` looks up this key of what it is given in the index
+     * scripts/data.ts makes of the same key of every name. The web's `nameKey` and Swift's `LocaleAtlas.nameKey` take the
+     * same steps, and test/golden.json checks that the three answer alike:
+     *
+     * 0. U+00B4 (an acute accent written as an apostrophe) becomes U+0027;
+     * 1. Unicode NFKD (fullwidth letters become plain ones, ligatures letters, accents combining marks);
+     * 2. lower case, the same in every locale (`lowercase(Locale.ROOT)`);
+     * 3. every combining mark (general category M) goes, after lower-casing, so İ's dot goes too;
+     * 4. final sigma (ς) becomes σ;
+     * 5. apostrophes (' ‘ ’ ʼ ʻ `), full stops and the joiners U+200C and U+200D go: "U.S.A." is "usa", "Côte d'Ivoire"
+     *    "cote divoire", "Oʻzbekiston" "ozbekiston";
+     * 6. & becomes " and ";
+     * 7. every run of what is neither a letter nor a number (general categories L and N) becomes one space, and the
+     *    spaces at either end go;
+     * 8. of the words, every "the" goes, "st" becomes "saint" and "ste" "sainte".
+     *
+     * "" for a name with no letters or numbers, which matches nothing. It works on code points, not UTF-16 units.
+     */
+    internal fun nameKey(name: String): String {
+        val lower = Normalizer.normalize(name.replace('\u00B4', '\''), Normalizer.Form.NFKD).lowercase(Locale.ROOT)
+        val words = mutableListOf<String>()
+        val word = StringBuilder()
+        fun end() {
+            if (word.isNotEmpty()) words.add(word.toString())
+            word.setLength(0)
+        }
+        var i = 0
+        while (i < lower.length) {
+            val cp = lower.codePointAt(i)
+            i += Character.charCount(cp)
+            // Steps 3 to 7, each code point on its own: ʼ and ʻ are letters (Lm), so they go before letters are kept.
+            val type = Character.getType(cp)
+            when {
+                type == Character.NON_SPACING_MARK.toInt() || type == Character.COMBINING_SPACING_MARK.toInt() ||
+                    type == Character.ENCLOSING_MARK.toInt() -> {}
+                cp == 0x3C2 -> word.appendCodePoint(0x3C3)
+                cp == 0x27 || cp == 0x2018 || cp == 0x2019 || cp == 0x2BC || cp == 0x2BB || cp == 0x60 || cp == 0x2E ||
+                    cp == 0x200C || cp == 0x200D -> {}
+                cp == 0x26 -> {
+                    end()
+                    words.add("and")
+                }
+                type in LETTERS_AND_NUMBERS -> word.appendCodePoint(cp)
+                else -> end()
+            }
+        }
+        end()
+        return words.filter { it != "the" }.joinToString(" ") { if (it == "st") "saint" else if (it == "ste") "sainte" else it }
+    }
+
+    private val LETTERS_AND_NUMBERS = setOf(
+        Character.UPPERCASE_LETTER, Character.LOWERCASE_LETTER, Character.TITLECASE_LETTER, Character.MODIFIER_LETTER,
+        Character.OTHER_LETTER, Character.DECIMAL_DIGIT_NUMBER, Character.LETTER_NUMBER, Character.OTHER_NUMBER,
+    ).map { it.toInt() }.toSet()
 
     private val letters = Regex("[A-Za-z]+")
 

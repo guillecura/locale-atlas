@@ -4,7 +4,7 @@ extension LocaleAtlas {
     /// A country, or a region ISO 3166-1 gives a code to: the 249 of ISO 3166-1, Kosovo (XK), and the codes ISO reserves
     /// for places and bodies that are not countries (EU, UN, AC, CP, DG, EA, IC, TA).
     ///
-    ///     let uy = LocaleAtlas.Country("UY")      // or "uy", "URY", "858"
+    ///     let uy = LocaleAtlas.Country("UY")      // or "uy", "URY", "858"; Country(named: "Uruguay") by a name
     ///     uy?.name                                // "Uruguay", in the user's language
     ///     uy?.callingCodes                        // ["+598"]
     ///     uy?.emoji                               // "🇺🇾"

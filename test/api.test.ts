@@ -29,8 +29,8 @@ const data = {
 
 test("the module's API: countries, currencies, collections, names, flags and the version, nothing else", () => {
   assert.deepEqual(Object.keys(atlas).sort(), [
-    "COLLECTIONS_AS_OF", "TZDB_VERSION", "VERSION", "collection", "collections", "countries", "country", "currencies",
-    "currency", "currencyFlagUrl", "currencyRegion", "flagPath", "flagUrl", "hasFlag", "language", "languages", "names",
+    "COLLECTIONS_AS_OF", "TZDB_VERSION", "VERSION", "collection", "collections", "countries", "country", "countryNamed",
+    "currencies", "currency", "currencyFlagUrl", "currencyRegion", "flagPath", "flagUrl", "hasFlag", "language", "languages", "names",
     "regions", "supported",
   ]);
 });
@@ -40,6 +40,7 @@ test("each entry point's API: what package.json exports, and nothing internal", 
   const exported: Record<string, string[]> = {
     ".": Object.keys(atlas).sort(),
     "./countries": ["TZDB_VERSION", "countries", "country"],
+    "./named": ["countryNamed"],
     "./currencies": ["currencies", "currency"],
     "./collections": ["COLLECTIONS_AS_OF", "collection", "collections", "supported"],
     "./flags": ["currencyFlagUrl", "currencyRegion", "flagPath", "flagUrl", "hasFlag", "regions"],
@@ -175,7 +176,7 @@ test("collections and supported: include and exclude collections; an unknown id 
 
 test("the package's entry points: each part and each language, importable alone", async () => {
   const pkg = JSON.parse(read("package.json")) as { exports: Record<string, unknown> };
-  for (const entry of ["./countries", "./currencies", "./collections", "./flags", "./names", "./names/*"]) assert.ok(pkg.exports[entry], entry);
+  for (const entry of ["./countries", "./named", "./currencies", "./collections", "./flags", "./names", "./names/*"]) assert.ok(pkg.exports[entry], entry);
   const loaded = await import("../src/names/es.ts");
   assert.equal(loaded.default.country("UY"), "Uruguay");
   // A language's module holds only its names: no other language's, no country data.
@@ -206,6 +207,9 @@ test("what each entry point brings: the flags no table, a language only its name
   assert.deepEqual(names(graph("names.ts")), []);
   assert.ok(!graph("names.ts").has("data/countries.ts") && !graph("names.ts").has("data/currencies.ts"));
   assert.ok(!graph("currencies.ts").has("data/countries.ts"));
+  // The names' index comes with countryNamed alone: country() leaves it out.
+  assert.deepEqual([...graph("named.ts")].sort(), ["countries.ts", "data/countries.ts", "data/named.ts", "name-key.ts", "named.ts"]);
+  assert.ok(!graph("countries.ts").has("data/named.ts") && !graph("collections.ts").has("data/named.ts"));
 });
 
 test("every collection id README.md and the skill quote in code is one the package has", () => {

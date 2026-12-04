@@ -3,7 +3,8 @@
 The source of truth: every platform's copy is made from these files (`npm run data`, `python3 -I scripts/platforms.py`
 for the flags), committed, and never edited by hand. `node scripts/data.ts --check` (and `npm test`) fails when a file
 breaks a rule below or a copy is stale; `--release` also wants the research's collections (not a fixture, each with
-its sources) and a flag for every region.
+its sources), a flag for every region and a source for every alias. Two files here are made, not edited:
+`ambiguous-names.json` by `scripts/data.ts`, `flags.json` (with `flags/`) by `scripts/flags.py`.
 
 New research comes in through `node scripts/import.ts <dir> …`, which turns the researchers' files into these shapes and
 changes only the files the dirs feed (a dir with only collections.json changes collections.json and the collections'
@@ -78,6 +79,46 @@ collection; another language may leave a code out (or `collections` out whole), 
 for it. A new file is a new language on every platform. In `en.json` a country is named as it has asked to be, as ISO
 3166 names it, or as the UN does for a newer change (`ENGLISH_REQUESTED` in `scripts/data.ts`: Côte d'Ivoire, Cabo
 Verde, Türkiye, Naoero…), and no name starts with "The"; `node scripts/data.ts` checks both.
+
+## aliases.json
+
+Region code → its aliases: the names of a country that no `names/<tag>.json` and none of its `nativeNames` have, by
+which `countryNamed` finds it too. Codes are upper case and sorted, each a key of countries.json; each code's aliases
+are sorted by `lang`, then `name`:
+
+`{ "TR": [{ "name": "Turkey", "lang": "en", "kind": "former", "source": "WD en label" }], … }`
+
+| Field | Type | |
+| --- | --- | --- |
+| `name` | string | as it is written (`Korea, Republic of`, `Congo (Kinshasa)`), in its language's spelling |
+| `lang` | BCP 47 tag | the language it is written in |
+| `kind` | `"former"`, `"official"`, `"iso"`, `"short"` | `former`: a name the country dropped that is still met (Turkey, Swaziland, Burma, Cape Verde, Ivory Coast); `official`: its official long-form name (Republic of Korea, Syrian Arab Republic, República Oriental del Uruguay); `iso`: a short-name form of ISO 3166-1's, current or former (Korea, Republic of; Netherlands (Kingdom of the)), as its source writes it; where that is `own`, as this package has it, and its note says it was not checked against ISO's own list; `short`: a common short form or abbreviation (UAE, USA, Great Britain, Congo (Kinshasa)), or a short name as the UN writes it where ISO's has another form or none (China, Hong Kong Special Administrative Region; Irán (República Islámica del)) |
+| `source` | string | where it was checked, in the abbreviations of currencies.json's notes: `WD en label`, `WD es alias`, Wikidata's label or alias in that language, `WD en P1448` its official name, `WD es P1813` its short name, `WD en P1448 ended 1997` one Wikidata ends, and `UN M49`, `UN M49 es` the English or Spanish name the UN's M49 list writes (the page the collections cite); `"own"` where no source settles it, with a `note` saying why it is this package's own choice (it starts `the package's own choice:`); `"pending"` for one not checked yet, which `--release` refuses |
+| `note` | string | optional |
+
+`Taiwan (Province of China)` is not an alias, by this package's own choice, as a name that takes a side; it gives null.
+
+The platforms' copies carry none of this but the index (below).
+
+### The names' index
+
+`countryNamed` (`Country(named:)` in Swift, `LocaleAtlas.countryNamed` on Android) looks a name up by its key, which
+`src/name-key.ts` makes, and Swift and Kotlin alike: accents, case, apostrophes (`ʻ` too), full stops and the joiners
+U+200C and U+200D left out, `&` read as "and", "St" and "Ste" as "Saint" and "Sainte", "the" dropped, any other run of
+what is not a letter or a number read as one space. `scripts/data.ts` makes the index of every key, `named.json` for
+Swift and Android (key → code) and `src/data/named.ts` for the web, from two tiers of names:
+
+- every country's name in every `names/<tag>.json` and each of its `nativeNames`. A key these give to two countries or
+  more names neither: it is left out of the index, and `ambiguous-names.json` lists it, with each country and the
+  names that give it that key, `{ "<key>": { "<CC>": ["<name>", …], … }, … }`: each key, as `src/name-key.ts` makes it
+  (not a name), sorted → each of its countries, sorted → the names that give that country the key, sorted; `{}` when
+  no key is given to two countries;
+- the aliases. An alias fails whose key is one the first tier gives another country (ambiguous or not) or another
+  alias of another country has, one its own country has already (from a name or another alias), or that is, case
+  aside, another country's alpha-2 or alpha-3 code (as written, or as its key).
+
+Every country, the exceptionally reserved codes included, must have a key of its own in the index; `node scripts/data.ts`
+fails, naming the alias, name or country, when one of these rules is broken.
 
 ## timezones.json
 

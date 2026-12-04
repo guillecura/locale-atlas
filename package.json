@@ -48,6 +48,10 @@
       "types": "./dist/countries.d.ts",
       "default": "./dist/countries.js"
     },
+    "./named": {
+      "types": "./dist/named.d.ts",
+      "default": "./dist/named.js"
+    },
     "./currencies": {
       "types": "./dist/currencies.d.ts",
       "default": "./dist/currencies.js"

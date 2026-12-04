@@ -10,7 +10,11 @@
  * names in every language (of countries, currencies and collections, and of codes names do not take); language
  * negotiation; every collection, and lookups of one by id; `supported` with `include` left out and empty, with each
  * collection included, with the sanctions excluded, and as the README and the examples ask it (every country but the
- * US's comprehensive sanctions; Latin America without them); and the flag lookups for every code.
+ * US's comprehensive sanctions; Latin America without them); the flag lookups for every code; and countries by name,
+ * each with its key: the names the README promises, names written every way (case, accents, spaces and punctuation,
+ * "the", "St", "&", an acute accent for an apostrophe, fullwidth letters, a dotted capital I, Greek capitals ending in
+ * Σ), names that are none, and every name the index is made of, each in every language, native and alias, as written
+ * in data/, so Swift and Kotlin take the key of every one of them as the web does.
  */
 import { readFileSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
@@ -31,7 +35,9 @@ import {
   type Country,
   type Currency,
 } from "../src/index.ts";
-import { format } from "./data.ts";
+import { countryNamed } from "../src/named.ts";
+import { nameKey } from "../src/name-key.ts";
+import { format, load } from "./data.ts";
 
 export const FILE = "test/golden.json";
 const ROOT = new URL("../", import.meta.url);
@@ -54,6 +60,53 @@ export const LANGUAGE_QUERIES: string[][] = [
   ["ar-EG"], ["zh"], ["zh-CN"], ["zh-SG"], ["zh-TW"], ["zh-HK"], ["zh-MO"], ["zh-Hant"], ["zh-Hant-CN"], ["zh-Hans-TW"],
   ["zh_Hant_HK"], ["en-GB"], ["ja-JP", "ko", "es"], ["ja-JP"], ["sr-Latn-RS", "de"], ["*"], [""], ["x-private", "fr"], [],
   ["yue"], ["yue-HK"], ["yue-Hant-HK"], ["yue-Hans"], ["yue-CN"], ["cmn"], ["cmn-TW"], ["cmn-Hant"], ["cmn-Hans-CN"],
+];
+
+// Countries by name: what the README and the tests promise, then names written every way, then names of none.
+export const NAMED_QUERIES = [
+  // Aliases: former, official, ISO's and short names.
+  "Turkey", "Czech Republic", "Russian Federation", "United States of America", "UAE", "Great Britain",
+  "Netherlands (Kingdom of the)", "Ivory Coast", "Cape Verde", "Republic of The Gambia", "Republic of Korea",
+  "Korea, Republic of", "Brunei Darussalam", "Syrian Arab Republic", "Islamic Republic of Iran",
+  "Lao People's Democratic Republic", "State of Palestine", "United Republic of Tanzania", "People's Republic of China",
+  "Holy See (Vatican City State)", "Moldova, Republic of", "Micronesia, Federated States of",
+  "The Republic of North Macedonia", "Congo (Kinshasa)", "Congo (Brazzaville)", "St. Lucia", "St Kitts and Nevis",
+  "St. Vincent and the Grenadines", "Arabia Saudita", "Congo (RD)", "Micronesia", "República Checa", "Vaticano", "Congo",
+  // Afghanistan by both its names; Ireland by its description; the forms of ISO's list, with commas and brackets.
+  "Islamic Republic of Afghanistan", "República Islámica de Afganistán", "Islamic Emirate of Afghanistan",
+  "Republic of Ireland", "Micronesia (Federated States of)", "Iran, Islamic Republic of", "Korea (the Republic of)",
+  // The Falklands by the names of both sides, the UN's Spanish one among them; an article Spanish writes is no "the".
+  "Falklands", "Malvinas Islands", "Malvinas", "malvinas", "Islas Malvinas (Falkland)", "Las Malvinas",
+  // Names in the languages and native names.
+  "Türkiye", "United States", "United Kingdom", "Czechia", "Côte d'Ivoire", "Cote d'Ivoire", "South Korea", "Russia",
+  "The Gambia", "The Netherlands", "U.S.", "U.S.A.", "Uruguay", "uruguay", "URUGUAY", "Alemania", "Deutschland",
+  "Allemagne", "Германия", "德国", "德國", "ألمانيا",
+  // Every way to write one: case, accents dropped and added, spaces and punctuation.
+  "uRuGuAy", "CÔTE D'IVOIRE", "Turquia", "Peru", "Perú", "Pérou", "Mexico", "Méxicó", "Brasíl", "  united   states  ",
+  "United-Kingdom", "united kingdom!!", "(Uruguay)", "Uruguay,", "...Uruguay...", "Uruguay\t", "\nUruguay",
+  "Co\u0302te d'Ivoire", "Côte d’Ivoire", "Cote d‘Ivoire", "Côte dʼIvoire", "Cote d`Ivoire", "Côte d´Ivoire",
+  "Cote d\u00b4Ivoire", "Cote dIvoire", "Côte-d'Ivoire",
+  // "The" before a name or inside it.
+  "the Bahamas", "Bahamas", "THE GAMBIA", "The United Kingdom", "Republic of the Congo", "Democratic Republic of the Congo",
+  "Democratic Republic of Congo", "democratic republic of THE congo",
+  // St, St., Ste and &.
+  "St Lucia", "ST. LUCIA", "Ste-Lucie", "Ste. Lucie", "Sainte-Lucie", "St. Pierre & Miquelon", "St Barthélemy",
+  "St. Helena, Ascension & Tristan da Cunha", "Trinidad & Tobago", "Antigua & Barbuda", "Bosnia & Herzegovina",
+  "St Kitts & Nevis", "Saint Vincent & the Grenadines", "Trinidad&Tobago",
+  // Fullwidth letters, a ligature, a dotted capital I, Greek capitals ending in Σ, a final sigma written as σ.
+  "ＵＲＵＧＵＡＹ", "Ｊａｐａｎ", "ﬁji", "İTALİA", "İsland", "İNDİA", "ΚΥΠΡΟΣ", "κυπροσ", "Κύπρος", "ΕΛΛΑΔΑ", "Kıbrıs",
+  "РОССИЯ", "\u212Aenya", "United\u00A0States", "United\u3000States", "United \u0301States",
+  // Marks of every kind inside a word: an enclosing circle (Me) goes as the accents do.
+  "Uru\u20DDguay",
+  // Letters past U+FFFF, each one code point: one NFKD keeps stays in the key, so Uruguay with it is no name; 𝕌 is U.
+  "Uruguay\u{20000}", "\u{10400}Uruguay", "\u{1D54C}ruguay",
+  // ʻ is an apostrophe too, as Uzbek writes it; the joiners go, not split a word; the tatweel is a letter (Lm).
+  "Oʻzbekiston", "O'zbekiston", "O‘zbekiston", "Ozbekiston", "OʻZBEKISTON", "ශ්\u200Dරී ලංකාව", "ශ්රී ලංකාව",
+  "ශ්\u200Cරී ලංකාව", "ألم\u0640انيا",
+  // None: codes, a part of a name, words, nothing; an apostrophe written as a space; Kıbrıs in capitals, which lower
+  // case as kibris, not kıbrıs, the same in every locale.
+  "Cote d Ivoire", "KIBRIS", "Korea", "America", "Taiwan (Province of China)", "Taiwan, Province of China", "UY", "uy", "XX", "URY", "858", "Uruguay Uruguay", "Uruguayo", "Saint",
+  "St", "Ste", "the", "The", "THE", "&", ".", "'", "-", "", "   ", "\u00b4", "Côte",
 ];
 
 export function countryJson(c: Country | null) {
@@ -121,7 +174,20 @@ export async function golden() {
     ],
     currencyRegion: Object.fromEntries(currencies().map((c) => [c.code, currencyRegion(c.code)])),
     hasFlag: countries().filter((c) => hasFlag(c.code)).map((c) => c.code),
+    named: [...new Set([...NAMED_QUERIES, ...indexNames()])].map((name) => ({ name, key: nameKey(name), code: countryNamed(name)?.code ?? null })),
   };
+}
+
+/** Every name the index is made of, as data/ writes it: each language's, each native name and each alias, sorted. */
+export function indexNames(): string[] {
+  const d = load();
+  return [
+    ...new Set([
+      ...Object.values(d.names).flatMap((n) => Object.values(n.countries)),
+      ...Object.values(d.countries).flatMap((c) => c.nativeNames.map((n) => n.name)),
+      ...Object.values(d.aliases).flatMap((list) => list.map((a) => a.name)),
+    ]),
+  ].sort();
 }
 
 export const render = async () => format(await golden());

@@ -1,8 +1,9 @@
 // The Android side of locale-atlas (clients/android): LocaleAtlas, the countries, currencies, names and collections
 // as JSON among its Java resources (src/main/resources/io/localeatlas/data, made by scripts/data.ts from data/, read
-// with the platform's org.json), and the flags as vector drawables (res/drawable/locale_atlas_flag_uy.xml, made by
-// scripts/platforms.py from data/flags). No dependency at run time. Published from the repository's tags through
-// JitPack (jitpack.yml at the root): com.github.guillecura:locale-atlas:<tag>.
+// by the library's own reader, Json.kt), and the flags as vector drawables (res/drawable/locale_atlas_flag_uy.xml, made
+// by scripts/platforms.py from data/flags). No dependency at run time, and none in an app's local unit tests either.
+// Published from the repository's tags through JitPack (jitpack.yml at the root):
+// com.github.guillecura:locale-atlas:<tag>.
 import java.util.Properties
 
 plugins {
@@ -53,9 +54,19 @@ dependencies {
     // @DrawableRes on LocaleAtlas.flag: compile time only (class-retained, so an app's lint still reads it), never in
     // the POM.
     compileOnly("androidx.annotation:annotation:1.11.0")
+    // The only test dependency: the tests run on a plain JVM, as an app's local unit tests do (JsonTest checks it).
     testImplementation("junit:junit:4.13.2")
-    // org.json is Android's own; the plain JVM the unit tests run on has only android.jar's stubs of it.
-    testImplementation("org.json:json:20260814")
+}
+
+// The tests also read files outside their sources: test/golden.json (GoldenTest), package.json, data/flags and the
+// drawables (LocaleAtlasTest). As inputs, a change to any of them runs the tests again, where Gradle would otherwise
+// call the task up to date and pass it without running it.
+tasks.withType<Test>().configureEach {
+    inputs.file("../../test/golden.json").withPathSensitivity(PathSensitivity.RELATIVE).withPropertyName("golden")
+    inputs.file("../../package.json").withPathSensitivity(PathSensitivity.RELATIVE).withPropertyName("packageJson")
+    inputs.file("gradle.properties").withPathSensitivity(PathSensitivity.RELATIVE).withPropertyName("gradleProperties")
+    inputs.dir("../../data/flags").withPathSensitivity(PathSensitivity.RELATIVE).withPropertyName("flags")
+    inputs.dir("src/main/res/drawable").withPathSensitivity(PathSensitivity.RELATIVE).withPropertyName("drawables")
 }
 
 // LocaleAtlas.VERSION is package.json's version, as gradle.properties keeps it (scripts/version.ts writes it there,

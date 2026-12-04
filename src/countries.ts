@@ -13,7 +13,8 @@
  * ```
  *
  * Names in a language are their own modules (`locale-atlas/names/es`), so a page in one language carries one. They,
- * and the flags, take a country's alpha-2 code: `country(code)?.code` gives it for any other.
+ * and the flags, take a country's alpha-2 code: `country(code)?.code` gives it for any other. A country by its name
+ * ("Alemania", "Ivory Coast") is `countryNamed`'s, in `locale-atlas/named`.
  */
 import { COUNTRIES, TZDB_VERSION, type CountryCode } from "./data/countries.ts";
 import type { CurrencyCode } from "./data/currencies.ts";

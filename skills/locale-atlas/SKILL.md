@@ -1,6 +1,6 @@
 ---
 name: locale-atlas
-description: Countries, currencies, their names and their flags for a web page, an iOS or macOS app (Swift) or an Android app (Kotlin) with the locale-atlas package (MIT, zero dependencies, the same answers on every platform). ISO 3166-1 countries with emoji, continent, languages, currencies, calling codes, TLD and IANA time zones; ISO 4217 and the market's currencies with three symbols each; names in ten languages and native names; square, circle-ready flags; collections of countries (regions, blocs, sanctions by authority) to choose which countries an app serves. Use when the user needs flags, a country or currency picker, country or currency names in the user's language, a currency's symbol, calling codes or time zones by country, or to limit an app to some countries or leave sanctioned ones out.
+description: Countries, currencies, their names and their flags for a web page, an iOS or macOS app (Swift) or an Android app (Kotlin) with the locale-atlas package (MIT, zero dependencies, the same answers on every platform). ISO 3166-1 countries with emoji, continent, languages, currencies, calling codes, TLD and IANA time zones; ISO 4217 and the market's currencies with three symbols each; names in ten languages and native names; square, circle-ready flags; collections of countries (regions, blocs, sanctions by authority) to choose which countries an app serves. Use when the user needs flags, a country or currency picker, country or currency names in the user's language, a country from its name (in any of its ten languages, its own languages, or a former, official or short name), a currency's symbol, calling codes or time zones by country, or to limit an app to some countries or leave sanctioned ones out.
 ---
 
 # locale-atlas
@@ -15,6 +15,8 @@ no `node_modules`: read the docs). Read the section you need there before writin
 - **Flags**: a square flag for each of the 258 codes, cropped so a circle can clip it (SVG, an asset catalog, vector
   drawables), and a currency's flag (`EUR` → the European Union's). `emoji` is there too, but Windows shows emoji
   flags as two letters.
+- **A country from what a user or a file wrote**: `countryNamed("Alemania")`, `"Ivory Coast"`, `"U.S.A."` → the
+  country, by its name in any of the ten languages, a native name or an alias (former, official, ISO's, short).
 - **A country picker**: the countries, named in the user's language and sorted by that name, with their flags,
   calling codes (`+598`) and time zones.
 - **Names in the user's language**: every country and currency in `en es pt-BR fr it de ru ar zh-Hans zh-Hant`, the
@@ -31,7 +33,7 @@ subdivisions (states, provinces), phone number formats.
 
 | Where | Install | Import |
 | --- | --- | --- |
-| A web app with a bundler; Node 22.13+, Deno, Bun, Workers | `npm install locale-atlas` (Deno: `npm:locale-atlas`) | `locale-atlas`, or one part: `locale-atlas/countries`, `/currencies`, `/collections`, `/flags`, `/names`, `/names/<tag>` |
+| A web app with a bundler; Node 22.13+, Deno, Bun, Workers | `npm install locale-atlas` (Deno: `npm:locale-atlas`) | `locale-atlas`, or one part: `locale-atlas/countries`, `/named`, `/currencies`, `/collections`, `/flags`, `/names`, `/names/<tag>` |
 | A page with no build | nothing: jsDelivr | `https://cdn.jsdelivr.net/npm/locale-atlas@<version>/dist/flags.js` (flags only), `…/dist/names/es.js` (one language), `…/dist/index.js` (all of it; `names()` loads one language) |
 | iOS 15+, macOS 12+, tvOS 15+, watchOS 8+, visionOS | Swift Package Manager, `https://github.com/guillecura/locale-atlas`, product `LocaleAtlas` | `import LocaleAtlas` |
 | Android 7.0+ (API 24), Kotlin 2.1+ | JitPack: `maven("https://jitpack.io")` in the repositories, `implementation("com.github.guillecura:locale-atlas:v<version>")` | `import io.localeatlas.LocaleAtlas` |
@@ -39,8 +41,8 @@ subdivisions (states, provinces), phone number formats.
 Pin a released version everywhere (`@<version>`, SwiftPM's `from:`, the JitPack tag): a floating one (`@latest`,
 `-SNAPSHOT`) changes data and flags under a shipped app.
 
-On the web a module brings its whole table, not one record: `country()` every country's, `currency()` every
-currency's, a language's names only that language's, `supported()` the countries' and each collection's members (not
+On the web a module brings its whole table, not one record: `country()` every country's, `countryNamed()` every
+country's and every name's key, `currency()` every currency's, a language's names only that language's, `supported()` the countries' and each collection's members (not
 the collections' long definitions, notes and sources, which only `collection()` and `collections()` bring), the flag
 functions no table at all. Import the part a page uses, and one language rather than all ten. Swift and Android read each table the first time it is asked for, and a
 language's names only when that language is.
@@ -56,11 +58,14 @@ language's names only when that language is.
 - The 258 codes are ISO 3166-1's 249, Kosovo (`XK`) and eight that ISO reserves for places and bodies that are not
   countries (`EU UN AC CP DG EA IC TA`, `status` `exceptionally-reserved`), which `supported` leaves out unless a
   collection brings them in.
+- A name is not a code: `countryNamed` (`Country(named:)`, `LocaleAtlas.countryNamed`) takes a country's name in any
+  case, with or without accents, and gives null for a code (`"UY"`), a part of a name (`"Korea"`) and a name of two
+  countries. Use it for what people type or files hold, `country()` for codes.
 
 ## The web
 
 ```ts
-import { country, currency, currencyFlagUrl, flagUrl, names, supported } from "locale-atlas";
+import { country, countryNamed, currency, currencyFlagUrl, flagUrl, names, supported } from "locale-atlas";
 import es from "locale-atlas/names/es";
 
 country("UY")?.callingCodes;   // ["+598"]
@@ -68,6 +73,7 @@ country("UY")?.timezones;      // ["America/Montevideo"], from the tzdb release 
 currency("UYU")?.symbols;      // { code: "UYU", international: "$U", local: "$" }
 currency("JPY")?.minorUnits;   // 0
 es.country("DE");              // "Alemania": a language known when the page is built is imported
+countryNamed("Deutschland")?.code;   // "DE": by its name in any of the ten languages, a native name or an alias ("Turkey" → "TR")
 flagUrl("UY");                 // "https://cdn.jsdelivr.net/npm/locale-atlas@<version>/flags/UY.svg"
 currencyFlagUrl("EUR");        // the European Union's; null for XAF, XDR, UI…
 
@@ -105,6 +111,7 @@ uy?.callingCodes                              // ["+598"]
 uy?.timeZones                                 // [TimeZone]; uy?.timeZoneIdentifiers: ["America/Montevideo"]
 LocaleAtlas.Currency("UYU")?.symbols.international   // "$U"
 LocaleAtlas.Names("es").country("DE")         // "Alemania"
+LocaleAtlas.Country(named: "Deutschland")?.code   // "DE": by its name in any of the ten languages, a native name or an alias
 
 // A picker: Names.current once (the user's languages, English if none), sorted by the name it shows.
 let names = LocaleAtlas.Names.current
@@ -151,6 +158,7 @@ uy?.callingCodes                              // ["+598"]
 uy?.timezones                                 // ["America/Montevideo"]
 LocaleAtlas.currency("UYU")?.symbols?.international   // "$U"
 LocaleAtlas.names("es").country("DE")         // "Alemania"
+LocaleAtlas.countryNamed("Deutschland")?.code // "DE": by its name in any of the ten languages, a native name or an alias
 
 // A picker in Compose: names() once (the device's languages, English if none), sorted by the name it shows.
 val names = remember { LocaleAtlas.names() }

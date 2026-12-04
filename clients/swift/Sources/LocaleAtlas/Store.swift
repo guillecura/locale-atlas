@@ -74,6 +74,17 @@ extension LocaleAtlas {
             return nil
         }
 
+        /// Each name's key (`LocaleAtlas.nameKey`) → the code of the country it names: the names' index, read the first
+        /// time a country is asked for by name.
+        static let named: [String: String] = read("named")
+
+        /// A country by a name of it, as `Country(named:)`.
+        static func countryNamed(_ name: String) -> Country? {
+            let key = LocaleAtlas.nameKey(name)
+            guard !key.isEmpty, let code = named[key] else { return nil }
+            return countriesByCode[code]
+        }
+
         private struct CurrencyRecord: Decodable {
             let numeric: String?
             let minorUnits: Int?
