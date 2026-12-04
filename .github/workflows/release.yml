@@ -4,8 +4,9 @@
 # themselves, and jsDelivr serves the flags from npm (locale-atlas@<version>/flags/UY.svg) once it is approved.
 #
 # The trusted publisher is set on npmjs.com for this file, stage publish only: nothing is published by hand, and a
-# tag is enough. One that no publish has used yet expires: if npm refuses the stage, delete it and set it again on
-# npmjs.com, then re-run this workflow on the tag.
+# tag is enough. A trusted publisher that no publish has used yet expires: if none has gone through it, set it again
+# on npmjs.com (release.yml, stage publish only) before pushing the tag; if npm refuses the stage anyway, delete the
+# trusted publisher on npmjs.com, add it again and re-run this workflow on the same tag.
 name: Release
 on:
   push:

@@ -30,7 +30,7 @@ paths, fills, strokes, clip paths and gradients, which a browser, CoreSVG and An
 gradient on a hairline stroke, which they don't, is drawn in its mean colour). Anything else a flag would need (images,
 masks, patterns, filters, dashes, text other than TEXT's) stops the script. Shapes wholly outside the square are
 dropped: the whole square is kept, not only what the inscribed circle shows. Ids are prefixed with the flag's code
-(flag-uy-c0), so several flags can sit inline in one page. Each file is written as small as it can be without moving a
+(flag-uy-c0), so several flags can sit inline in one page. Each file is written much smaller without moving a
 point (path_data, styled): one line, no comment, the shortest path syntax with every number as it is, and consecutive
 paths' common style on a group; each path is read back, and its style checked after grouping, before it is written
 (written, as_drawn).
