@@ -3,13 +3,9 @@
 # approves it on npmjs.com, or with `npm stage approve <id>` and 2FA. Swift Package Manager and JitPack read the tag
 # themselves, and jsDelivr serves the flags from npm (locale-atlas@<version>/flags/UY.svg) once it is approved.
 #
-# The first version can't come from here: npm needs the package to exist before a trusted publisher can be set for
-# it, and provenance needs the repository to be public. So, once: the repository goes public, a placeholder is
-# published by hand from an empty folder (a package.json with only the name, the version 0.0.0-stage and the
-# description "Temporary package placeholder for staged publishing", and a one-line README, published with
-# `npm publish --access public --tag latest`, as npm 11 wants a tag for a prerelease version; never the first real
-# version, which its tag would then fail to publish again), and the trusted publisher is set on npmjs.com for this
-# file, stage publish only (shortly before the tag: one no publish has used expires). From then on a tag is enough.
+# The trusted publisher is set on npmjs.com for this file, stage publish only: nothing is published by hand, and a
+# tag is enough. One that no publish has used yet expires: if npm refuses the stage, delete it and set it again on
+# npmjs.com, then re-run this workflow on the tag.
 name: Release
 on:
   push:
